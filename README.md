@@ -18,7 +18,7 @@
 <img src="assets/section-contributions.svg" alt="Open Source Contributions" width="830"/>
 
 <!-- CONTRIBUTIONS:START -->
-<p align="center"><img src="assets/generated/dashboard.svg" width="830" alt="32 merged PRs · 20 repositories · 37 open PRs · 16 Linux Foundation/CNCF merges"/></p>
+<p align="center"><img src="assets/generated/dashboard.svg" width="830" alt="32 merged PRs · 20 repositories · 42 open PRs · 16 Linux Foundation/CNCF merges"/></p>
 <p align="center"><sub>Public contributions to other owners’ repositories · refreshed 2026-11-30 · updates daily</sub></p>
 <h3 align="center">Linux Foundation &amp; CNCF contributions</h3>
 <p align="center"><b>16 merged PRs</b> across Kubernetes, Meshery, OpenTelemetry and Valkey</p>
@@ -76,16 +76,16 @@
 
 | Project | Contribution |
 | :--- | :--- |
-| meshery/meshery | [#24704 · &#91;mesheryctl&#93; Fix typos in registry help text and code comments](https://github.com/meshery/meshery/pull/24704) |
 | meshery/schemas | [#1422 · Fix the dead Weekly Meetings link in CONTRIBUTING.md](https://github.com/meshery/schemas/pull/1422) |
+| meshery/meshery | [#24704 · &#91;mesheryctl&#93; Fix typos in registry help text and code comments](https://github.com/meshery/meshery/pull/24704) |
+| meshery/meshery | [#24705 · &#91;UI&#93; Fix &quot;manifests&quot; typo in the connection wizard tip](https://github.com/meshery/meshery/pull/24705) |
+| meshery/meshkit | [#1210 · fix(errors): correct misspellings in user-facing error messages](https://github.com/meshery/meshkit/pull/1210) |
+| meshery/schemas | [#1424 · fix(schemas): restore subscription quantity description and fix description typos](https://github.com/meshery/schemas/pull/1424) |
+| meshery/schemas | [#1423 · fix(v1alpha2/relationship): require &quot;allow&quot;, not &quot;alllow&quot;, in selector sets](https://github.com/meshery/schemas/pull/1423) |
+| meshery/meshkit | [#1211 · docs: fix typos in the utils README and the gitflow guide](https://github.com/meshery/meshkit/pull/1211) |
+| meshery/meshery | [#24699 · &#91;Docs&#93; Fix dead Capabilities Schema link in models contributing guide](https://github.com/meshery/meshery/pull/24699) |
 | meshery/meshsync | [#642 · &#91;MeshSync&#93; Remove the dead Gurubase badge from the README](https://github.com/meshery/meshsync/pull/642) |
 | meshery/meshery | [#24697 · &#91;mesheryctl&#93; Reject whitespace-only token names in system token create](https://github.com/meshery/meshery/pull/24697) |
-| meshery/meshery | [#24698 · &#91;mesheryctl&#93; Pass a credential value in the registry generate --model example](https://github.com/meshery/meshery/pull/24698) |
-| meshery/meshery.io | [#3331 · Fix dead Screenshot Service link in the v0.7 release post](https://github.com/meshery/meshery.io/pull/3331) |
-| meshery/meshery | [#24699 · &#91;Docs&#93; Fix dead Capabilities Schema link in models contributing guide](https://github.com/meshery/meshery/pull/24699) |
-| meshery/meshery | [#24689 · &#91;Docs&#93; Fix typos in contributing guides](https://github.com/meshery/meshery/pull/24689) |
-| meshery/meshery | [#24679 · &#91;mesheryctl&#93; Add HTTP timeout to connection create context lookup](https://github.com/meshery/meshery/pull/24679) |
-| kubernetes-sigs/cluster-api-provider-vsphere | [#4350 · 🌱 Bump vSphere CSI driver from v3.8.0 to v3.8.1](https://github.com/kubernetes-sigs/cluster-api-provider-vsphere/pull/4350) |
 
 </details>
 <!-- CONTRIBUTIONS:END -->
