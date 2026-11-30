@@ -76,16 +76,16 @@
 
 | Project | Contribution |
 | :--- | :--- |
-| meshery/schemas | [#1422 · Fix the dead Weekly Meetings link in CONTRIBUTING.md](https://github.com/meshery/schemas/pull/1422) |
-| meshery/meshery | [#24704 · &#91;mesheryctl&#93; Fix typos in registry help text and code comments](https://github.com/meshery/meshery/pull/24704) |
-| meshery/meshery | [#24705 · &#91;UI&#93; Fix &quot;manifests&quot; typo in the connection wizard tip](https://github.com/meshery/meshery/pull/24705) |
-| meshery/meshkit | [#1210 · fix(errors): correct misspellings in user-facing error messages](https://github.com/meshery/meshkit/pull/1210) |
-| meshery/schemas | [#1424 · fix(schemas): restore subscription quantity description and fix description typos](https://github.com/meshery/schemas/pull/1424) |
-| meshery/schemas | [#1423 · fix(v1alpha2/relationship): require &quot;allow&quot;, not &quot;alllow&quot;, in selector sets](https://github.com/meshery/schemas/pull/1423) |
+| meshery/meshery | [#24679 · &#91;mesheryctl&#93; Add HTTP timeout to connection create context lookup](https://github.com/meshery/meshery/pull/24679) |
+| meshery/meshery | [#24698 · &#91;mesheryctl&#93; Pass a credential value in the registry generate --model example](https://github.com/meshery/meshery/pull/24698) |
+| open-telemetry/opentelemetry-demo | [#4390 · fix(agent): trace the requests vcrpy sends to the real server](https://github.com/open-telemetry/opentelemetry-demo/pull/4390) |
+| meshery/meshery | [#24704 · chore: update pull request](https://github.com/meshery/meshery/pull/24704) |
+| hiero-ledger/hiero-json-rpc-relay | [#6047 · ci: use standard bash syntax in workflows and scripts](https://github.com/hiero-ledger/hiero-json-rpc-relay/pull/6047) |
 | meshery/meshkit | [#1211 · docs: fix typos in the utils README and the gitflow guide](https://github.com/meshery/meshkit/pull/1211) |
-| meshery/meshery | [#24699 · &#91;Docs&#93; Fix dead Capabilities Schema link in models contributing guide](https://github.com/meshery/meshery/pull/24699) |
-| meshery/meshsync | [#642 · &#91;MeshSync&#93; Remove the dead Gurubase badge from the README](https://github.com/meshery/meshsync/pull/642) |
-| meshery/meshery | [#24697 · &#91;mesheryctl&#93; Reject whitespace-only token names in system token create](https://github.com/meshery/meshery/pull/24697) |
+| meshery/meshkit | [#1210 · fix(errors): correct misspellings in user-facing error messages](https://github.com/meshery/meshkit/pull/1210) |
+| meshery/schemas | [#1423 · fix(v1alpha2/relationship): require &quot;allow&quot;, not &quot;alllow&quot;, in selector sets](https://github.com/meshery/schemas/pull/1423) |
+| meshery/schemas | [#1424 · fix(schemas): restore subscription quantity description and fix description typos](https://github.com/meshery/schemas/pull/1424) |
+| meshery/meshery | [#24705 · &#91;UI&#93; Fix &quot;manifests&quot; typo in the connection wizard tip](https://github.com/meshery/meshery/pull/24705) |
 
 </details>
 <!-- CONTRIBUTIONS:END -->
