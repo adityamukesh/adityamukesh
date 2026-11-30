@@ -18,15 +18,15 @@
 <img src="assets/section-contributions.svg" alt="Open Source Contributions" width="830"/>
 
 <!-- CONTRIBUTIONS:START -->
-<p align="center"><img src="assets/generated/dashboard.svg" width="830" alt="26 merged PRs · 17 repositories · 28 open PRs · 10 Linux Foundation/CNCF merges"/></p>
-<p align="center"><sub>Public contributions to other owners’ repositories · refreshed 2026-11-29 · updates daily</sub></p>
+<p align="center"><img src="assets/generated/dashboard.svg" width="830" alt="32 merged PRs · 20 repositories · 37 open PRs · 16 Linux Foundation/CNCF merges"/></p>
+<p align="center"><sub>Public contributions to other owners’ repositories · refreshed 2026-11-30 · updates daily</sub></p>
 <h3 align="center">Linux Foundation &amp; CNCF contributions</h3>
-<p align="center"><b>10 merged PRs</b> across Kubernetes, OpenTelemetry and Valkey</p>
+<p align="center"><b>16 merged PRs</b> across Kubernetes, Meshery, OpenTelemetry and Valkey</p>
 <div align="center">
-<a href="https://github.com/open-telemetry/opentelemetry-swift/pull/1318"><img src="assets/generated/merge-1.svg" alt="open-telemetry/opentelemetry-swift #1318 — feat(api): add setUnit and setDescription to metric instrument builders" width="400"/></a>
-<a href="https://github.com/open-telemetry/opentelemetry-swift/pull/1320"><img src="assets/generated/merge-2.svg" alt="open-telemetry/opentelemetry-swift #1320 — test(URLSession): lock shared test state to fix ThreadSanitizer races" width="400"/></a>
-<a href="https://github.com/kubernetes-sigs/kueue/pull/17988"><img src="assets/generated/merge-3.svg" alt="kubernetes-sigs/kueue #17988 — test: check that kueuectl deletes the standalone Workload" width="400"/></a>
-<a href="https://github.com/kubernetes-sigs/kueue/pull/17970"><img src="assets/generated/merge-4.svg" alt="kubernetes-sigs/kueue #17970 — test: cover kueuectl delete kueueworkload and kueueworkloads aliases" width="400"/></a>
+<a href="https://github.com/meshery/meshsync/pull/640"><img src="assets/generated/merge-1.svg" alt="meshery/meshsync #640 — [MeshSync] Fix misspellings in config and informer error messages" width="400"/></a>
+<a href="https://github.com/meshery/meshsync/pull/641"><img src="assets/generated/merge-2.svg" alt="meshery/meshsync #641 — [MeshSync] Fix typos in comments, test messages, and the gitflow guide" width="400"/></a>
+<a href="https://github.com/meshery/meshery-operator/pull/978"><img src="assets/generated/merge-3.svg" alt="meshery/meshery-operator #978 — Fix typos in the README and test descriptions" width="400"/></a>
+<a href="https://github.com/meshery/meshery.io/pull/3328"><img src="assets/generated/merge-4.svg" alt="meshery/meshery.io #3328 — Fix dead model init guide link in the mesheryctl model init post" width="400"/></a>
 </div>
 
 <details>
@@ -34,6 +34,12 @@
 
 | Project | Merged contribution |
 | :--- | :--- |
+| **meshery/meshsync** | [#640 · &#91;MeshSync&#93; Fix misspellings in config and informer error messages](https://github.com/meshery/meshsync/pull/640) |
+| **meshery/meshsync** | [#641 · &#91;MeshSync&#93; Fix typos in comments, test messages, and the gitflow guide](https://github.com/meshery/meshsync/pull/641) |
+| **meshery/meshery-operator** | [#978 · Fix typos in the README and test descriptions](https://github.com/meshery/meshery-operator/pull/978) |
+| **meshery/meshery.io** | [#3328 · Fix dead model init guide link in the mesheryctl model init post](https://github.com/meshery/meshery.io/pull/3328) |
+| **meshery/meshery.io** | [#3329 · Fix broken GitHub Action links in the SMI/SMP pipelining post](https://github.com/meshery/meshery.io/pull/3329) |
+| **meshery/meshery.io** | [#3327 · Fix typos in blog posts and program pages](https://github.com/meshery/meshery.io/pull/3327) |
 | **open-telemetry/opentelemetry-swift** | [#1318 · feat(api): add setUnit and setDescription to metric instrument builders](https://github.com/open-telemetry/opentelemetry-swift/pull/1318) |
 | **open-telemetry/opentelemetry-swift** | [#1320 · test(URLSession): lock shared test state to fix ThreadSanitizer races](https://github.com/open-telemetry/opentelemetry-swift/pull/1320) |
 | Anders0nlima/my-useful-scripts | [#17 · feat(python): add secure password generator script](https://github.com/Anders0nlima/my-useful-scripts/pull/17) |
@@ -70,16 +76,16 @@
 
 | Project | Contribution |
 | :--- | :--- |
-| kyverno/policies | [#1768 · feat(other-mpol): add add-node-affinity MutatingPolicy](https://github.com/kyverno/policies/pull/1768) |
-| open-telemetry/opentelemetry-demo | [#4390 · fix(agent): trace the requests vcrpy sends to the real server](https://github.com/open-telemetry/opentelemetry-demo/pull/4390) |
-| hiero-ledger/hiero-json-rpc-relay | [#6047 · ci: use standard bash syntax in workflows and scripts](https://github.com/hiero-ledger/hiero-json-rpc-relay/pull/6047) |
-| kubernetes-sigs/kubernetes-mixin | [#1340 · Fix the KubeCPUOvercommit and KubeMemoryOvercommit](https://github.com/kubernetes-sigs/kubernetes-mixin/pull/1340) |
-| metal3-io/ironic-image | [#1334 · ✨ Publish multi-arch (amd64/arm64) ironic images](https://github.com/metal3-io/ironic-image/pull/1334) |
-| open-telemetry/opentelemetry-helm-charts | [#2583 · docs(opentelemetry-ebpf-instrumentation): fix external ConfigMap key in instructions](https://github.com/open-telemetry/opentelemetry-helm-charts/pull/2583) |
+| meshery/meshery | [#24704 · &#91;mesheryctl&#93; Fix typos in registry help text and code comments](https://github.com/meshery/meshery/pull/24704) |
+| meshery/schemas | [#1422 · Fix the dead Weekly Meetings link in CONTRIBUTING.md](https://github.com/meshery/schemas/pull/1422) |
+| meshery/meshsync | [#642 · &#91;MeshSync&#93; Remove the dead Gurubase badge from the README](https://github.com/meshery/meshsync/pull/642) |
+| meshery/meshery | [#24697 · &#91;mesheryctl&#93; Reject whitespace-only token names in system token create](https://github.com/meshery/meshery/pull/24697) |
+| meshery/meshery | [#24698 · &#91;mesheryctl&#93; Pass a credential value in the registry generate --model example](https://github.com/meshery/meshery/pull/24698) |
+| meshery/meshery.io | [#3331 · Fix dead Screenshot Service link in the v0.7 release post](https://github.com/meshery/meshery.io/pull/3331) |
+| meshery/meshery | [#24699 · &#91;Docs&#93; Fix dead Capabilities Schema link in models contributing guide](https://github.com/meshery/meshery/pull/24699) |
+| meshery/meshery | [#24689 · &#91;Docs&#93; Fix typos in contributing guides](https://github.com/meshery/meshery/pull/24689) |
+| meshery/meshery | [#24679 · &#91;mesheryctl&#93; Add HTTP timeout to connection create context lookup](https://github.com/meshery/meshery/pull/24679) |
 | kubernetes-sigs/cluster-api-provider-vsphere | [#4350 · 🌱 Bump vSphere CSI driver from v3.8.0 to v3.8.1](https://github.com/kubernetes-sigs/cluster-api-provider-vsphere/pull/4350) |
-| open-telemetry/opentelemetry-rust | [#3837 · test(prometheus): confirm TextEncoder writes _sum when sample_sum is unset](https://github.com/open-telemetry/opentelemetry-rust/pull/3837) |
-| kubernetes-sigs/image-builder | [#2190 · test(azure): cover CI authentication isolation](https://github.com/kubernetes-sigs/image-builder/pull/2190) |
-| kubevirt/ipam-extensions | [#188 · test: drop envtest from VM and VMI controller unit tests](https://github.com/kubevirt/ipam-extensions/pull/188) |
 
 </details>
 <!-- CONTRIBUTIONS:END -->
