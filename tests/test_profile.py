@@ -38,6 +38,18 @@ class ProfileTests(unittest.TestCase):
         self.assertIsNone(profile.foundation(pr(5)))
         self.assertIn('No open pull requests', section)
 
+    def test_meshery_is_featured_and_listed(self):
+        mesh = pr(6)
+        mesh['repository_url'] = 'https://api.github.com/repos/meshery/meshsync'
+        kube = pr(7)
+        kube['repository_url'] = 'https://api.github.com/repos/kubernetes-sigs/kueue'
+        section, assets = profile.render([mesh, kube], [], 'user', '2026-11-30')
+        self.assertEqual(profile.foundation(mesh), 'Meshery · CNCF')
+        self.assertIn('2 merged PRs</b> across Kubernetes and Meshery', section)
+        self.assertTrue(any('MESHERY' in svg for svg in assets.values()))
+        for svg in assets.values():
+            ElementTree.fromstring(svg)
+
     def test_missing_markers_fail(self):
         with self.assertRaises(ValueError):
             profile.replace_section('manual profile', 'new')

@@ -17,11 +17,19 @@ FOUNDATIONS = {
     'kubernetes-sigs': 'Kubernetes · CNCF',
     'open-telemetry': 'OpenTelemetry · CNCF',
     'valkey-io': 'Valkey · Linux Foundation',
+    'meshery': 'Meshery · CNCF',
 }
 
 
 def foundation(item):
     return FOUNDATIONS.get(repository(item).split('/')[0].lower())
+
+
+def foundation_projects(featured):
+    names = sorted({foundation(item).split(' · ')[0] for item in featured})
+    if len(names) <= 1:
+        return ''.join(names)
+    return ', '.join(names[:-1]) + ' and ' + names[-1]
 
 
 
@@ -81,6 +89,7 @@ def card(item):
         'kubernetes': ('#7db4ff', 'KUBERNETES'),
         'open-telemetry': ('#fbbf24', 'OPENTELEMETRY'),
         'valkey-io': ('#5eead4', 'VALKEY'),
+        'meshery': ('#00b39f', 'MESHERY'),
     }.get(owner, ('#c4b5fd', 'OPEN SOURCE'))
     return f'''<svg xmlns="http://www.w3.org/2000/svg" width="400" height="182" viewBox="0 0 400 182" role="img">
 <title>{escape(repo)} #{item['number']} — {title}</title>
@@ -115,7 +124,7 @@ def render(merged, opened, username, today):
     lines = [START, f'<p align="center"><img src="assets/generated/dashboard.svg" width="830" alt="{len(merged)} merged PRs · {projects} repositories · {len(opened)} open PRs · {len(featured)} Linux Foundation/CNCF merges"/></p>',
              f'<p align="center"><sub>Public contributions to other owners’ repositories · refreshed {today} · updates daily</sub></p>',
              '<h3 align="center">Linux Foundation &amp; CNCF contributions</h3>',
-             f'<p align="center"><b>{len(featured)} merged PRs</b> across Kubernetes, OpenTelemetry and Valkey</p>',
+             f'<p align="center"><b>{len(featured)} merged PRs</b> across {escape(foundation_projects(featured))}</p>',
              '<div align="center">']
     assets = {'assets/generated/dashboard.svg': dashboard(len(merged), projects, len(featured), len(opened))}
     selected = featured[:4] or merged[:4]
