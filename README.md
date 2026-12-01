@@ -18,15 +18,15 @@
 <img src="assets/section-contributions.svg" alt="Open Source Contributions" width="830"/>
 
 <!-- CONTRIBUTIONS:START -->
-<p align="center"><img src="assets/generated/dashboard.svg" width="830" alt="32 merged PRs · 20 repositories · 42 open PRs · 16 Linux Foundation/CNCF merges"/></p>
-<p align="center"><sub>Public contributions to other owners’ repositories · refreshed 2026-11-30 · updates daily</sub></p>
+<p align="center"><img src="assets/generated/dashboard.svg" width="830" alt="33 merged PRs · 21 repositories · 43 open PRs · 17 Linux Foundation/CNCF merges"/></p>
+<p align="center"><sub>Public contributions to other owners’ repositories · refreshed 2026-12-01 · updates daily</sub></p>
 <h3 align="center">Linux Foundation &amp; CNCF contributions</h3>
-<p align="center"><b>16 merged PRs</b> across Kubernetes, Meshery, OpenTelemetry and Valkey</p>
+<p align="center"><b>17 merged PRs</b> across Kubernetes, Meshery, OpenTelemetry and Valkey</p>
 <div align="center">
-<a href="https://github.com/meshery/meshsync/pull/640"><img src="assets/generated/merge-1.svg" alt="meshery/meshsync #640 — [MeshSync] Fix misspellings in config and informer error messages" width="400"/></a>
-<a href="https://github.com/meshery/meshsync/pull/641"><img src="assets/generated/merge-2.svg" alt="meshery/meshsync #641 — [MeshSync] Fix typos in comments, test messages, and the gitflow guide" width="400"/></a>
-<a href="https://github.com/meshery/meshery-operator/pull/978"><img src="assets/generated/merge-3.svg" alt="meshery/meshery-operator #978 — Fix typos in the README and test descriptions" width="400"/></a>
-<a href="https://github.com/meshery/meshery.io/pull/3328"><img src="assets/generated/merge-4.svg" alt="meshery/meshery.io #3328 — Fix dead model init guide link in the mesheryctl model init post" width="400"/></a>
+<a href="https://github.com/meshery/schemas/pull/1422"><img src="assets/generated/merge-1.svg" alt="meshery/schemas #1422 — Fix the dead Weekly Meetings link in CONTRIBUTING.md" width="400"/></a>
+<a href="https://github.com/meshery/meshsync/pull/640"><img src="assets/generated/merge-2.svg" alt="meshery/meshsync #640 — [MeshSync] Fix misspellings in config and informer error messages" width="400"/></a>
+<a href="https://github.com/meshery/meshsync/pull/641"><img src="assets/generated/merge-3.svg" alt="meshery/meshsync #641 — [MeshSync] Fix typos in comments, test messages, and the gitflow guide" width="400"/></a>
+<a href="https://github.com/meshery/meshery-operator/pull/978"><img src="assets/generated/merge-4.svg" alt="meshery/meshery-operator #978 — Fix typos in the README and test descriptions" width="400"/></a>
 </div>
 
 <details>
@@ -34,6 +34,7 @@
 
 | Project | Merged contribution |
 | :--- | :--- |
+| **meshery/schemas** | [#1422 · Fix the dead Weekly Meetings link in CONTRIBUTING.md](https://github.com/meshery/schemas/pull/1422) |
 | **meshery/meshsync** | [#640 · &#91;MeshSync&#93; Fix misspellings in config and informer error messages](https://github.com/meshery/meshsync/pull/640) |
 | **meshery/meshsync** | [#641 · &#91;MeshSync&#93; Fix typos in comments, test messages, and the gitflow guide](https://github.com/meshery/meshsync/pull/641) |
 | **meshery/meshery-operator** | [#978 · Fix typos in the README and test descriptions](https://github.com/meshery/meshery-operator/pull/978) |
@@ -76,16 +77,16 @@
 
 | Project | Contribution |
 | :--- | :--- |
-| meshery/meshery | [#24679 · &#91;mesheryctl&#93; Add HTTP timeout to connection create context lookup](https://github.com/meshery/meshery/pull/24679) |
-| meshery/meshery | [#24698 · &#91;mesheryctl&#93; Pass a credential value in the registry generate --model example](https://github.com/meshery/meshery/pull/24698) |
-| open-telemetry/opentelemetry-demo | [#4390 · fix(agent): trace the requests vcrpy sends to the real server](https://github.com/open-telemetry/opentelemetry-demo/pull/4390) |
-| meshery/meshery | [#24704 · chore: update pull request](https://github.com/meshery/meshery/pull/24704) |
-| hiero-ledger/hiero-json-rpc-relay | [#6047 · ci: use standard bash syntax in workflows and scripts](https://github.com/hiero-ledger/hiero-json-rpc-relay/pull/6047) |
+| kubernetes-sigs/image-builder | [#2190 · test(azure): cover CI authentication isolation](https://github.com/kubernetes-sigs/image-builder/pull/2190) |
+| meshery/meshery.io | [#3331 · Fix dead Screenshot Service link in the v0.7 release post](https://github.com/meshery/meshery.io/pull/3331) |
+| meshery/meshery | [#24760 · &#91;Tests&#93; Fix typos in connection list e2e titles and meshsync setup output](https://github.com/meshery/meshery/pull/24760) |
+| meshery/meshery | [#24699 · &#91;Docs&#93; Fix dead Capabilities Schema link in models contributing guide](https://github.com/meshery/meshery/pull/24699) |
+| meshery/meshery | [#24689 · &#91;Docs&#93; Fix typos in contributing guides](https://github.com/meshery/meshery/pull/24689) |
+| meshery/meshkit | [#1214 · docs: fix typos in code comments](https://github.com/meshery/meshkit/pull/1214) |
 | meshery/meshkit | [#1211 · docs: fix typos in the utils README and the gitflow guide](https://github.com/meshery/meshkit/pull/1211) |
-| meshery/meshkit | [#1210 · fix(errors): correct misspellings in user-facing error messages](https://github.com/meshery/meshkit/pull/1210) |
+| meshery/meshery | [#24679 · &#91;mesheryctl&#93; Add HTTP timeout to connection create context lookup](https://github.com/meshery/meshery/pull/24679) |
 | meshery/schemas | [#1423 · fix(v1alpha2/relationship): require &quot;allow&quot;, not &quot;alllow&quot;, in selector sets](https://github.com/meshery/schemas/pull/1423) |
 | meshery/schemas | [#1424 · fix(schemas): restore subscription quantity description and fix description typos](https://github.com/meshery/schemas/pull/1424) |
-| meshery/meshery | [#24705 · &#91;UI&#93; Fix &quot;manifests&quot; typo in the connection wizard tip](https://github.com/meshery/meshery/pull/24705) |
 
 </details>
 <!-- CONTRIBUTIONS:END -->
