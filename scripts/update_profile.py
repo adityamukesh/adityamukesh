@@ -25,6 +25,23 @@ def foundation(item):
     return FOUNDATIONS.get(repository(item).split('/')[0].lower())
 
 
+def showcase(featured, limit=4):
+    """Pick up to `limit` cards: the newest merge from each foundation project
+    first, so the cards show breadth, then the next newest merges overall."""
+    picked, seen = [], set()
+    for item in featured:
+        project = foundation(item).split(' · ')[0]
+        if project not in seen:
+            seen.add(project)
+            picked.append(item)
+    for item in featured:
+        if len(picked) >= limit:
+            break
+        if item not in picked:
+            picked.append(item)
+    return picked[:limit]
+
+
 def foundation_projects(featured):
     names = sorted({foundation(item).split(' · ')[0] for item in featured})
     if len(names) <= 1:
@@ -127,7 +144,7 @@ def render(merged, opened, username, today):
              f'<p align="center"><b>{len(featured)} merged PRs</b> across {escape(foundation_projects(featured))}</p>',
              '<div align="center">']
     assets = {'assets/generated/dashboard.svg': dashboard(len(merged), projects, len(featured), len(opened))}
-    selected = featured[:4] or merged[:4]
+    selected = showcase(featured) or merged[:4]
     for i, item in enumerate(selected, 1):
         path = f'assets/generated/merge-{i}.svg'
         assets[path] = card(item)

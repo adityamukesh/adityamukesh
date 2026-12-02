@@ -50,6 +50,23 @@ class ProfileTests(unittest.TestCase):
         for svg in assets.values():
             ElementTree.fromstring(svg)
 
+    def test_cards_show_one_merge_per_project_first(self):
+        def at(owner, repo, number, date):
+            item = pr(number, date)
+            item['repository_url'] = f'https://api.github.com/repos/{owner}/{repo}'
+            item['html_url'] = f'https://github.com/{owner}/{repo}/pull/{number}'
+            return item
+        merged = [at('meshery', 'meshsync', 1, '2026-12-01T00:00:00Z'),
+                  at('meshery', 'meshkit', 2, '2026-11-30T00:00:00Z'),
+                  at('meshery', 'schemas', 3, '2026-11-29T00:00:00Z'),
+                  at('kubernetes-sigs', 'kueue', 4, '2026-11-01T00:00:00Z'),
+                  at('valkey-io', 'valkey', 5, '2026-10-01T00:00:00Z')]
+        section, assets = profile.render(merged, [], 'user', '2026-12-02')
+        cards = ' '.join(assets[f'assets/generated/merge-{i}.svg'] for i in range(1, 5))
+        for label in ('MESHERY', 'KUBERNETES', 'VALKEY'):
+            self.assertIn(label, cards)
+        self.assertIn('#2', assets['assets/generated/merge-4.svg'])
+
     def test_missing_markers_fail(self):
         with self.assertRaises(ValueError):
             profile.replace_section('manual profile', 'new')
