@@ -99,11 +99,15 @@
 <br/>
 
 <div align="center">
-<a href="https://github.com/adityamukesh/shopsphere"><img src="assets/card-shopsphere.svg" alt="ShopSphere" width="400"/></a>
-<a href="https://github.com/adityamukesh/dsa--assignment"><img src="assets/card-dsa.svg" alt="DSA &amp; Problem Solving" width="400"/></a>
-<a href="https://github.com/adityamukesh/ADITYA-MUKESH"><img src="assets/card-opensource.svg" alt="Open Source Hub" width="400"/></a>
-<a href="https://github.com/adityamukesh/fintech"><img src="assets/card-fintech.svg" alt="FinTech App" width="400"/></a>
+<a href="https://github.com/adityamukesh/project-1"><img src="assets/card-taskflow.svg" alt="TaskFlow" width="400"/></a>
+<a href="https://github.com/adityamukesh/project-2"><img src="assets/card-spendwise.svg" alt="SpendWise" width="400"/></a>
+<a href="https://github.com/adityamukesh/project-3"><img src="assets/card-snip.svg" alt="Snip" width="400"/></a>
+<a href="https://github.com/adityamukesh/genai-aditya"><img src="assets/card-turbine-rag.svg" alt="Turbine Manual Assistant" width="400"/></a>
+<a href="https://aditya-mukesh.vercel.app"><img src="assets/card-portfolio.svg" alt="3D Portfolio" width="400"/></a>
+<a href="https://github.com/adityamukesh/assignment-6"><img src="assets/card-leave-management.svg" alt="Leave Management" width="400"/></a>
 </div>
+
+<p align="center"><sub><b>TaskFlow</b> <a href="https://project-1-nu-coral.vercel.app">live</a> · <a href="https://github.com/adityamukesh/project-1">code</a> &nbsp;|&nbsp; <b>SpendWise</b> <a href="https://project-2-jade-one.vercel.app">live</a> · <a href="https://github.com/adityamukesh/project-2">code</a> &nbsp;|&nbsp; <b>Snip</b> <a href="https://project-3-kappa-umber.vercel.app">live</a> · <a href="https://github.com/adityamukesh/project-3">code</a> &nbsp;|&nbsp; <b>Turbine Manual Assistant</b> <a href="https://github.com/adityamukesh/genai-aditya">code</a> &nbsp;|&nbsp; <b>3D Portfolio</b> <a href="https://aditya-mukesh.vercel.app">live</a> &nbsp;|&nbsp; <b>Leave Management</b> <a href="https://assignment-6-navy-one.vercel.app">live</a> · <a href="https://github.com/adityamukesh/assignment-6">code</a></sub></p>
 
 <br/>
 
