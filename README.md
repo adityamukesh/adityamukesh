@@ -77,8 +77,8 @@
 
 | Project | Contribution |
 | :--- | :--- |
-| valkey-io/valkey | [#5009 · Deflake Backlog cursor stays pinned repl-compression test](https://github.com/valkey-io/valkey/pull/5009) |
 | meshery/schemas | [#1423 · fix(v1alpha2/relationship): require &quot;allow&quot;, not &quot;alllow&quot;, in selector sets](https://github.com/meshery/schemas/pull/1423) |
+| valkey-io/valkey | [#5009 · Deflake Backlog cursor stays pinned repl-compression test](https://github.com/valkey-io/valkey/pull/5009) |
 | meshery/meshery | [#24679 · &#91;mesheryctl&#93; Add HTTP timeout to connection create context lookup](https://github.com/meshery/meshery/pull/24679) |
 | meshery/meshery | [#24760 · &#91;Tests&#93; Fix typos in connection list e2e titles and meshsync setup output](https://github.com/meshery/meshery/pull/24760) |
 | open-telemetry/opentelemetry-demo | [#4390 · fix(agent): trace the requests vcrpy sends to the real server](https://github.com/open-telemetry/opentelemetry-demo/pull/4390) |
