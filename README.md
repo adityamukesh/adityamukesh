@@ -18,12 +18,12 @@
 <img src="assets/section-contributions.svg" alt="Open Source Contributions" width="830"/>
 
 <!-- CONTRIBUTIONS:START -->
-<p align="center"><img src="assets/generated/dashboard.svg" width="830" alt="33 merged PRs · 21 repositories · 43 open PRs · 17 Linux Foundation/CNCF merges"/></p>
-<p align="center"><sub>Public contributions to other owners’ repositories · refreshed 2026-12-02 · updates daily</sub></p>
+<p align="center"><img src="assets/generated/dashboard.svg" width="830" alt="34 merged PRs · 21 repositories · 42 open PRs · 18 Linux Foundation/CNCF merges"/></p>
+<p align="center"><sub>Public contributions to other owners’ repositories · refreshed 2026-12-03 · updates daily</sub></p>
 <h3 align="center">Linux Foundation &amp; CNCF contributions</h3>
-<p align="center"><b>17 merged PRs</b> across Kubernetes, Meshery, OpenTelemetry and Valkey</p>
+<p align="center"><b>18 merged PRs</b> across Kubernetes, Meshery, OpenTelemetry and Valkey</p>
 <div align="center">
-<a href="https://github.com/meshery/schemas/pull/1422"><img src="assets/generated/merge-1.svg" alt="meshery/schemas #1422 — Fix the dead Weekly Meetings link in CONTRIBUTING.md" width="400"/></a>
+<a href="https://github.com/meshery/schemas/pull/1423"><img src="assets/generated/merge-1.svg" alt="meshery/schemas #1423 — fix(v1alpha2/relationship): require &quot;allow&quot;, not &quot;alllow&quot;, in selector sets" width="400"/></a>
 <a href="https://github.com/open-telemetry/opentelemetry-swift/pull/1318"><img src="assets/generated/merge-2.svg" alt="open-telemetry/opentelemetry-swift #1318 — feat(api): add setUnit and setDescription to metric instrument builders" width="400"/></a>
 <a href="https://github.com/kubernetes-sigs/kueue/pull/17988"><img src="assets/generated/merge-3.svg" alt="kubernetes-sigs/kueue #17988 — test: check that kueuectl deletes the standalone Workload" width="400"/></a>
 <a href="https://github.com/valkey-io/valkey/pull/4843"><img src="assets/generated/merge-4.svg" alt="valkey-io/valkey #4843 — Fix XACKDEL KEEPREF reply for acked entry whose stream item is gone" width="400"/></a>
@@ -34,6 +34,7 @@
 
 | Project | Merged contribution |
 | :--- | :--- |
+| **meshery/schemas** | [#1423 · fix(v1alpha2/relationship): require &quot;allow&quot;, not &quot;alllow&quot;, in selector sets](https://github.com/meshery/schemas/pull/1423) |
 | **meshery/schemas** | [#1422 · Fix the dead Weekly Meetings link in CONTRIBUTING.md](https://github.com/meshery/schemas/pull/1422) |
 | **meshery/meshsync** | [#640 · &#91;MeshSync&#93; Fix misspellings in config and informer error messages](https://github.com/meshery/meshsync/pull/640) |
 | **meshery/meshsync** | [#641 · &#91;MeshSync&#93; Fix typos in comments, test messages, and the gitflow guide](https://github.com/meshery/meshsync/pull/641) |
@@ -77,16 +78,16 @@
 
 | Project | Contribution |
 | :--- | :--- |
-| meshery/schemas | [#1423 · fix(v1alpha2/relationship): require &quot;allow&quot;, not &quot;alllow&quot;, in selector sets](https://github.com/meshery/schemas/pull/1423) |
-| valkey-io/valkey | [#5009 · Deflake Backlog cursor stays pinned repl-compression test](https://github.com/valkey-io/valkey/pull/5009) |
-| meshery/meshery | [#24679 · &#91;mesheryctl&#93; Add HTTP timeout to connection create context lookup](https://github.com/meshery/meshery/pull/24679) |
-| meshery/meshery | [#24760 · &#91;Tests&#93; Fix typos in connection list e2e titles and meshsync setup output](https://github.com/meshery/meshery/pull/24760) |
-| open-telemetry/opentelemetry-demo | [#4390 · fix(agent): trace the requests vcrpy sends to the real server](https://github.com/open-telemetry/opentelemetry-demo/pull/4390) |
-| metal3-io/ironic-image | [#1334 · ✨ Publish multi-arch (amd64/arm64) ironic images](https://github.com/metal3-io/ironic-image/pull/1334) |
 | open-telemetry/opentelemetry-helm-charts | [#2583 · docs(opentelemetry-ebpf-instrumentation): fix external ConfigMap key in instructions](https://github.com/open-telemetry/opentelemetry-helm-charts/pull/2583) |
+| kyverno/policies | [#1768 · feat(other-mpol): add add-node-affinity MutatingPolicy](https://github.com/kyverno/policies/pull/1768) |
+| open-telemetry/otel-arrow | [#4575 · perf(query-engine): skip selection vectors for scalar predicates](https://github.com/open-telemetry/otel-arrow/pull/4575) |
+| meshery/meshery | [#24760 · &#91;Tests&#93; Fix typos in connection list e2e titles and meshsync setup output](https://github.com/meshery/meshery/pull/24760) |
+| meshery/meshery | [#24679 · &#91;mesheryctl&#93; Add HTTP timeout to connection create context lookup](https://github.com/meshery/meshery/pull/24679) |
+| valkey-io/valkey | [#5009 · Deflake Backlog cursor stays pinned repl-compression test](https://github.com/valkey-io/valkey/pull/5009) |
+| hiero-ledger/hiero-json-rpc-relay | [#6047 · ci: use standard bash syntax in workflows and scripts](https://github.com/hiero-ledger/hiero-json-rpc-relay/pull/6047) |
+| metal3-io/ironic-image | [#1334 · ✨ Publish multi-arch (amd64/arm64) ironic images](https://github.com/metal3-io/ironic-image/pull/1334) |
+| open-telemetry/opentelemetry-demo | [#4390 · fix(agent): trace the requests vcrpy sends to the real server](https://github.com/open-telemetry/opentelemetry-demo/pull/4390) |
 | meshery/meshkit | [#1214 · docs: fix typos in code comments](https://github.com/meshery/meshkit/pull/1214) |
-| meshery/meshkit | [#1211 · docs: fix typos in the utils README and the gitflow guide](https://github.com/meshery/meshkit/pull/1211) |
-| meshery/meshery.io | [#3331 · Fix dead Screenshot Service link in the v0.7 release post](https://github.com/meshery/meshery.io/pull/3331) |
 
 </details>
 <!-- CONTRIBUTIONS:END -->
