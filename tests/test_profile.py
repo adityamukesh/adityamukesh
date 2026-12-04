@@ -50,6 +50,20 @@ class ProfileTests(unittest.TestCase):
         for svg in assets.values():
             ElementTree.fromstring(svg)
 
+    def test_kubevirt_and_hiero_are_foundations(self):
+        virt = pr(8)
+        virt['repository_url'] = 'https://api.github.com/repos/kubevirt/ipam-extensions'
+        hiero = pr(9)
+        hiero['repository_url'] = 'https://api.github.com/repos/hiero-ledger/hiero-sdk-tck'
+        section, assets = profile.render([virt, hiero], [], 'user', '2026-12-04')
+        self.assertEqual(profile.foundation(virt), 'KubeVirt · CNCF')
+        self.assertEqual(profile.foundation(hiero), 'Hiero · LF Decentralized Trust')
+        self.assertIn('2 merged PRs</b> across Hiero and KubeVirt', section)
+        self.assertTrue(any('KUBEVIRT' in svg for svg in assets.values()))
+        self.assertTrue(any('HIERO' in svg for svg in assets.values()))
+        for svg in assets.values():
+            ElementTree.fromstring(svg)
+
     def test_cards_show_one_merge_per_project_first(self):
         def at(owner, repo, number, date):
             item = pr(number, date)

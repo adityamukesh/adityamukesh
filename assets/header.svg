@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="830" height="348" viewBox="0 0 830 348" role="img" aria-labelledby="title desc">
 <title id="title">Aditya Mukesh — Building useful software, in the open.</title>
-<desc id="desc">Open-source contributor focused on performance, reliability and developer tooling. Merged work in Kubernetes, OpenTelemetry, Valkey and Meshery.</desc>
+<desc id="desc">Open-source contributor focused on performance, reliability and developer tooling. Merged work in Kubernetes, OpenTelemetry, Valkey, Meshery and KubeVirt.</desc>
 <defs>
 <linearGradient id="ink"><stop stop-color="#f8fafc"/><stop offset="1" stop-color="#a5b4fc"/></linearGradient>
 <linearGradient id="edge"><stop stop-color="#5eead4"/><stop offset=".5" stop-color="#818cf8"/><stop offset="1" stop-color="#c084fc"/></linearGradient>
@@ -30,6 +30,8 @@ text{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,san
 <text x="299" y="292" font-size="12" fill="#5eead4">Valkey</text>
 <rect x="370" y="273" width="90" height="29" rx="7" fill="#0b2622"/>
 <text x="385" y="292" font-size="12" fill="#00b39f">Meshery</text>
+<rect x="470" y="273" width="86" height="29" rx="7" fill="#0c2433"/>
+<text x="485" y="292" font-size="12" fill="#38bdf8">KubeVirt</text>
 <text x="535" y="261" class="mono" font-size="11" fill="#7486a1">// the workflow</text>
 <text x="535" y="287" class="mono" font-size="12" fill="#c4b5fd">understand → build → verify</text>
 <text x="535" y="312" class="mono" font-size="12" fill="#c4b5fd">→ contribute</text><rect class="cursor" x="638" y="301" width="7" height="13" fill="#5eead4"/>

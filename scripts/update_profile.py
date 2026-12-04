@@ -18,6 +18,8 @@ FOUNDATIONS = {
     'open-telemetry': 'OpenTelemetry · CNCF',
     'valkey-io': 'Valkey · Linux Foundation',
     'meshery': 'Meshery · CNCF',
+    'kubevirt': 'KubeVirt · CNCF',
+    'hiero-ledger': 'Hiero · LF Decentralized Trust',
 }
 
 
@@ -107,6 +109,8 @@ def card(item):
         'open-telemetry': ('#fbbf24', 'OPENTELEMETRY'),
         'valkey-io': ('#5eead4', 'VALKEY'),
         'meshery': ('#00b39f', 'MESHERY'),
+        'kubevirt': ('#38bdf8', 'KUBEVIRT'),
+        'hiero-ledger': ('#f9a8d4', 'HIERO'),
     }.get(owner, ('#c4b5fd', 'OPEN SOURCE'))
     return f'''<svg xmlns="http://www.w3.org/2000/svg" width="400" height="182" viewBox="0 0 400 182" role="img">
 <title>{escape(repo)} #{item['number']} — {title}</title>
