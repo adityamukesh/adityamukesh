@@ -18,8 +18,8 @@
 <img src="assets/section-contributions.svg" alt="Open Source Contributions" width="830"/>
 
 <!-- CONTRIBUTIONS:START -->
-<p align="center"><img src="assets/generated/dashboard.svg" width="830" alt="34 merged PRs · 21 repositories · 42 open PRs · 18 Linux Foundation/CNCF merges"/></p>
-<p align="center"><sub>Public contributions to other owners’ repositories · refreshed 2026-12-03 · updates daily</sub></p>
+<p align="center"><img src="assets/generated/dashboard.svg" width="830" alt="34 merged PRs · 21 repositories · 48 open PRs · 18 Linux Foundation/CNCF merges"/></p>
+<p align="center"><sub>Public contributions to other owners’ repositories · refreshed 2026-12-04 · updates daily</sub></p>
 <h3 align="center">Linux Foundation &amp; CNCF contributions</h3>
 <p align="center"><b>18 merged PRs</b> across Kubernetes, Meshery, OpenTelemetry and Valkey</p>
 <div align="center">
@@ -78,16 +78,16 @@
 
 | Project | Contribution |
 | :--- | :--- |
-| open-telemetry/opentelemetry-helm-charts | [#2583 · docs(opentelemetry-ebpf-instrumentation): fix external ConfigMap key in instructions](https://github.com/open-telemetry/opentelemetry-helm-charts/pull/2583) |
 | kyverno/policies | [#1768 · feat(other-mpol): add add-node-affinity MutatingPolicy](https://github.com/kyverno/policies/pull/1768) |
-| open-telemetry/otel-arrow | [#4575 · perf(query-engine): skip selection vectors for scalar predicates](https://github.com/open-telemetry/otel-arrow/pull/4575) |
-| meshery/meshery | [#24760 · &#91;Tests&#93; Fix typos in connection list e2e titles and meshsync setup output](https://github.com/meshery/meshery/pull/24760) |
-| meshery/meshery | [#24679 · &#91;mesheryctl&#93; Add HTTP timeout to connection create context lookup](https://github.com/meshery/meshery/pull/24679) |
-| valkey-io/valkey | [#5009 · Deflake Backlog cursor stays pinned repl-compression test](https://github.com/valkey-io/valkey/pull/5009) |
-| hiero-ledger/hiero-json-rpc-relay | [#6047 · ci: use standard bash syntax in workflows and scripts](https://github.com/hiero-ledger/hiero-json-rpc-relay/pull/6047) |
-| metal3-io/ironic-image | [#1334 · ✨ Publish multi-arch (amd64/arm64) ironic images](https://github.com/metal3-io/ironic-image/pull/1334) |
 | open-telemetry/opentelemetry-demo | [#4390 · fix(agent): trace the requests vcrpy sends to the real server](https://github.com/open-telemetry/opentelemetry-demo/pull/4390) |
-| meshery/meshkit | [#1214 · docs: fix typos in code comments](https://github.com/meshery/meshkit/pull/1214) |
+| meshery/meshery | [#24902 · fix(ui): report size-audit paths with forward slashes on every platform](https://github.com/meshery/meshery/pull/24902) |
+| meshery/meshery | [#24935 · fix(ui): use forward-slash paths in the MUI and hex audits on Windows](https://github.com/meshery/meshery/pull/24935) |
+| hiero-ledger/hiero-sdk-tck | [#921 · fix: query allowances by owner in spender-side allowance checks](https://github.com/hiero-ledger/hiero-sdk-tck/pull/921) |
+| hiero-ledger/hiero-sdk-tck | [#920 · docs: explain why an empty topic message fails with an SDK internal error](https://github.com/hiero-ledger/hiero-sdk-tck/pull/920) |
+| hiero-ledger/hiero-sdk-tck | [#919 · docs: document the setOperator JSON-RPC method](https://github.com/hiero-ledger/hiero-sdk-tck/pull/919) |
+| hiero-ledger/hiero-json-rpc-relay | [#6047 · ci: use standard bash syntax in workflows and scripts](https://github.com/hiero-ledger/hiero-json-rpc-relay/pull/6047) |
+| meshery/meshery | [#24901 · fix(mesheryctl): reject --file combined with a positional path in model generate](https://github.com/meshery/meshery/pull/24901) |
+| kubevirt/ipam-extensions | [#188 · test: drop envtest from VM and VMI controller unit tests](https://github.com/kubevirt/ipam-extensions/pull/188) |
 
 </details>
 <!-- CONTRIBUTIONS:END -->
