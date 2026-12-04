@@ -18,12 +18,12 @@
 <img src="assets/section-contributions.svg" alt="Open Source Contributions" width="830"/>
 
 <!-- CONTRIBUTIONS:START -->
-<p align="center"><img src="assets/generated/dashboard.svg" width="830" alt="37 merged PRs · 22 repositories · 53 open PRs · 21 Linux Foundation/CNCF merges"/></p>
+<p align="center"><img src="assets/generated/dashboard.svg" width="830" alt="40 merged PRs · 25 repositories · 53 open PRs · 24 Linux Foundation/CNCF merges"/></p>
 <p align="center"><sub>Public contributions to other owners’ repositories · refreshed 2026-12-04 · updates daily</sub></p>
 <h3 align="center">Linux Foundation &amp; CNCF contributions</h3>
-<p align="center"><b>21 merged PRs</b> across KubeVirt, Kubernetes, Meshery, OpenTelemetry and Valkey</p>
+<p align="center"><b>24 merged PRs</b> across KubeVirt, Kubernetes, Meshery, OpenTelemetry and Valkey</p>
 <div align="center">
-<a href="https://github.com/meshery/meshery-operator/pull/987"><img src="assets/generated/merge-1.svg" alt="meshery/meshery-operator #987 — [CI] Point the issue/remind community member link at the community page" width="400"/></a>
+<a href="https://github.com/meshery/pvtr/pull/14"><img src="assets/generated/merge-1.svg" alt="meshery/pvtr #14 — [CI] Point the issue/remind community member link at the community page" width="400"/></a>
 <a href="https://github.com/kubevirt/ipam-extensions/pull/188"><img src="assets/generated/merge-2.svg" alt="kubevirt/ipam-extensions #188 — test: drop envtest from VM and VMI controller unit tests" width="400"/></a>
 <a href="https://github.com/open-telemetry/opentelemetry-swift/pull/1318"><img src="assets/generated/merge-3.svg" alt="open-telemetry/opentelemetry-swift #1318 — feat(api): add setUnit and setDescription to metric instrument builders" width="400"/></a>
 <a href="https://github.com/kubernetes-sigs/kueue/pull/17988"><img src="assets/generated/merge-4.svg" alt="kubernetes-sigs/kueue #17988 — test: check that kueuectl deletes the standalone Workload" width="400"/></a>
@@ -34,6 +34,9 @@
 
 | Project | Merged contribution |
 | :--- | :--- |
+| **meshery/pvtr** | [#14 · &#91;CI&#93; Point the issue/remind community member link at the community page](https://github.com/meshery/pvtr/pull/14) |
+| **meshery/scoop-bucket** | [#45 · &#91;CI&#93; Fix the issue/remind community member link](https://github.com/meshery/scoop-bucket/pull/45) |
+| **meshery/play** | [#338 · &#91;CI&#93; Point the issue/remind community member link at the community page](https://github.com/meshery/play/pull/338) |
 | **meshery/meshery-operator** | [#987 · &#91;CI&#93; Point the issue/remind community member link at the community page](https://github.com/meshery/meshery-operator/pull/987) |
 | **kubevirt/ipam-extensions** | [#188 · test: drop envtest from VM and VMI controller unit tests](https://github.com/kubevirt/ipam-extensions/pull/188) |
 | **meshery/meshsync** | [#664 · &#91;CI&#93; Point the component/ui label comment at the current E2E testing guide](https://github.com/meshery/meshsync/pull/664) |
@@ -82,10 +85,10 @@
 | Project | Contribution |
 | :--- | :--- |
 | meshery/meshsync | [#666 · &#91;CI&#93; Point the issue/remind community member link at the community page](https://github.com/meshery/meshsync/pull/666) |
-| meshery/schemas | [#1447 · ci: point the component/ui label comment at the current E2E testing guide](https://github.com/meshery/schemas/pull/1447) |
+| meshery/.github | [#71 · &#91;CI&#93; Fix dead links in the label-commenter comments](https://github.com/meshery/.github/pull/71) |
+| meshery/schemas | [#1447 · ci: fix dead links in the label-commenter comments](https://github.com/meshery/schemas/pull/1447) |
 | meshery/meshery.io | [#3372 · &#91;CI&#93; Fix dead links in the label-commenter comments](https://github.com/meshery/meshery.io/pull/3372) |
 | meshery/meshkit | [#1235 · ci: point the component/ui label comment at the current E2E testing guide](https://github.com/meshery/meshkit/pull/1235) |
-| meshery/.github | [#71 · &#91;CI&#93; Point the issue/remind community member link at the community page](https://github.com/meshery/.github/pull/71) |
 | meshery/meshery | [#24901 · fix(mesheryctl): reject --file combined with a positional path in model generate](https://github.com/meshery/meshery/pull/24901) |
 | hiero-ledger/hiero-sdk-tck | [#920 · docs: explain why an empty topic message fails with an SDK internal error](https://github.com/hiero-ledger/hiero-sdk-tck/pull/920) |
 | meshery/meshery | [#24963 · fix(ui): do not show or fetch views without KanvasViewViews in SpacesSwitcher](https://github.com/meshery/meshery/pull/24963) |
