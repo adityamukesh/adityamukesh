@@ -18,12 +18,12 @@
 <img src="assets/section-contributions.svg" alt="Open Source Contributions" width="830"/>
 
 <!-- CONTRIBUTIONS:START -->
-<p align="center"><img src="assets/generated/dashboard.svg" width="830" alt="43 merged PRs · 26 repositories · 61 open PRs · 27 Linux Foundation/CNCF merges"/></p>
+<p align="center"><img src="assets/generated/dashboard.svg" width="830" alt="44 merged PRs · 27 repositories · 60 open PRs · 28 Linux Foundation/CNCF merges"/></p>
 <p align="center"><sub>Public contributions to other owners’ repositories · refreshed 2026-12-05 · updates daily</sub></p>
 <h3 align="center">Linux Foundation &amp; CNCF contributions</h3>
-<p align="center"><b>27 merged PRs</b> across KubeVirt, Kubernetes, Meshery, OpenTelemetry and Valkey</p>
+<p align="center"><b>28 merged PRs</b> across KubeVirt, Kubernetes, Meshery, OpenTelemetry and Valkey</p>
 <div align="center">
-<a href="https://github.com/meshery/meshery.io/pull/3331"><img src="assets/generated/merge-1.svg" alt="meshery/meshery.io #3331 — Fix dead Screenshot Service link in the v0.7 release post" width="400"/></a>
+<a href="https://github.com/meshery/meshkit/pull/1238"><img src="assets/generated/merge-1.svg" alt="meshery/meshkit #1238 — [Docs] Fix retired GitHub learning links and the Repository Overview link" width="400"/></a>
 <a href="https://github.com/open-telemetry/opentelemetry-helm-charts/pull/2583"><img src="assets/generated/merge-2.svg" alt="open-telemetry/opentelemetry-helm-charts #2583 — docs(opentelemetry-ebpf-instrumentation): fix external ConfigMap key in instructions" width="400"/></a>
 <a href="https://github.com/kubevirt/ipam-extensions/pull/188"><img src="assets/generated/merge-3.svg" alt="kubevirt/ipam-extensions #188 — test: drop envtest from VM and VMI controller unit tests" width="400"/></a>
 <a href="https://github.com/kubernetes-sigs/kueue/pull/17988"><img src="assets/generated/merge-4.svg" alt="kubernetes-sigs/kueue #17988 — test: check that kueuectl deletes the standalone Workload" width="400"/></a>
@@ -34,6 +34,7 @@
 
 | Project | Merged contribution |
 | :--- | :--- |
+| **meshery/meshkit** | [#1238 · &#91;Docs&#93; Fix retired GitHub learning links and the Repository Overview link](https://github.com/meshery/meshkit/pull/1238) |
 | **meshery/meshery.io** | [#3331 · Fix dead Screenshot Service link in the v0.7 release post](https://github.com/meshery/meshery.io/pull/3331) |
 | **meshery/meshery.io** | [#3372 · &#91;CI&#93; Fix dead links in the label-commenter comments](https://github.com/meshery/meshery.io/pull/3372) |
 | **open-telemetry/opentelemetry-helm-charts** | [#2583 · docs(opentelemetry-ebpf-instrumentation): fix external ConfigMap key in instructions](https://github.com/open-telemetry/opentelemetry-helm-charts/pull/2583) |
@@ -87,7 +88,9 @@
 
 | Project | Contribution |
 | :--- | :--- |
-| meshery/meshkit | [#1238 · &#91;Docs&#93; Fix retired GitHub learning links and the Repository Overview link](https://github.com/meshery/meshkit/pull/1238) |
+| meshery/meshery | [#24964 · fix(ui): keep dashboard action button names stable while tooltips are open](https://github.com/meshery/meshery/pull/24964) |
+| meshery/meshkit | [#1211 · docs: fix typos in utils readme and gitflow contributing guide](https://github.com/meshery/meshkit/pull/1211) |
+| meshery/meshkit | [#1235 · ci: point the component/ui label comment at the current E2E testing guide](https://github.com/meshery/meshkit/pull/1235) |
 | meshery/meshery.io | [#3380 · &#91;Docs&#93; Remove the dead CNCF Meshery Community RSVP link from README](https://github.com/meshery/meshery.io/pull/3380) |
 | meshery/schemas | [#1451 · &#91;Docs&#93; Fix dead handbook and models links in the issue templates](https://github.com/meshery/schemas/pull/1451) |
 | meshery/meshery-operator | [#993 · &#91;Docs&#93; Fix the Build &amp; Release link in the issue templates](https://github.com/meshery/meshery-operator/pull/993) |
@@ -95,8 +98,6 @@
 | meshery/play | [#340 · &#91;Docs&#93; Replace retired GitHub learning links in CONTRIBUTING.md](https://github.com/meshery/play/pull/340) |
 | meshery/scoop-bucket | [#47 · &#91;Docs&#93; Fix the Scoop docs and Repository Overview links in README](https://github.com/meshery/scoop-bucket/pull/47) |
 | meshery/meshery-operator | [#991 · &#91;Docs&#93; Fix the community member form link in README](https://github.com/meshery/meshery-operator/pull/991) |
-| meshery/meshery-adapter-library | [#217 · &#91;Docs&#93; Fix the Contributor Welcome Guide and GitHub learning links](https://github.com/meshery/meshery-adapter-library/pull/217) |
-| meshery/meet | [#33 · &#91;Docs&#93; Fix dead kubectl and GitHub learning links in CONTRIBUTING.md](https://github.com/meshery/meet/pull/33) |
 
 </details>
 <!-- CONTRIBUTIONS:END -->
