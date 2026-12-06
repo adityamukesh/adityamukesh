@@ -18,12 +18,12 @@
 <img src="assets/section-contributions.svg" alt="Open Source Contributions" width="830"/>
 
 <!-- CONTRIBUTIONS:START -->
-<p align="center"><img src="assets/generated/dashboard.svg" width="830" alt="67 merged PRs · 43 repositories · 82 open PRs · 51 Linux Foundation/CNCF merges"/></p>
+<p align="center"><img src="assets/generated/dashboard.svg" width="830" alt="69 merged PRs · 44 repositories · 80 open PRs · 53 Linux Foundation/CNCF merges"/></p>
 <p align="center"><sub>Public contributions to other owners’ repositories · refreshed 2026-12-06 · updates daily</sub></p>
 <h3 align="center">Linux Foundation &amp; CNCF contributions</h3>
-<p align="center"><b>51 merged PRs</b> across KubeVirt, Kubernetes, Meshery, OpenTelemetry and Valkey</p>
+<p align="center"><b>53 merged PRs</b> across KubeVirt, Kubernetes, Meshery, OpenTelemetry and Valkey</p>
 <div align="center">
-<a href="https://github.com/meshery-extensions/meshery-cilium/pull/214"><img src="assets/generated/merge-1.svg" alt="meshery-extensions/meshery-cilium #214 — [Docs] Fix dead links in issue templates and CONTRIBUTING.md" width="400"/></a>
+<a href="https://github.com/meshery/meshery.io/pull/3380"><img src="assets/generated/merge-1.svg" alt="meshery/meshery.io #3380 — [Docs] Remove the dead CNCF Meshery Community RSVP link from README" width="400"/></a>
 <a href="https://github.com/open-telemetry/opentelemetry-helm-charts/pull/2583"><img src="assets/generated/merge-2.svg" alt="open-telemetry/opentelemetry-helm-charts #2583 — docs(opentelemetry-ebpf-instrumentation): fix external ConfigMap key in instructions" width="400"/></a>
 <a href="https://github.com/kubevirt/ipam-extensions/pull/188"><img src="assets/generated/merge-3.svg" alt="kubevirt/ipam-extensions #188 — test: drop envtest from VM and VMI controller unit tests" width="400"/></a>
 <a href="https://github.com/kubernetes-sigs/kueue/pull/17988"><img src="assets/generated/merge-4.svg" alt="kubernetes-sigs/kueue #17988 — test: check that kueuectl deletes the standalone Workload" width="400"/></a>
@@ -34,6 +34,8 @@
 
 | Project | Merged contribution |
 | :--- | :--- |
+| **meshery/meshery.io** | [#3380 · &#91;Docs&#93; Remove the dead CNCF Meshery Community RSVP link from README](https://github.com/meshery/meshery.io/pull/3380) |
+| **meshery-extensions/meshery-nsm** | [#216 · &#91;Docs&#93; Fix the dead Build &amp; Release link and typos](https://github.com/meshery-extensions/meshery-nsm/pull/216) |
 | **meshery-extensions/meshery-cilium** | [#214 · &#91;Docs&#93; Fix dead links in issue templates and CONTRIBUTING.md](https://github.com/meshery-extensions/meshery-cilium/pull/214) |
 | **meshery-extensions/kubectl-kanvas-snapshot** | [#64 · &#91;Docs&#93; Fix dead links in contributor docs and templates](https://github.com/meshery-extensions/kubectl-kanvas-snapshot/pull/64) |
 | **meshery-extensions/meshery-app-mesh** | [#210 · &#91;Chore&#93; Fix &quot;registeration&quot;, &quot;appropropriate&quot; and other typos](https://github.com/meshery-extensions/meshery-app-mesh/pull/210) |
@@ -111,6 +113,7 @@
 
 | Project | Contribution |
 | :--- | :--- |
+| meshery-extensions/meshery-istio | [#779 · &#91;Chore&#93; Fix &quot;registeration&quot;, &quot;Overidden&quot; and other typos in logs and comments](https://github.com/meshery-extensions/meshery-istio/pull/779) |
 | meshery-extensions/meshery-traefik-mesh | [#369 · &#91;Docs&#93; Point the README Docker Pulls badge at meshery/meshery-traefik-mesh](https://github.com/meshery-extensions/meshery-traefik-mesh/pull/369) |
 | meshery-extensions/digitalocean-academy | [#132 · &#91;CI&#93; Fix invalid YAML and the dead welcome guide link in .github/config.yml](https://github.com/meshery-extensions/digitalocean-academy/pull/132) |
 | meshery-extensions/meshery-cilium | [#212 · &#91;Chore&#93; Fix &quot;prasing&quot;, &quot;vaild&quot; and other typos in errors, logs and comments](https://github.com/meshery-extensions/meshery-cilium/pull/212) |
@@ -120,7 +123,6 @@
 | meshery-extensions/meshery-traefik-mesh | [#365 · &#91;Chore&#93; Fix &quot;registeration&quot;, &quot;prividers&quot; and &quot;intance&quot; typos](https://github.com/meshery-extensions/meshery-traefik-mesh/pull/365) |
 | meshery-extensions/.github | [#50 · &#91;Docs&#93; Fix the Helm CLI Plugin link in the organization profile](https://github.com/meshery-extensions/.github/pull/50) |
 | meshery-extensions/kubectl-kanvas-snapshot | [#62 · &#91;Docs&#93; Fix README typos and dead Meshery Extensions links](https://github.com/meshery-extensions/kubectl-kanvas-snapshot/pull/62) |
-| meshery-extensions/meshery-nsm | [#216 · &#91;Docs&#93; Fix the dead Build &amp; Release link and typos](https://github.com/meshery-extensions/meshery-nsm/pull/216) |
 
 </details>
 <!-- CONTRIBUTIONS:END -->
