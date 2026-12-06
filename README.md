@@ -18,7 +18,7 @@
 <img src="assets/section-contributions.svg" alt="Open Source Contributions" width="830"/>
 
 <!-- CONTRIBUTIONS:START -->
-<p align="center"><img src="assets/generated/dashboard.svg" width="830" alt="49 merged PRs · 28 repositories · 64 open PRs · 33 Linux Foundation/CNCF merges"/></p>
+<p align="center"><img src="assets/generated/dashboard.svg" width="830" alt="53 merged PRs · 32 repositories · 75 open PRs · 33 Linux Foundation/CNCF merges"/></p>
 <p align="center"><sub>Public contributions to other owners’ repositories · refreshed 2026-12-06 · updates daily</sub></p>
 <h3 align="center">Linux Foundation &amp; CNCF contributions</h3>
 <p align="center"><b>33 merged PRs</b> across KubeVirt, Kubernetes, Meshery, OpenTelemetry and Valkey</p>
@@ -34,6 +34,10 @@
 
 | Project | Merged contribution |
 | :--- | :--- |
+| meshery-extensions/meshery-linkerd | [#675 · &#91;CI&#93; Fix the 404 community member link in label comments](https://github.com/meshery-extensions/meshery-linkerd/pull/675) |
+| meshery-extensions/meshery-mcp-server | [#97 · &#91;Docs&#93; Fix dead DCO and MCP specification links in workflows](https://github.com/meshery-extensions/meshery-mcp-server/pull/97) |
+| meshery-extensions/meshery-istio | [#781 · &#91;Docs&#93; Fix dead links in issue templates and label comments](https://github.com/meshery-extensions/meshery-istio/pull/781) |
+| meshery-extensions/tcslabs-academy | [#80 · &#91;Docs&#93; Fix dead GitHub learning and E2E test guide links](https://github.com/meshery-extensions/tcslabs-academy/pull/80) |
 | **meshery/play** | [#343 · &#91;Chore&#93; Fix the &quot;classs&quot; typo in Accordion component comments](https://github.com/meshery/play/pull/343) |
 | **meshery/meshery.io** | [#3401 · &#91;Chore&#93; Fix the Gitpod docs link and a typo in config file comments](https://github.com/meshery/meshery.io/pull/3401) |
 | **meshery/meshery-adapter-library** | [#221 · &#91;Docs&#93; Point the newcomers welcome guide links at the Meshery newcomers page](https://github.com/meshery/meshery-adapter-library/pull/221) |
@@ -93,16 +97,16 @@
 
 | Project | Contribution |
 | :--- | :--- |
-| kubernetes-sigs/kubernetes-mixin | [#1340 · Fix the KubeCPUOvercommit and KubeMemoryOvercommit](https://github.com/kubernetes-sigs/kubernetes-mixin/pull/1340) |
-| meshery/meshsync | [#671 · &#91;Docs&#93; Pin the design spec GQLSubscription links to a meshery/meshery permalink](https://github.com/meshery/meshsync/pull/671) |
-| meshery/meshsync | [#669 · &#91;Docs&#93; Fix the meshery.io contributing link in the bug report template](https://github.com/meshery/meshsync/pull/669) |
-| meshery/.github | [#73 · &#91;Docs&#93; Fix dead MeshModel, schema and image links in the MeshModel issue template](https://github.com/meshery/.github/pull/73) |
-| meshery/meet | [#35 · &#91;Docs&#93; Remove the dead Gurubase badge from the README](https://github.com/meshery/meet/pull/35) |
-| meshery/meshkit | [#1235 · ci: point the component/ui label comment at the current E2E testing guide](https://github.com/meshery/meshkit/pull/1235) |
-| meshery/meshery-adapter-library | [#219 · &#91;Docs&#93; Fix typos in CONTRIBUTING-gitflow.md and adapter comments](https://github.com/meshery/meshery-adapter-library/pull/219) |
-| meshery/meshery.io | [#3380 · &#91;Docs&#93; Remove the dead CNCF Meshery Community RSVP link from README](https://github.com/meshery/meshery.io/pull/3380) |
-| meshery/meshery-operator | [#991 · &#91;Docs&#93; Fix the community member form link in README](https://github.com/meshery/meshery-operator/pull/991) |
-| meshery/meshkit | [#1211 · docs: fix typos in utils readme and gitflow contributing guide](https://github.com/meshery/meshkit/pull/1211) |
+| meshery-extensions/meshery-kuma | [#514 · &#91;Chore&#93; Fix typos in error messages, log line and bug report template](https://github.com/meshery-extensions/meshery-kuma/pull/514) |
+| meshery-extensions/shape-builder | [#245 · &#91;Docs&#93; Fix the dead Models Repository link in the Models issue template](https://github.com/meshery-extensions/shape-builder/pull/245) |
+| meshery/meshery | [#24902 · fix(ui): report size-audit paths with forward slashes on every platform](https://github.com/meshery/meshery/pull/24902) |
+| meshery-extensions/meshery-kuma | [#516 · &#91;CI&#93; Fix the 404 community member link in label comments](https://github.com/meshery-extensions/meshery-kuma/pull/516) |
+| meshery-extensions/meshery-academy | [#184 · &#91;Docs&#93; Fix dead GitHub learning and E2E test guide links](https://github.com/meshery-extensions/meshery-academy/pull/184) |
+| meshery-extensions/digitalocean-academy | [#128 · &#91;Docs&#93; Fix dead GitHub learning and E2E test guide links](https://github.com/meshery-extensions/digitalocean-academy/pull/128) |
+| meshery-extensions/meshery-istio | [#779 · &#91;Chore&#93; Fix &quot;registeration&quot;, &quot;Overidden&quot; and other typos in logs and comments](https://github.com/meshery-extensions/meshery-istio/pull/779) |
+| meshery-extensions/meshery-linkerd | [#673 · &#91;Chore&#93; Fix &quot;defaut&quot;, &quot;Overiding&quot; and other comment typos](https://github.com/meshery-extensions/meshery-linkerd/pull/673) |
+| meshery-extensions/meshery-adapter-template | [#90 · &#91;Chore&#93; Fix &quot;intance&quot;, &quot;intializes&quot; and &quot;documenation&quot; typos](https://github.com/meshery-extensions/meshery-adapter-template/pull/90) |
+| meshery-extensions/meshery-academy | [#182 · &#91;Docs&#93; Fix &quot;Knowledgable&quot; and other typos in certification content](https://github.com/meshery-extensions/meshery-academy/pull/182) |
 
 </details>
 <!-- CONTRIBUTIONS:END -->
