@@ -10,6 +10,7 @@ import time
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from design3d import INK, MUTED, SOFT, THIRD, Canvas, iso_cube, mix, slab
+from versioning import stamp_file
 
 ROOT = Path(__file__).resolve().parents[1]
 
@@ -109,6 +110,7 @@ def main():
     cache.write_text(json.dumps(stats, indent=2, sort_keys=True) + '\n')
     for path, svg in render(stats, today).items():
         (ROOT / path).write_text(svg)
+    stamp_file(ROOT)
     return bool(failed)
 
 

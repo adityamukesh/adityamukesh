@@ -11,6 +11,7 @@ import sys
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from design3d import (AMBER, BLUE, CYAN, HALF, INK, MESHERY, MINT, MUTED, PINK, QUARTER, SKY, SOFT, TEAL,
                       VIOLET, Canvas, iso_cube, keycap, mix, rule, slab, wrap)
+from versioning import stamp_file, versioned
 
 ROOT = Path(__file__).resolve().parents[1]
 START = '<!-- CONTRIBUTIONS:START -->'
@@ -141,7 +142,8 @@ def render(merged, opened, username, today):
     others = [item for item in merged if not foundation(item)]
     stats = dashboard(len(merged), projects, len(featured), len(opened))
     lines = [START, '<p align="center">']
-    lines += [f'<img src="{path}" width="{QUARTER}" alt="{value} {alt}"/>' for path, (value, alt, _) in stats.items()]
+    lines += [f'<img src="{versioned(path, svg)}" width="{QUARTER}" alt="{value} {alt}"/>'
+              for path, (value, alt, svg) in stats.items()]
     lines += ['</p>',
               f'<p align="center"><sub>Public contributions to other owners’ repositories · refreshed {today} · updates daily</sub></p>',
               '<h3 align="center">Linux Foundation &amp; CNCF contributions</h3>',
@@ -152,7 +154,7 @@ def render(merged, opened, username, today):
     for i, item in enumerate(selected, 1):
         path = f'assets/generated/merge-{i}.svg'
         assets[path] = card(item)
-        lines.append(f'<a href="{escape(item["html_url"], quote=True)}"><img src="{path}" alt="{escape(repository(item) + " #" + str(item["number"]) + " — " + item["title"], quote=True)}" width="{HALF}"/></a>')
+        lines.append(f'<a href="{escape(item["html_url"], quote=True)}"><img src="{versioned(path, assets[path])}" alt="{escape(repository(item) + " #" + str(item["number"]) + " — " + item["title"], quote=True)}" width="{HALF}"/></a>')
     lines.extend(['</div>', '', '<details>', '<summary><b>Explore all merged contributions ↗</b></summary>', '', '| Project | Merged contribution |', '| :--- | :--- |'])
     for item in merged:
         label = escape(item['title']).replace('|', '&#124;').replace('[', '&#91;').replace(']', '&#93;').replace('\n', ' ')
@@ -196,6 +198,7 @@ def main():
         if old.relative_to(ROOT).as_posix() not in assets:
             old.unlink()
     readme.write_text(updated)
+    stamp_file(ROOT)
 
 
 if __name__ == '__main__':

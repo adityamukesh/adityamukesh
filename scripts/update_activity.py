@@ -9,6 +9,7 @@ import sys
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from design3d import INK, MUTED, SOFT, THIRD, Canvas, iso_cube, mix, slab
+from versioning import stamp_file
 
 ROOT = Path(__file__).resolve().parents[1]
 
@@ -122,6 +123,7 @@ def main():
         (ROOT / path).write_text(svg)
     print(f'Public GitHub calendar: {total} contributions; window ending {days[-1][0]}')
     hide_3d_total()
+    stamp_file(ROOT)
 
 
 if __name__ == '__main__':

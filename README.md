@@ -21,19 +21,19 @@
 
 <!-- CONTRIBUTIONS:START -->
 <p align="center">
-<img src="assets/generated/stat-merged.svg" width="204" alt="69 merged PRs"/>
-<img src="assets/generated/stat-lf.svg" width="204" alt="53 Linux Foundation/CNCF merges"/>
-<img src="assets/generated/stat-repos.svg" width="204" alt="44 repositories"/>
-<img src="assets/generated/stat-open.svg" width="204" alt="80 open PRs"/>
+<img src="assets/versioned/stat-merged.e010170932.svg" width="204" alt="69 merged PRs"/>
+<img src="assets/versioned/stat-lf.fde11f52ad.svg" width="204" alt="53 Linux Foundation/CNCF merges"/>
+<img src="assets/versioned/stat-repos.3988131eed.svg" width="204" alt="44 repositories"/>
+<img src="assets/versioned/stat-open.109b22e6db.svg" width="204" alt="80 open PRs"/>
 </p>
 <p align="center"><sub>Public contributions to other owners’ repositories · refreshed 2026-12-06 · updates daily</sub></p>
 <h3 align="center">Linux Foundation &amp; CNCF contributions</h3>
 <p align="center"><b>53 merged PRs</b> across KubeVirt, Kubernetes, Meshery, OpenTelemetry and Valkey</p>
 <div align="center">
-<a href="https://github.com/meshery/meshery.io/pull/3380"><img src="assets/generated/merge-1.svg" alt="meshery/meshery.io #3380 — [Docs] Remove the dead CNCF Meshery Community RSVP link from README" width="413"/></a>
-<a href="https://github.com/open-telemetry/opentelemetry-helm-charts/pull/2583"><img src="assets/generated/merge-2.svg" alt="open-telemetry/opentelemetry-helm-charts #2583 — docs(opentelemetry-ebpf-instrumentation): fix external ConfigMap key in instructions" width="413"/></a>
-<a href="https://github.com/kubevirt/ipam-extensions/pull/188"><img src="assets/generated/merge-3.svg" alt="kubevirt/ipam-extensions #188 — test: drop envtest from VM and VMI controller unit tests" width="413"/></a>
-<a href="https://github.com/kubernetes-sigs/kueue/pull/17988"><img src="assets/generated/merge-4.svg" alt="kubernetes-sigs/kueue #17988 — test: check that kueuectl deletes the standalone Workload" width="413"/></a>
+<a href="https://github.com/meshery/meshery.io/pull/3380"><img src="assets/versioned/merge-1.def7ff3c3b.svg" alt="meshery/meshery.io #3380 — [Docs] Remove the dead CNCF Meshery Community RSVP link from README" width="413"/></a>
+<a href="https://github.com/open-telemetry/opentelemetry-helm-charts/pull/2583"><img src="assets/versioned/merge-2.52ecd12373.svg" alt="open-telemetry/opentelemetry-helm-charts #2583 — docs(opentelemetry-ebpf-instrumentation): fix external ConfigMap key in instructions" width="413"/></a>
+<a href="https://github.com/kubevirt/ipam-extensions/pull/188"><img src="assets/versioned/merge-3.e3c12f52cb.svg" alt="kubevirt/ipam-extensions #188 — test: drop envtest from VM and VMI controller unit tests" width="413"/></a>
+<a href="https://github.com/kubernetes-sigs/kueue/pull/17988"><img src="assets/versioned/merge-4.d4e12dbfd3.svg" alt="kubernetes-sigs/kueue #17988 — test: check that kueuectl deletes the standalone Workload" width="413"/></a>
 </div>
 
 <details>
@@ -189,9 +189,9 @@
 <div align="center"><picture><source media="(max-width: 600px)" srcset="assets/section-competitive-mobile.svg"><img src="assets/section-competitive.svg" alt="05 · Problem solving" width="830"/></picture></div>
 
 <p align="center">
-<a href="https://codeforces.com/profile/adityamukesh111"><img src="assets/generated/competitive-codeforces.svg" width="274" alt="Codeforces rating, solved problems and contests"/></a>
-<a href="https://leetcode.com/u/aditya_mukesh123/"><img src="assets/generated/competitive-leetcode.svg" width="274" alt="LeetCode solved problems by difficulty"/></a>
-<a href="https://www.codechef.com/users/coder_baby12"><img src="assets/generated/competitive-codechef.svg" width="274" alt="CodeChef rating, solved problems and contests"/></a>
+<a href="https://codeforces.com/profile/adityamukesh111"><img src="assets/versioned/competitive-codeforces.fe5b6194d5.svg" width="274" alt="Codeforces rating, solved problems and contests"/></a>
+<a href="https://leetcode.com/u/aditya_mukesh123/"><img src="assets/versioned/competitive-leetcode.de73a559bc.svg" width="274" alt="LeetCode solved problems by difficulty"/></a>
+<a href="https://www.codechef.com/users/coder_baby12"><img src="assets/versioned/competitive-codechef.abb4a2bed9.svg" width="274" alt="CodeChef rating, solved problems and contests"/></a>
 </p>
 
 <p align="center"><sub><a href="https://codeforces.com/profile/adityamukesh111">Codeforces ↗</a> · <a href="https://leetcode.com/u/aditya_mukesh123/">LeetCode ↗</a> · <a href="https://www.codechef.com/users/coder_baby12">CodeChef ↗</a> · scores refresh daily</sub></p>
@@ -202,13 +202,13 @@
 <div align="center"><picture><source media="(max-width: 600px)" srcset="assets/section-activity-mobile.svg"><img src="assets/section-activity.svg" alt="06 · Contribution activity" width="830"/></picture></div>
 
 <p align="center">
-<a href="https://github.com/adityamukesh#js-contribution-activity-description"><img src="assets/generated/activity-total.svg" width="274" alt="View the live contribution total on GitHub"/></a>
-<img src="assets/generated/activity-streak.svg" width="274" alt="Current contribution streak in days, hourly snapshot"/>
-<img src="assets/generated/activity-longest.svg" width="274" alt="Longest contribution streak in the calendar window, hourly snapshot"/>
+<a href="https://github.com/adityamukesh#js-contribution-activity-description"><img src="assets/versioned/activity-total.9b8818e110.svg" width="274" alt="View the live contribution total on GitHub"/></a>
+<img src="assets/versioned/activity-streak.8ea52dcf74.svg" width="274" alt="Current contribution streak in days, hourly snapshot"/>
+<img src="assets/versioned/activity-longest.4a6ce9e113.svg" width="274" alt="Longest contribution streak in the calendar window, hourly snapshot"/>
 </p>
 
 <div align="center">
-<a href="https://github.com/adityamukesh"><img src="profile-3d-contrib/profile-night-rainbow.svg" alt="3D contribution graph of the last year" width="830"/></a>
+<a href="https://github.com/adityamukesh"><img src="assets/versioned/profile-night-rainbow.c349adec07.svg" alt="3D contribution graph of the last year" width="830"/></a>
 </div>
 
 <br/>

@@ -36,7 +36,7 @@ Every card shares one look from `scripts/design3d.py`: a dark slab with a lit to
 - `python3 scripts/project_cards.py` rewrites the project cards and prints their README snippet.
 - The update scripts above draw the generated tiles with the same kit.
 
-SVGs use system fonts and inline CSS only (GitHub serves them as images). Animation is decorative and stops under `prefers-reduced-motion`. The isometric blocks in the header are decoration, not data.
+README links to generated images point at copies in `assets/versioned/` named `<image>.<content hash>.svg` (`scripts/versioning.py`). GitHub's image CDN keeps a file for up to five minutes after a push and ignores query strings, so a new file name is what makes a refreshed card show its new numbers at once; an unchanged image keeps its URL. Generators keep writing `assets/generated/` and `profile-3d-contrib/`; each writer workflow then restamps README.md, writes the copies, deletes copies nothing links to, and commits all three. SVGs use system fonts and inline CSS only (GitHub serves them as images). Animation is decorative and stops under `prefers-reduced-motion`. The isometric blocks in the header are decoration, not data.
 
 ## Contribution calendar and visual design
 

@@ -33,14 +33,14 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           USERNAME: ${{ github.repository_owner }}
 
-      - name: Remove duplicate total from graph
-        run: python3 -c 'from scripts.update_activity import hide_3d_total; hide_3d_total()'
+      - name: Remove duplicate total from graph and version README links
+        run: python3 -c 'from scripts.update_activity import hide_3d_total; from scripts.versioning import stamp_file; hide_3d_total(); stamp_file()'
 
       - name: Commit generated files
         run: |
           git config user.name github-actions
           git config user.email github-actions@github.com
-          git add profile-3d-contrib
+          git add README.md assets/versioned profile-3d-contrib
           if ! git diff --cached --quiet; then
             git commit -m "chore: update 3D contribution graph"
             git push
