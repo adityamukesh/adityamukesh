@@ -18,12 +18,12 @@
 <img src="assets/section-contributions.svg" alt="Open Source Contributions" width="830"/>
 
 <!-- CONTRIBUTIONS:START -->
-<p align="center"><img src="assets/generated/dashboard.svg" width="830" alt="53 merged PRs · 32 repositories · 75 open PRs · 33 Linux Foundation/CNCF merges"/></p>
+<p align="center"><img src="assets/generated/dashboard.svg" width="830" alt="53 merged PRs · 32 repositories · 75 open PRs · 37 Linux Foundation/CNCF merges"/></p>
 <p align="center"><sub>Public contributions to other owners’ repositories · refreshed 2026-12-06 · updates daily</sub></p>
 <h3 align="center">Linux Foundation &amp; CNCF contributions</h3>
-<p align="center"><b>33 merged PRs</b> across KubeVirt, Kubernetes, Meshery, OpenTelemetry and Valkey</p>
+<p align="center"><b>37 merged PRs</b> across KubeVirt, Kubernetes, Meshery, OpenTelemetry and Valkey</p>
 <div align="center">
-<a href="https://github.com/meshery/play/pull/343"><img src="assets/generated/merge-1.svg" alt="meshery/play #343 — [Chore] Fix the &quot;classs&quot; typo in Accordion component comments" width="400"/></a>
+<a href="https://github.com/meshery-extensions/meshery-linkerd/pull/675"><img src="assets/generated/merge-1.svg" alt="meshery-extensions/meshery-linkerd #675 — [CI] Fix the 404 community member link in label comments" width="400"/></a>
 <a href="https://github.com/open-telemetry/opentelemetry-helm-charts/pull/2583"><img src="assets/generated/merge-2.svg" alt="open-telemetry/opentelemetry-helm-charts #2583 — docs(opentelemetry-ebpf-instrumentation): fix external ConfigMap key in instructions" width="400"/></a>
 <a href="https://github.com/kubevirt/ipam-extensions/pull/188"><img src="assets/generated/merge-3.svg" alt="kubevirt/ipam-extensions #188 — test: drop envtest from VM and VMI controller unit tests" width="400"/></a>
 <a href="https://github.com/kubernetes-sigs/kueue/pull/17988"><img src="assets/generated/merge-4.svg" alt="kubernetes-sigs/kueue #17988 — test: check that kueuectl deletes the standalone Workload" width="400"/></a>
@@ -34,10 +34,10 @@
 
 | Project | Merged contribution |
 | :--- | :--- |
-| meshery-extensions/meshery-linkerd | [#675 · &#91;CI&#93; Fix the 404 community member link in label comments](https://github.com/meshery-extensions/meshery-linkerd/pull/675) |
-| meshery-extensions/meshery-mcp-server | [#97 · &#91;Docs&#93; Fix dead DCO and MCP specification links in workflows](https://github.com/meshery-extensions/meshery-mcp-server/pull/97) |
-| meshery-extensions/meshery-istio | [#781 · &#91;Docs&#93; Fix dead links in issue templates and label comments](https://github.com/meshery-extensions/meshery-istio/pull/781) |
-| meshery-extensions/tcslabs-academy | [#80 · &#91;Docs&#93; Fix dead GitHub learning and E2E test guide links](https://github.com/meshery-extensions/tcslabs-academy/pull/80) |
+| **meshery-extensions/meshery-linkerd** | [#675 · &#91;CI&#93; Fix the 404 community member link in label comments](https://github.com/meshery-extensions/meshery-linkerd/pull/675) |
+| **meshery-extensions/meshery-mcp-server** | [#97 · &#91;Docs&#93; Fix dead DCO and MCP specification links in workflows](https://github.com/meshery-extensions/meshery-mcp-server/pull/97) |
+| **meshery-extensions/meshery-istio** | [#781 · &#91;Docs&#93; Fix dead links in issue templates and label comments](https://github.com/meshery-extensions/meshery-istio/pull/781) |
+| **meshery-extensions/tcslabs-academy** | [#80 · &#91;Docs&#93; Fix dead GitHub learning and E2E test guide links](https://github.com/meshery-extensions/tcslabs-academy/pull/80) |
 | **meshery/play** | [#343 · &#91;Chore&#93; Fix the &quot;classs&quot; typo in Accordion component comments](https://github.com/meshery/play/pull/343) |
 | **meshery/meshery.io** | [#3401 · &#91;Chore&#93; Fix the Gitpod docs link and a typo in config file comments](https://github.com/meshery/meshery.io/pull/3401) |
 | **meshery/meshery-adapter-library** | [#221 · &#91;Docs&#93; Point the newcomers welcome guide links at the Meshery newcomers page](https://github.com/meshery/meshery-adapter-library/pull/221) |
