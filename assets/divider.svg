@@ -1,25 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 830 24" width="830" height="24" fill="none">
-  <title>Divider</title>
-  <defs>
-    <linearGradient id="dl" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#21262d" stop-opacity="0"/>
-      <stop offset="35%" stop-color="#30363d" stop-opacity="0.9"/>
-      <stop offset="50%" stop-color="#58a6ff" stop-opacity="1"/>
-      <stop offset="65%" stop-color="#30363d" stop-opacity="0.9"/>
-      <stop offset="100%" stop-color="#21262d" stop-opacity="0"/>
-    </linearGradient>
-    <filter id="fg2" x="-50%" y="-50%" width="200%" height="200%">
-      <feGaussianBlur stdDeviation="2"/>
-    </filter>
-  </defs>
-  <style>
-    @keyframes pulseDiv {
-      0%,100%{ opacity:0.6; transform:scale(1); }
-      50%{ opacity:1; transform:scale(1.5); }
-    }
-    .pd{ animation:pulseDiv 3s ease-in-out infinite; transform-origin:415px 12px; }
-  </style>
-  <line x1="0" y1="12" x2="830" y2="12" stroke="url(#dl)" stroke-width="0.75"/>
-  <circle cx="415" cy="12" r="4" fill="#58a6ff" opacity="0.25" class="pd" filter="url(#fg2)"/>
-  <circle cx="415" cy="12" r="2" fill="#58a6ff"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="830" height="30" viewBox="0 0 830 30" role="img" aria-labelledby="title">
+<title id="title">Divider</title>
+<style>text{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif}.mono{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}</style>
+<defs><linearGradient id="fade" x1="40" x2="790" gradientUnits="userSpaceOnUse"><stop stop-color="#818cf8" stop-opacity="0"/><stop offset=".5" stop-color="#818cf8"/><stop offset="1" stop-color="#818cf8" stop-opacity="0"/></linearGradient></defs>
+<path d="M40 17H370M460 17H790" stroke="url(#fade)" stroke-width="1.2"/>
+<g><polygon points="409,9 415,12.46 415,19.39 409,15.93" fill="#4338ca"/><polygon points="421,9 415,12.46 415,19.39 421,15.93" fill="#272277"/><polygon points="415,5.54 421,9 415,12.46 409,9" fill="#726ad7"/></g><g><polygon points="403,12.46 409,15.92 409,22.85 403,19.39" fill="#22d3ee"/><polygon points="415,12.46 409,15.92 409,22.85 415,19.39" fill="#15788b"/><polygon points="409,9 415,12.46 409,15.92 403,12.46" fill="#59def2"/></g><g><polygon points="415,12.46 421,15.92 421,22.85 415,19.39" fill="#a78bfa"/><polygon points="427,12.46 421,15.92 421,22.85 427,19.39" fill="#5e5091"/><polygon points="421,9 427,12.46 421,15.92 415,12.46" fill="#bda8fb"/></g><g><polygon points="409,2.07 415,5.53 415,12.46 409,9" fill="#f472b6"/><polygon points="421,2.07 415,5.53 415,12.46 421,9" fill="#88426c"/><polygon points="415,-1.39 421,2.07 415,5.53 409,2.07" fill="#f795c8"/></g>
 </svg>

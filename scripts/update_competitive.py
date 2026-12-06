@@ -1,13 +1,15 @@
 #!/usr/bin/env python3
 """Refresh scores from platform-owned endpoints without third-party credentials."""
 from datetime import datetime, timezone
-from html import escape
 import json
 from pathlib import Path
 import re
 import subprocess
 import sys
 import time
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from design3d import INK, MUTED, SOFT, THIRD, Canvas, iso_cube, mix, slab
 
 ROOT = Path(__file__).resolve().parents[1]
 
@@ -66,21 +68,28 @@ def parse_codechef(page):
     return rating, f'{peak} peak · {solved} solved · {contests} contests'
 
 
+PLATFORMS = [('Codeforces', '#7cb6ff'), ('LeetCode', '#ffb340'), ('CodeChef', '#e9c46a')]
+
+
+def tile(name, data, today, accent):
+    stamp = data.get('updated', 'never')
+    status = [f'Checked {stamp}'] if stamp == today else [f'Last verified {stamp}', 'refresh unavailable']
+    value, detail = data.get('value', 'Unavailable'), data.get('detail', 'Source could not be reached')
+    c = Canvas(THIRD, 184, f'{name}: {value} · {detail}')
+    slab(c, 10, 6, 254, 150, accent, r=16, depth=8)
+    c.add(iso_cube(34, 27, 7, mix(accent, '#0b1020', .25), top=accent))
+    c.text(50, 36, name.upper(), 11, accent, weight=700, spacing=1.4)
+    c.text(28, 84, value, 36, INK, weight=750, spacing=-.6)
+    c.text(28, 109, detail, 11.5, SOFT)
+    for i, line in enumerate(status):
+        c.text(28, 133 + i * 14, line, 10, MUTED)
+    return c.render()
+
+
 def render(stats, today):
-    pieces = ['<svg xmlns="http://www.w3.org/2000/svg" width="830" height="140" viewBox="0 0 830 140" role="img">',
-              '<title>Competitive programming statistics</title>',
-              '<style>text {font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif}</style>']
-    for name, x, color in [('Codeforces', 0, '#58a6ff'), ('LeetCode', 286, '#ffa116'), ('CodeChef', 572, '#e3b341')]:
-        data = stats.get(name, {})
-        stamp = data.get('updated', 'never')
-        status = f'Checked {stamp}' if stamp == today else f'Last verified {stamp} · refresh unavailable'
-        pieces.extend([f'<g transform="translate({x}, 0)">',
-                       '<rect x=".5" y=".5" width="257" height="138" rx="12" fill="#0d1117" stroke="#30363d"/>',
-                       f'<text x="16" y="25" font-size="12" fill="{color}">{name.upper()}</text>',
-                       f'<text x="16" y="69" font-size="32" font-weight="700" fill="#e6edf3">{escape(data.get("value", "Unavailable"))}</text>',
-                       f'<text x="16" y="96" font-size="11" fill="#9da7b3">{escape(data.get("detail", "Source could not be reached"))}</text>',
-                       f'<text x="16" y="122" font-size="9" fill="#9da7b3">{escape(status)}</text>', '</g>'])
-    return '\n'.join(pieces + ['</svg>', ''])
+    """One raised tile per platform, keyed by its path under assets/generated."""
+    return {f'assets/generated/competitive-{name.lower()}.svg': tile(name, stats.get(name, {}), today, accent)
+            for name, accent in PLATFORMS}
 
 
 def main():
@@ -98,7 +107,8 @@ def main():
             print(f'::warning::{name} refresh failed ({type(exc).__name__}); preserving last verified data')
     cache.parent.mkdir(parents=True, exist_ok=True)
     cache.write_text(json.dumps(stats, indent=2, sort_keys=True) + '\n')
-    (ROOT / 'assets/competitive.svg').write_text(render(stats, today))
+    for path, svg in render(stats, today).items():
+        (ROOT / path).write_text(svg)
     return bool(failed)
 
 

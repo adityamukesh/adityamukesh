@@ -13,8 +13,11 @@ class ActivityTests(unittest.TestCase):
         self.assertEqual(streaks(days), (3, 3))
         days.append((date(2026, 10, 29), 0))
         self.assertEqual(streaks(days), (0, 3))
-        svg = render(158, days, '2026-10-29 10:00 UTC')
-        ElementTree.fromstring(svg)
+        tiles = render(158, days, '2026-10-29 10:00 UTC')
+        for tile in tiles.values():
+            ElementTree.fromstring(tile)
+        svg = ''.join(tiles.values())
+        self.assertIn('>3<', svg)
         self.assertIn('View live', svg)
         self.assertNotIn('>158<', svg)
 

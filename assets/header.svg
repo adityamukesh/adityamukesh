@@ -1,38 +1,83 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="830" height="348" viewBox="0 0 830 348" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" width="830" height="364" viewBox="0 0 830 364" role="img" aria-labelledby="title desc">
 <title id="title">Aditya Mukesh — Building useful software, in the open.</title>
-<desc id="desc">Open-source contributor focused on performance, reliability and developer tooling. Merged work in Kubernetes, OpenTelemetry, Valkey, Meshery and KubeVirt.</desc>
-<defs>
-<linearGradient id="ink"><stop stop-color="#f8fafc"/><stop offset="1" stop-color="#a5b4fc"/></linearGradient>
-<linearGradient id="edge"><stop stop-color="#5eead4"/><stop offset=".5" stop-color="#818cf8"/><stop offset="1" stop-color="#c084fc"/></linearGradient>
-<radialGradient id="halo"><stop stop-color="#6366f1" stop-opacity=".22"/><stop offset="1" stop-color="#6366f1" stop-opacity="0"/></radialGradient>
-</defs>
-<style>
-text{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif}
-.mono{font-family:ui-monospace,SFMono-Regular,Consolas,monospace}
-.cursor{animation:blink 1.5s steps(2,end) infinite}
-@keyframes blink{50%{opacity:0}}
-@media(prefers-reduced-motion:reduce){.cursor{animation:none}}
-</style>
-<rect width="830" height="348" rx="18" fill="#090e18"/>
-<ellipse cx="710" cy="140" rx="200" ry="185" fill="url(#halo)"/>
-<path d="M25 1H805" stroke="url(#edge)"/>
-<text x="30" y="35" class="mono" font-size="10" letter-spacing="2.3" fill="#5eead4">ADITYAMUKESH / OPEN-SOURCE ENGINEERING</text>
-<text x="26" y="116" font-size="72" letter-spacing="-3.5" font-weight="750" fill="url(#ink)">Aditya Mukesh<tspan fill="#5eead4">.</tspan></text>
-<text x="30" y="163" font-size="26" letter-spacing="-.5" fill="#e2e8f0">Building useful software, in the open.</text>
-<text x="31" y="195" font-size="14" fill="#8fa1bc">Performance. Reliability. Developer tooling.</text>
-<path d="M31 224H799" stroke="#233044"/>
-<text x="31" y="255" class="mono" font-size="11" fill="#5eead4">$ git log --merged</text>
-<rect x="31" y="273" width="100" height="29" rx="7" fill="#15253b"/>
-<text x="45" y="292" font-size="12" fill="#93c5fd">Kubernetes</text>
-<rect x="141" y="273" width="132" height="29" rx="7" fill="#28251c"/>
-<text x="155" y="292" font-size="12" fill="#fcd34d">OpenTelemetry</text>
-<rect x="283" y="273" width="77" height="29" rx="7" fill="#102a2b"/>
-<text x="299" y="292" font-size="12" fill="#5eead4">Valkey</text>
-<rect x="370" y="273" width="90" height="29" rx="7" fill="#0b2622"/>
-<text x="385" y="292" font-size="12" fill="#00b39f">Meshery</text>
-<rect x="470" y="273" width="86" height="29" rx="7" fill="#0c2433"/>
-<text x="485" y="292" font-size="12" fill="#38bdf8">KubeVirt</text>
-<text x="596" y="261" class="mono" font-size="11" fill="#7486a1">// the workflow</text>
-<text x="596" y="287" class="mono" font-size="12" fill="#c4b5fd">understand → build → verify</text>
-<text x="596" y="312" class="mono" font-size="12" fill="#c4b5fd">→ contribute</text><rect class="cursor" x="699" y="301" width="7" height="13" fill="#5eead4"/>
+<desc id="desc">Open-source contributor focused on performance, reliability and developer tooling. Merged work in Kubernetes, OpenTelemetry, Valkey, Meshery and KubeVirt. The isometric blocks are decorative.</desc>
+<style>text{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif}.mono{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}.sheen{animation:sheen 9s ease-in-out infinite}@keyframes sheen{0%,55%{transform:translateX(0)}100%{transform:translateX(1070px)}}.cursor{animation:blink 1.4s steps(2,end) infinite}@keyframes blink{50%{opacity:0}}.float{animation:float 5s ease-in-out infinite}.f1{animation-delay:-2.5s}@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<defs><linearGradient id="rim" x2="1"><stop offset="0" stop-color="#188c9f"/><stop offset="0.17" stop-color="#267da6"/><stop offset="0.33" stop-color="#565da6"/><stop offset="0.5" stop-color="#6e5da7"/><stop offset="0.67" stop-color="#7f58a8"/><stop offset="0.83" stop-color="#a04d7b"/><stop offset="1" stop-color="#a54c5b"/></linearGradient><filter id="soft" x="0" y="0" width="830" height="364" filterUnits="userSpaceOnUse"><feGaussianBlur stdDeviation="6"/></filter><linearGradient id="s1f" x2=".35" y2="1"><stop stop-color="#151f38"/><stop offset="1" stop-color="#070b16"/></linearGradient><radialGradient id="s1g" cx="0" cy="0" r="1" gradientTransform="scale(.9 1.4)"><stop stop-color="#a5b4fc" stop-opacity="0.18"/><stop offset="1" stop-color="#a5b4fc" stop-opacity="0"/></radialGradient><linearGradient id="s1r" x2="0" y2="1"><stop stop-color="#fff" stop-opacity=".34"/><stop offset=".2" stop-color="#fff" stop-opacity=".1"/><stop offset="1" stop-color="#fff" stop-opacity=".05"/></linearGradient><clipPath id="clip2"><rect x="10" y="8" width="810" height="318" rx="22"/></clipPath><linearGradient id="s1sh" x2="1"><stop stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".07"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient><radialGradient id="halo"><stop stop-color="#6366f1" stop-opacity=".26"/><stop offset="1" stop-color="#6366f1" stop-opacity="0"/></radialGradient><clipPath id="face"><rect x="10" y="8" width="810" height="318" rx="22"/></clipPath><linearGradient id="ink" x2="0" y2="1"><stop stop-color="#ffffff"/><stop offset="1" stop-color="#c7d2fe"/></linearGradient><linearGradient id="k3" x2="0" y2="1"><stop stop-color="#354763"/><stop offset="1" stop-color="#212f45"/></linearGradient><linearGradient id="k4" x2="0" y2="1"><stop stop-color="#4a4940"/><stop offset="1" stop-color="#2d3030"/></linearGradient><linearGradient id="k5" x2="0" y2="1"><stop stop-color="#2a4e5b"/><stop offset="1" stop-color="#1a3340"/></linearGradient><linearGradient id="k6" x2="0" y2="1"><stop stop-color="#234b58"/><stop offset="1" stop-color="#16313e"/></linearGradient><linearGradient id="k7" x2="0" y2="1"><stop stop-color="#304963"/><stop offset="1" stop-color="#1e3045"/></linearGradient></defs>
+<rect x="22" y="29" width="786" height="308" rx="22" fill="#01040b" fill-opacity=".55" filter="url(#soft)"/>
+<rect x="10" y="20" width="810" height="318" rx="22" fill="url(#rim)"/>
+<path d="M32 337.5H798" stroke="#000" stroke-opacity=".35"/>
+<rect class="face" x="10" y="8" width="810" height="318" rx="22" fill="url(#s1f)"/>
+<rect x="10" y="8" width="810" height="318" rx="22" fill="url(#s1g)"/>
+<g clip-path="url(#clip2)"><path class="sheen" d="M-190 8h120l-70 318h-120z" fill="url(#s1sh)"/></g>
+<rect x="10.5" y="8.5" width="809" height="317" rx="21.5" fill="none" stroke="url(#s1r)"/>
+<ellipse cx="690" cy="170" rx="210" ry="150" fill="url(#halo)" clip-path="url(#face)"/>
+<text x="38" y="48" font-size="11" fill="#67e8f9" letter-spacing="2.4" class="mono">ADITYAMUKESH / OPEN-SOURCE ENGINEERING</text>
+<g class="layer" aria-hidden="true"><text x="41.6" y="131" font-size="66" font-weight="800" letter-spacing="-2.2" fill="#151338">Aditya Mukesh.</text><text x="40.8" y="130" font-size="66" font-weight="800" letter-spacing="-2.2" fill="#1d1a51">Aditya Mukesh.</text><text x="40" y="129" font-size="66" font-weight="800" letter-spacing="-2.2" fill="#262269">Aditya Mukesh.</text><text x="39.2" y="128" font-size="66" font-weight="800" letter-spacing="-2.2" fill="#2e2982">Aditya Mukesh.</text><text x="38.4" y="127" font-size="66" font-weight="800" letter-spacing="-2.2" fill="#36309b">Aditya Mukesh.</text><text x="37.6" y="126" font-size="66" font-weight="800" letter-spacing="-2.2" fill="#3e37b4">Aditya Mukesh.</text><text x="36.8" y="125" font-size="66" font-weight="800" letter-spacing="-2.2" fill="#473fcc">Aditya Mukesh.</text></g>
+<text x="36" y="124" font-size="66" font-weight="800" letter-spacing="-2.2" fill="url(#ink)">Aditya Mukesh<tspan fill="#67e8f9">.</tspan></text>
+<text x="38" y="170" font-size="24" fill="#e6ebf5" font-weight="500" letter-spacing="-0.4">Building useful software, in the open.</text>
+<text x="38" y="200" font-size="14.5" fill="#b9c5d8">Performance. Reliability. Developer tooling.</text>
+<path d="M38 224H528" stroke="#2b3a55"/>
+<text x="38" y="252" font-size="12" fill="#67e8f9" class="mono">$ git log --merged</text>
+<rect class="cursor" x="172" y="242" width="7" height="13" rx="1" fill="#67e8f9"/>
+<rect x="38" y="271" width="98" height="30" rx="8" fill="#415772"/>
+<rect class="cap" x="38" y="266" width="98" height="30" rx="8" fill="url(#k3)" stroke="#93c5fd" stroke-opacity=".38"/>
+<path d="M46 267H128" stroke="#fff" stroke-opacity=".22"/>
+<text x="87" y="285.68" font-size="13" fill="#93c5fd" font-weight="600" text-anchor="middle">Kubernetes</text>
+<rect x="146" y="271" width="122" height="30" rx="8" fill="#6d5d28"/>
+<rect class="cap" x="146" y="266" width="122" height="30" rx="8" fill="url(#k4)" stroke="#fcd34d" stroke-opacity=".38"/>
+<path d="M154 267H260" stroke="#fff" stroke-opacity=".22"/>
+<text x="207" y="285.68" font-size="13" fill="#fcd34d" font-weight="600" text-anchor="middle">OpenTelemetry</text>
+<rect x="278" y="271" width="69" height="30" rx="8" fill="#2a6661"/>
+<rect class="cap" x="278" y="266" width="69" height="30" rx="8" fill="url(#k5)" stroke="#5eead4" stroke-opacity=".38"/>
+<path d="M286 267H339" stroke="#fff" stroke-opacity=".22"/>
+<text x="312.5" y="285.68" font-size="13" fill="#5eead4" font-weight="600" text-anchor="middle">Valkey</text>
+<rect x="357" y="271" width="80" height="30" rx="8" fill="#1d605a"/>
+<rect class="cap" x="357" y="266" width="80" height="30" rx="8" fill="url(#k6)" stroke="#3ddbc4" stroke-opacity=".38"/>
+<path d="M365 267H429" stroke="#fff" stroke-opacity=".22"/>
+<text x="397" y="285.68" font-size="13" fill="#3ddbc4" font-weight="600" text-anchor="middle">Meshery</text>
+<rect x="447" y="271" width="80" height="30" rx="8" fill="#375d71"/>
+<rect class="cap" x="447" y="266" width="80" height="30" rx="8" fill="url(#k7)" stroke="#7dd3fc" stroke-opacity=".38"/>
+<path d="M455 267H519" stroke="#fff" stroke-opacity=".22"/>
+<text x="487" y="285.68" font-size="13" fill="#7dd3fc" font-weight="600" text-anchor="middle">KubeVirt</text>
+<polygon points="594,196.16 690,251.55 690,263.55 594,208.16" fill="#1b2340"/>
+<polygon points="690,251.55 786,196.16 786,208.16 690,263.55" fill="#10162a"/>
+<polygon points="690,140.77 786,196.16 690,251.55 594,196.16" fill="#18213a" stroke="#34436a" stroke-width=".8"/>
+<g><polygon points="676.24,117 690,124.94 690,157.94 676.24,150" fill="#2a89b7"/><polygon points="703.76,117 690,124.94 690,157.94 703.76,150" fill="#194f6c"/><polygon points="690,109.06 703.76,117 690,124.94 676.24,117" fill="#5cc9f9"/></g>
+<g><polygon points="660.24,115.23 674,123.17 674,167.17 660.24,159.23" fill="#5e67b7"/><polygon points="687.76,115.23 674,123.17 674,167.17 687.76,159.23" fill="#363c6c"/><polygon points="674,107.29 687.76,115.23 674,123.17 660.24,115.23" fill="#98a1f9"/></g>
+<g><polygon points="692.24,104.23 706,112.17 706,167.17 692.24,159.23" fill="#7866b9"/><polygon points="719.76,104.23 706,112.17 706,167.17 719.76,159.23" fill="#443c6d"/><polygon points="706,96.29 719.76,104.23 706,112.17 692.24,104.23" fill="#b7a0fb"/></g>
+<g><polygon points="644.24,146.46 658,154.4 658,176.4 644.24,168.46" fill="#1b98b0"/><polygon points="671.76,146.46 658,154.4 658,176.4 671.76,168.46" fill="#115768"/><polygon points="658,138.52 671.76,146.46 658,154.4 644.24,146.46" fill="#4adbf1"/></g>
+<g><polygon points="676.24,135.46 690,143.4 690,176.4 676.24,168.46" fill="#2a89b7"/><polygon points="703.76,135.46 690,143.4 690,176.4 703.76,168.46" fill="#194f6c"/><polygon points="690,127.52 703.76,135.46 690,143.4 676.24,135.46" fill="#5cc9f9"/></g>
+<g><polygon points="708.24,124.46 722,132.4 722,176.4 708.24,168.46" fill="#5e67b7"/><polygon points="735.76,124.46 722,132.4 722,176.4 735.76,168.46" fill="#363c6c"/><polygon points="722,116.52 735.76,124.46 722,132.4 708.24,124.46" fill="#98a1f9"/></g>
+<g><polygon points="628.24,144.7 642,152.64 642,185.64 628.24,177.7" fill="#2a89b7"/><polygon points="655.76,144.7 642,152.64 642,185.64 655.76,177.7" fill="#194f6c"/><polygon points="642,136.76 655.76,144.7 642,152.64 628.24,144.7" fill="#5cc9f9"/></g>
+<g><polygon points="660.24,133.7 674,141.64 674,185.64 660.24,177.7" fill="#5e67b7"/><polygon points="687.76,133.7 674,141.64 674,185.64 687.76,177.7" fill="#363c6c"/><polygon points="674,125.76 687.76,133.7 674,141.64 660.24,133.7" fill="#98a1f9"/></g>
+<g><polygon points="692.24,122.7 706,130.64 706,185.64 692.24,177.7" fill="#7866b9"/><polygon points="719.76,122.7 706,130.64 706,185.64 719.76,177.7" fill="#443c6d"/><polygon points="706,114.76 719.76,122.7 706,130.64 692.24,122.7" fill="#b7a0fb"/></g>
+<g><polygon points="724.24,111.7 738,119.64 738,185.64 724.24,177.7" fill="#8a61ba"/><polygon points="751.76,111.7 738,119.64 738,185.64 751.76,177.7" fill="#4e396e"/><polygon points="738,103.76 751.76,111.7 738,119.64 724.24,111.7" fill="#cb9afd"/></g>
+<g><polygon points="612.24,175.93 626,183.87 626,194.87 612.24,186.93" fill="#096a86"/><polygon points="639.76,175.93 626,183.87 626,194.87 639.76,186.93" fill="#073e51"/><polygon points="626,167.99 639.76,175.93 626,183.87 612.24,175.93" fill="#34a5c0"/></g>
+<g><polygon points="644.24,164.93 658,172.87 658,194.87 644.24,186.93" fill="#1b98b0"/><polygon points="671.76,164.93 658,172.87 658,194.87 671.76,186.93" fill="#115768"/><polygon points="658,156.99 671.76,164.93 658,172.87 644.24,164.93" fill="#4adbf1"/></g>
+<g><polygon points="676.24,153.93 690,161.87 690,194.87 676.24,186.93" fill="#2a89b7"/><polygon points="703.76,153.93 690,161.87 690,194.87 703.76,186.93" fill="#194f6c"/><polygon points="690,145.99 703.76,153.93 690,161.87 676.24,153.93" fill="#5cc9f9"/></g>
+<g><polygon points="708.24,142.93 722,150.87 722,194.87 708.24,186.93" fill="#5e67b7"/><polygon points="735.76,142.93 722,150.87 722,194.87 735.76,186.93" fill="#363c6c"/><polygon points="722,134.99 735.76,142.93 722,150.87 708.24,142.93" fill="#98a1f9"/></g>
+<g><polygon points="740.24,131.93 754,139.87 754,194.87 740.24,186.93" fill="#7866b9"/><polygon points="767.76,131.93 754,139.87 754,194.87 767.76,186.93" fill="#443c6d"/><polygon points="754,123.99 767.76,131.93 754,139.87 740.24,131.93" fill="#b7a0fb"/></g>
+<g><polygon points="596.24,174.16 610,182.1 610,204.1 596.24,196.16" fill="#1b98b0"/><polygon points="623.76,174.16 610,182.1 610,204.1 623.76,196.16" fill="#115768"/><polygon points="610,166.22 623.76,174.16 610,182.1 596.24,174.16" fill="#4adbf1"/></g>
+<g><polygon points="628.24,174.16 642,182.1 642,204.1 628.24,196.16" fill="#1b98b0"/><polygon points="655.76,174.16 642,182.1 642,204.1 655.76,196.16" fill="#115768"/><polygon points="642,166.22 655.76,174.16 642,182.1 628.24,174.16" fill="#4adbf1"/></g>
+<g><polygon points="660.24,163.16 674,171.1 674,204.1 660.24,196.16" fill="#2a89b7"/><polygon points="687.76,163.16 674,171.1 674,204.1 687.76,196.16" fill="#194f6c"/><polygon points="674,155.22 687.76,163.16 674,171.1 660.24,163.16" fill="#5cc9f9"/></g>
+<g><polygon points="692.24,152.16 706,160.1 706,204.1 692.24,196.16" fill="#5e67b7"/><polygon points="719.76,152.16 706,160.1 706,204.1 719.76,196.16" fill="#363c6c"/><polygon points="706,144.22 719.76,152.16 706,160.1 692.24,152.16" fill="#98a1f9"/></g>
+<g><polygon points="724.24,163.16 738,171.1 738,204.1 724.24,196.16" fill="#2a89b7"/><polygon points="751.76,163.16 738,171.1 738,204.1 751.76,196.16" fill="#194f6c"/><polygon points="738,155.22 751.76,163.16 738,171.1 724.24,163.16" fill="#5cc9f9"/></g>
+<g><polygon points="756.24,163.16 770,171.1 770,204.1 756.24,196.16" fill="#2a89b7"/><polygon points="783.76,163.16 770,171.1 770,204.1 783.76,196.16" fill="#194f6c"/><polygon points="770,155.22 783.76,163.16 770,171.1 756.24,163.16" fill="#5cc9f9"/></g>
+<g><polygon points="612.24,194.39 626,202.33 626,213.33 612.24,205.39" fill="#096a86"/><polygon points="639.76,194.39 626,202.33 626,213.33 639.76,205.39" fill="#073e51"/><polygon points="626,186.45 639.76,194.39 626,202.33 612.24,194.39" fill="#34a5c0"/></g>
+<g><polygon points="644.24,194.39 658,202.33 658,213.33 644.24,205.39" fill="#096a86"/><polygon points="671.76,194.39 658,202.33 658,213.33 671.76,205.39" fill="#073e51"/><polygon points="658,186.45 671.76,194.39 658,202.33 644.24,194.39" fill="#34a5c0"/></g>
+<g><polygon points="676.24,183.39 690,191.33 690,213.33 676.24,205.39" fill="#1b98b0"/><polygon points="703.76,183.39 690,191.33 690,213.33 703.76,205.39" fill="#115768"/><polygon points="690,175.45 703.76,183.39 690,191.33 676.24,183.39" fill="#4adbf1"/></g>
+<g><polygon points="708.24,183.39 722,191.33 722,213.33 708.24,205.39" fill="#1b98b0"/><polygon points="735.76,183.39 722,191.33 722,213.33 735.76,205.39" fill="#115768"/><polygon points="722,175.45 735.76,183.39 722,191.33 708.24,183.39" fill="#4adbf1"/></g>
+<g><polygon points="740.24,161.39 754,169.33 754,213.33 740.24,205.39" fill="#5e67b7"/><polygon points="767.76,161.39 754,169.33 754,213.33 767.76,205.39" fill="#363c6c"/><polygon points="754,153.45 767.76,161.39 754,169.33 740.24,161.39" fill="#98a1f9"/></g>
+<g><polygon points="628.24,212.62 642,220.56 642,222.56 628.24,214.62" fill="#26314f"/><polygon points="655.76,212.62 642,220.56 642,222.56 655.76,214.62" fill="#171f33"/><polygon points="642,204.68 655.76,212.62 642,220.56 628.24,212.62" fill="#2c3a5c"/></g>
+<g><polygon points="660.24,192.62 674,200.56 674,222.56 660.24,214.62" fill="#1b98b0"/><polygon points="687.76,192.62 674,200.56 674,222.56 687.76,214.62" fill="#115768"/><polygon points="674,184.68 687.76,192.62 674,200.56 660.24,192.62" fill="#4adbf1"/></g>
+<g><polygon points="692.24,181.62 706,189.56 706,222.56 692.24,214.62" fill="#2a89b7"/><polygon points="719.76,181.62 706,189.56 706,222.56 719.76,214.62" fill="#194f6c"/><polygon points="706,173.68 719.76,181.62 706,189.56 692.24,181.62" fill="#5cc9f9"/></g>
+<g><polygon points="724.24,181.62 738,189.56 738,222.56 724.24,214.62" fill="#2a89b7"/><polygon points="751.76,181.62 738,189.56 738,222.56 751.76,214.62" fill="#194f6c"/><polygon points="738,173.68 751.76,181.62 738,189.56 724.24,181.62" fill="#5cc9f9"/></g>
+<g><polygon points="644.24,212.86 658,220.8 658,231.8 644.24,223.86" fill="#096a86"/><polygon points="671.76,212.86 658,220.8 658,231.8 671.76,223.86" fill="#073e51"/><polygon points="658,204.92 671.76,212.86 658,220.8 644.24,212.86" fill="#34a5c0"/></g>
+<g><polygon points="676.24,212.86 690,220.8 690,231.8 676.24,223.86" fill="#096a86"/><polygon points="703.76,212.86 690,220.8 690,231.8 703.76,223.86" fill="#073e51"/><polygon points="690,204.92 703.76,212.86 690,220.8 676.24,212.86" fill="#34a5c0"/></g>
+<g><polygon points="708.24,212.86 722,220.8 722,231.8 708.24,223.86" fill="#096a86"/><polygon points="735.76,212.86 722,220.8 722,231.8 735.76,223.86" fill="#073e51"/><polygon points="722,204.92 735.76,212.86 722,220.8 708.24,212.86" fill="#34a5c0"/></g>
+<g><polygon points="660.24,211.09 674,219.03 674,241.03 660.24,233.09" fill="#1b98b0"/><polygon points="687.76,211.09 674,219.03 674,241.03 687.76,233.09" fill="#115768"/><polygon points="674,203.15 687.76,211.09 674,219.03 660.24,211.09" fill="#4adbf1"/></g>
+<g><polygon points="692.24,211.09 706,219.03 706,241.03 692.24,233.09" fill="#1b98b0"/><polygon points="719.76,211.09 706,219.03 706,241.03 719.76,233.09" fill="#115768"/><polygon points="706,203.15 719.76,211.09 706,219.03 692.24,211.09" fill="#4adbf1"/></g>
+<g><polygon points="676.24,231.32 690,239.26 690,250.26 676.24,242.32" fill="#096a86"/><polygon points="703.76,231.32 690,239.26 690,250.26 703.76,242.32" fill="#073e51"/><polygon points="690,223.38 703.76,231.32 690,239.26 676.24,231.32" fill="#34a5c0"/></g>
+<g class="float f0"><g><polygon points="697.2,78.23 706,83.31 706,93.47 697.2,88.39" fill="#be82a7"/><polygon points="714.8,78.23 706,83.31 706,93.47 714.8,88.39" fill="#6b4b64"/><polygon points="706,73.15 714.8,78.23 706,83.31 697.2,78.23" fill="#f9a8d4"/></g></g>
+<g class="float f1"><g><polygon points="697.2,147.62 706,152.7 706,162.86 697.2,157.79" fill="#50b2c3"/><polygon points="714.8,147.62 706,152.7 706,162.86 714.8,157.79" fill="#2e6673"/><polygon points="706,142.55 714.8,147.62 706,152.7 697.2,147.62" fill="#67e8f9"/></g></g>
 </svg>

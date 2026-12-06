@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="458" viewBox="0 0 400 458" role="img" aria-labelledby="title desc">
+<title id="title">Aditya Mukesh — Building useful software, in the open.</title>
+<desc id="desc">Open-source contributor focused on performance, reliability and developer tooling. Merged work in Kubernetes, OpenTelemetry, Valkey, Meshery and KubeVirt. The isometric blocks are decorative.</desc>
+<style>text{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif}.mono{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}.float{animation:float 5s ease-in-out infinite}.f1{animation-delay:-2.5s}@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}.cursor{animation:blink 1.4s steps(2,end) infinite}@keyframes blink{50%{opacity:0}}@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<defs><linearGradient id="rim" x2="1"><stop offset="0" stop-color="#188c9f"/><stop offset="0.17" stop-color="#267da6"/><stop offset="0.33" stop-color="#565da6"/><stop offset="0.5" stop-color="#6e5da7"/><stop offset="0.67" stop-color="#7f58a8"/><stop offset="0.83" stop-color="#a04d7b"/><stop offset="1" stop-color="#a54c5b"/></linearGradient><filter id="soft" x="0" y="0" width="400" height="458" filterUnits="userSpaceOnUse"><feGaussianBlur stdDeviation="6"/></filter><linearGradient id="s1f" x2=".35" y2="1"><stop stop-color="#151f38"/><stop offset="1" stop-color="#070b16"/></linearGradient><radialGradient id="s1g" cx="0" cy="0" r="1" gradientTransform="scale(.9 1.4)"><stop stop-color="#a5b4fc" stop-opacity="0.18"/><stop offset="1" stop-color="#a5b4fc" stop-opacity="0"/></radialGradient><linearGradient id="s1r" x2="0" y2="1"><stop stop-color="#fff" stop-opacity=".34"/><stop offset=".2" stop-color="#fff" stop-opacity=".1"/><stop offset="1" stop-color="#fff" stop-opacity=".05"/></linearGradient><linearGradient id="ink" x2="0" y2="1"><stop stop-color="#ffffff"/><stop offset="1" stop-color="#c7d2fe"/></linearGradient><linearGradient id="k2" x2="0" y2="1"><stop stop-color="#354763"/><stop offset="1" stop-color="#212f45"/></linearGradient><linearGradient id="k3" x2="0" y2="1"><stop stop-color="#4a4940"/><stop offset="1" stop-color="#2d3030"/></linearGradient><linearGradient id="k4" x2="0" y2="1"><stop stop-color="#2a4e5b"/><stop offset="1" stop-color="#1a3340"/></linearGradient><linearGradient id="k5" x2="0" y2="1"><stop stop-color="#234b58"/><stop offset="1" stop-color="#16313e"/></linearGradient><linearGradient id="k6" x2="0" y2="1"><stop stop-color="#304963"/><stop offset="1" stop-color="#1e3045"/></linearGradient></defs>
+<rect x="22" y="27" width="356" height="408" rx="20" fill="#01040b" fill-opacity=".55" filter="url(#soft)"/>
+<rect x="10" y="18" width="380" height="418" rx="20" fill="url(#rim)"/>
+<path d="M30 435.5H370" stroke="#000" stroke-opacity=".35"/>
+<rect class="face" x="10" y="8" width="380" height="418" rx="20" fill="url(#s1f)"/>
+<rect x="10" y="8" width="380" height="418" rx="20" fill="url(#s1g)"/>
+<rect x="10.5" y="8.5" width="379" height="417" rx="19.5" fill="none" stroke="url(#s1r)"/>
+<text x="30" y="42" font-size="9.5" fill="#67e8f9" letter-spacing="1.4" class="mono">ADITYAMUKESH / OPEN-SOURCE ENGINEERING</text>
+<polygon points="286,108.77 334,136.47 334,148.47 286,120.77" fill="#1b2340"/>
+<polygon points="334,136.47 382,108.77 382,120.77 334,148.47" fill="#10162a"/>
+<polygon points="334,81.08 382,108.77 334,136.47 286,108.77" fill="#18213a" stroke="#34436a" stroke-width=".8"/>
+<g><polygon points="323.68,67 334,72.95 334,93.95 323.68,88" fill="#2a89b7"/><polygon points="344.32,67 334,72.95 334,93.95 344.32,88" fill="#194f6c"/><polygon points="334,61.05 344.32,67 334,72.95 323.68,67" fill="#5cc9f9"/></g>
+<g><polygon points="311.68,66.92 322,72.88 322,100.88 311.68,94.92" fill="#5e67b7"/><polygon points="332.32,66.92 322,72.88 322,100.88 332.32,94.92" fill="#363c6c"/><polygon points="322,60.97 332.32,66.92 322,72.88 311.68,66.92" fill="#98a1f9"/></g>
+<g><polygon points="335.68,59.92 346,65.88 346,100.88 335.68,94.92" fill="#7866b9"/><polygon points="356.32,59.92 346,65.88 346,100.88 356.32,94.92" fill="#443c6d"/><polygon points="346,53.97 356.32,59.92 346,65.88 335.68,59.92" fill="#b7a0fb"/></g>
+<g><polygon points="299.68,87.85 310,93.8 310,107.8 299.68,101.85" fill="#1b98b0"/><polygon points="320.32,87.85 310,93.8 310,107.8 320.32,101.85" fill="#115768"/><polygon points="310,81.89 320.32,87.85 310,93.8 299.68,87.85" fill="#4adbf1"/></g>
+<g><polygon points="323.68,80.85 334,86.8 334,107.8 323.68,101.85" fill="#2a89b7"/><polygon points="344.32,80.85 334,86.8 334,107.8 344.32,101.85" fill="#194f6c"/><polygon points="334,74.89 344.32,80.85 334,86.8 323.68,80.85" fill="#5cc9f9"/></g>
+<g><polygon points="347.68,73.85 358,79.8 358,107.8 347.68,101.85" fill="#5e67b7"/><polygon points="368.32,73.85 358,79.8 358,107.8 368.32,101.85" fill="#363c6c"/><polygon points="358,67.89 368.32,73.85 358,79.8 347.68,73.85" fill="#98a1f9"/></g>
+<g><polygon points="287.68,94.77 298,100.73 298,114.73 287.68,108.77" fill="#1b98b0"/><polygon points="308.32,94.77 298,100.73 298,114.73 308.32,108.77" fill="#115768"/><polygon points="298,88.82 308.32,94.77 298,100.73 287.68,94.77" fill="#4adbf1"/></g>
+<g><polygon points="311.68,87.77 322,93.73 322,114.73 311.68,108.77" fill="#2a89b7"/><polygon points="332.32,87.77 322,93.73 322,114.73 332.32,108.77" fill="#194f6c"/><polygon points="322,81.82 332.32,87.77 322,93.73 311.68,87.77" fill="#5cc9f9"/></g>
+<g><polygon points="335.68,80.77 346,86.73 346,114.73 335.68,108.77" fill="#5e67b7"/><polygon points="356.32,80.77 346,86.73 346,114.73 356.32,108.77" fill="#363c6c"/><polygon points="346,74.82 356.32,80.77 346,86.73 335.68,80.77" fill="#98a1f9"/></g>
+<g><polygon points="359.68,87.77 370,93.73 370,114.73 359.68,108.77" fill="#2a89b7"/><polygon points="380.32,87.77 370,93.73 370,114.73 380.32,108.77" fill="#194f6c"/><polygon points="370,81.82 380.32,87.77 370,93.73 359.68,87.77" fill="#5cc9f9"/></g>
+<g><polygon points="299.68,108.7 310,114.65 310,121.65 299.68,115.7" fill="#096a86"/><polygon points="320.32,108.7 310,114.65 310,121.65 320.32,115.7" fill="#073e51"/><polygon points="310,102.74 320.32,108.7 310,114.65 299.68,108.7" fill="#34a5c0"/></g>
+<g><polygon points="323.68,101.7 334,107.65 334,121.65 323.68,115.7" fill="#1b98b0"/><polygon points="344.32,101.7 334,107.65 334,121.65 344.32,115.7" fill="#115768"/><polygon points="334,95.74 344.32,101.7 334,107.65 323.68,101.7" fill="#4adbf1"/></g>
+<g><polygon points="347.68,101.7 358,107.65 358,121.65 347.68,115.7" fill="#1b98b0"/><polygon points="368.32,101.7 358,107.65 358,121.65 368.32,115.7" fill="#115768"/><polygon points="358,95.74 368.32,101.7 358,107.65 347.68,101.7" fill="#4adbf1"/></g>
+<g><polygon points="311.68,108.62 322,114.57 322,128.57 311.68,122.62" fill="#1b98b0"/><polygon points="332.32,108.62 322,114.57 322,128.57 332.32,122.62" fill="#115768"/><polygon points="322,102.67 332.32,108.62 322,114.57 311.68,108.62" fill="#4adbf1"/></g>
+<g><polygon points="335.68,101.62 346,107.57 346,128.57 335.68,122.62" fill="#2a89b7"/><polygon points="356.32,101.62 346,107.57 346,128.57 356.32,122.62" fill="#194f6c"/><polygon points="346,95.67 356.32,101.62 346,107.57 335.68,101.62" fill="#5cc9f9"/></g>
+<g><polygon points="323.68,122.54 334,128.5 334,135.5 323.68,129.54" fill="#096a86"/><polygon points="344.32,122.54 334,128.5 334,135.5 344.32,129.54" fill="#073e51"/><polygon points="334,116.59 344.32,122.54 334,128.5 323.68,122.54" fill="#34a5c0"/></g>
+<g class="float f0"><g><polygon points="339.4,64.77 346,68.58 346,76.2 339.4,72.39" fill="#be82a7"/><polygon points="352.6,64.77 346,68.58 346,76.2 352.6,72.39" fill="#6b4b64"/><polygon points="346,60.96 352.6,64.77 346,68.58 339.4,64.77" fill="#f9a8d4"/></g></g>
+<g class="layer" aria-hidden="true"><text x="32.8" y="124" font-size="56" font-weight="800" letter-spacing="-1.8" fill="#151338">Aditya</text><text x="32" y="123" font-size="56" font-weight="800" letter-spacing="-1.8" fill="#1f1c55">Aditya</text><text x="31.2" y="122" font-size="56" font-weight="800" letter-spacing="-1.8" fill="#282472">Aditya</text><text x="30.4" y="121" font-size="56" font-weight="800" letter-spacing="-1.8" fill="#322c8e">Aditya</text><text x="29.6" y="120" font-size="56" font-weight="800" letter-spacing="-1.8" fill="#3c35ab">Aditya</text><text x="28.8" y="119" font-size="56" font-weight="800" letter-spacing="-1.8" fill="#453ec8">Aditya</text></g>
+<text x="28" y="118" font-size="56" font-weight="800" letter-spacing="-1.8" fill="url(#ink)">Aditya<tspan fill="#67e8f9"></tspan></text>
+<g class="layer" aria-hidden="true"><text x="32.8" y="183.36" font-size="56" font-weight="800" letter-spacing="-1.8" fill="#151338">Mukesh.</text><text x="32" y="182.36" font-size="56" font-weight="800" letter-spacing="-1.8" fill="#1f1c55">Mukesh.</text><text x="31.2" y="181.36" font-size="56" font-weight="800" letter-spacing="-1.8" fill="#282472">Mukesh.</text><text x="30.4" y="180.36" font-size="56" font-weight="800" letter-spacing="-1.8" fill="#322c8e">Mukesh.</text><text x="29.6" y="179.36" font-size="56" font-weight="800" letter-spacing="-1.8" fill="#3c35ab">Mukesh.</text><text x="28.8" y="178.36" font-size="56" font-weight="800" letter-spacing="-1.8" fill="#453ec8">Mukesh.</text></g>
+<text x="28" y="177.36" font-size="56" font-weight="800" letter-spacing="-1.8" fill="url(#ink)">Mukesh<tspan fill="#67e8f9">.</tspan></text>
+<text x="30" y="220" font-size="21" fill="#e6ebf5" font-weight="500" letter-spacing="-0.3">Building useful software,</text>
+<text x="30" y="246" font-size="21" fill="#e6ebf5" font-weight="500" letter-spacing="-0.3">in the open.</text>
+<text x="30" y="276" font-size="13.5" fill="#b9c5d8">Performance. Reliability. Developer tooling.</text>
+<path d="M30 296H370" stroke="#2b3a55"/>
+<text x="30" y="322" font-size="11.5" fill="#67e8f9" class="mono">$ git log --merged</text>
+<rect class="cursor" x="160" y="312" width="6" height="12" rx="1" fill="#67e8f9"/>
+<rect x="30" y="340" width="93" height="28" rx="8" fill="#415772"/>
+<rect class="cap" x="30" y="336" width="93" height="28" rx="8" fill="url(#k2)" stroke="#93c5fd" stroke-opacity=".38"/>
+<path d="M38 337H115" stroke="#fff" stroke-opacity=".22"/>
+<text x="76.5" y="354.5" font-size="12.5" fill="#93c5fd" font-weight="600" text-anchor="middle">Kubernetes</text>
+<rect x="132" y="340" width="116" height="28" rx="8" fill="#6d5d28"/>
+<rect class="cap" x="132" y="336" width="116" height="28" rx="8" fill="url(#k3)" stroke="#fcd34d" stroke-opacity=".38"/>
+<path d="M140 337H240" stroke="#fff" stroke-opacity=".22"/>
+<text x="190" y="354.5" font-size="12.5" fill="#fcd34d" font-weight="600" text-anchor="middle">OpenTelemetry</text>
+<rect x="257" y="340" width="65" height="28" rx="8" fill="#2a6661"/>
+<rect class="cap" x="257" y="336" width="65" height="28" rx="8" fill="url(#k4)" stroke="#5eead4" stroke-opacity=".38"/>
+<path d="M265 337H314" stroke="#fff" stroke-opacity=".22"/>
+<text x="289.5" y="354.5" font-size="12.5" fill="#5eead4" font-weight="600" text-anchor="middle">Valkey</text>
+<rect x="30" y="382" width="76" height="28" rx="8" fill="#1d605a"/>
+<rect class="cap" x="30" y="378" width="76" height="28" rx="8" fill="url(#k5)" stroke="#3ddbc4" stroke-opacity=".38"/>
+<path d="M38 379H98" stroke="#fff" stroke-opacity=".22"/>
+<text x="68" y="396.5" font-size="12.5" fill="#3ddbc4" font-weight="600" text-anchor="middle">Meshery</text>
+<rect x="115" y="382" width="76" height="28" rx="8" fill="#375d71"/>
+<rect class="cap" x="115" y="378" width="76" height="28" rx="8" fill="url(#k6)" stroke="#7dd3fc" stroke-opacity=".38"/>
+<path d="M123 379H183" stroke="#fff" stroke-opacity=".22"/>
+<text x="153" y="396.5" font-size="12.5" fill="#7dd3fc" font-weight="600" text-anchor="middle">KubeVirt</text>
+</svg>

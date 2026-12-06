@@ -1,1 +1,31 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="400" height="218" viewBox="0 0 400 218" role="img"><title>Leave Management</title><defs><linearGradient id="surface" x2="1" y2="1"><stop stop-color="#152238"/><stop offset="1" stop-color="#0b1220"/></linearGradient></defs><style>text{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif}</style><rect x=".5" y=".5" width="399" height="209" rx="16" fill="url(#surface)" stroke="#2b3b51"/><path d="M20 1H380" stroke="#93c5fd" stroke-opacity=".6"/><text x="22" y="29" font-size="10" fill="#93c5fd" font-weight="600">MERN · LIVE</text><text x="360" y="33" font-size="21" fill="#344961" font-weight="600">06</text><text x="22" y="76" font-size="24" fill="#eff6ff" font-weight="700">Leave Management</text><text x="22" y="107" font-size="13" fill="#a0b1c8">Employees apply for leave; managers and admins approve</text><text x="22" y="127" font-size="13" fill="#a0b1c8">or reject it, with JWT auth.</text><rect x="22.0" y="160" width="52.0" height="25" rx="8" fill="#93c5fd" fill-opacity=".07" stroke="#93c5fd" stroke-opacity=".17"/><text x="33.0" y="177" font-size="11" fill="#93c5fd">React</text><rect x="82.0" y="160" width="64.0" height="25" rx="8" fill="#93c5fd" fill-opacity=".07" stroke="#93c5fd" stroke-opacity=".17"/><text x="93.0" y="177" font-size="11" fill="#93c5fd">Express</text><rect x="154.0" y="160" width="64.0" height="25" rx="8" fill="#93c5fd" fill-opacity=".07" stroke="#93c5fd" stroke-opacity=".17"/><text x="165.0" y="177" font-size="11" fill="#93c5fd">MongoDB</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="413" height="242" viewBox="0 0 413 242" role="img" aria-labelledby="title">
+<title id="title">Leave Management</title>
+<style>text{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif}.mono{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}</style>
+<defs><filter id="soft" x="0" y="0" width="413" height="242" filterUnits="userSpaceOnUse"><feGaussianBlur stdDeviation="6"/></filter><linearGradient id="s1e" x1="0" y1="196" x2="0" y2="222" gradientUnits="userSpaceOnUse"><stop stop-color="#7198c6"/><stop offset="1" stop-color="#2f3f54"/></linearGradient><linearGradient id="s1f" x2=".35" y2="1"><stop stop-color="#1e2a46"/><stop offset="1" stop-color="#0d1426"/></linearGradient><radialGradient id="s1g" cx="0" cy="0" r="1" gradientTransform="scale(.9 1.4)"><stop stop-color="#93c5fd" stop-opacity="0.16"/><stop offset="1" stop-color="#93c5fd" stop-opacity="0"/></radialGradient><linearGradient id="s1r" x2="0" y2="1"><stop stop-color="#fff" stop-opacity=".34"/><stop offset=".2" stop-color="#fff" stop-opacity=".1"/><stop offset="1" stop-color="#fff" stop-opacity=".05"/></linearGradient><linearGradient id="k2" x2="0" y2="1"><stop stop-color="#354763"/><stop offset="1" stop-color="#212f45"/></linearGradient><linearGradient id="k3" x2="0" y2="1"><stop stop-color="#354763"/><stop offset="1" stop-color="#212f45"/></linearGradient><linearGradient id="k4" x2="0" y2="1"><stop stop-color="#354763"/><stop offset="1" stop-color="#212f45"/></linearGradient><linearGradient id="k5" x2="0" y2="1"><stop stop-color="#354763"/><stop offset="1" stop-color="#212f45"/></linearGradient></defs>
+<rect x="22" y="23" width="369" height="198" rx="18" fill="#01040b" fill-opacity=".55" filter="url(#soft)"/>
+<rect x="10" y="14" width="393" height="208" rx="18" fill="url(#s1e)"/>
+<path d="M28 221.5H385" stroke="#000" stroke-opacity=".35"/>
+<rect class="face" x="10" y="6" width="393" height="208" rx="18" fill="url(#s1f)"/>
+<rect x="10" y="6" width="393" height="208" rx="18" fill="url(#s1g)"/>
+<rect x="10.5" y="6.5" width="392" height="207" rx="17.5" fill="none" stroke="url(#s1r)"/>
+<text x="30" y="38" font-size="10.5" fill="#93c5fd" font-weight="700" letter-spacing="1">MERN · LIVE</text>
+<rect x="345" y="22" width="40" height="28" rx="8" fill="#415772"/>
+<rect class="cap" x="345" y="18" width="40" height="28" rx="8" fill="url(#k2)" stroke="#93c5fd" stroke-opacity=".38"/>
+<path d="M353 19H377" stroke="#fff" stroke-opacity=".22"/>
+<text x="365" y="36.5" font-size="12.5" fill="#b9d9fe" font-weight="700" text-anchor="middle" class="mono">06</text>
+<text x="30" y="82" font-size="24" fill="#f3f6fb" font-weight="750" letter-spacing="-0.4">Leave Management</text>
+<text x="30" y="108" font-size="13" fill="#b9c5d8">Employees apply for leave; managers and admins</text>
+<text x="30" y="127" font-size="13" fill="#b9c5d8">approve or reject it, with JWT auth.</text>
+<rect x="30" y="170" width="58" height="26" rx="8" fill="#415772"/>
+<rect class="cap" x="30" y="166" width="58" height="26" rx="8" fill="url(#k3)" stroke="#93c5fd" stroke-opacity=".38"/>
+<path d="M38 167H80" stroke="#fff" stroke-opacity=".22"/>
+<text x="59" y="183.14" font-size="11.5" fill="#93c5fd" font-weight="500" text-anchor="middle">React</text>
+<rect x="96" y="170" width="70" height="26" rx="8" fill="#415772"/>
+<rect class="cap" x="96" y="166" width="70" height="26" rx="8" fill="url(#k4)" stroke="#93c5fd" stroke-opacity=".38"/>
+<path d="M104 167H158" stroke="#fff" stroke-opacity=".22"/>
+<text x="131" y="183.14" font-size="11.5" fill="#93c5fd" font-weight="500" text-anchor="middle">Express</text>
+<rect x="174" y="170" width="80" height="26" rx="8" fill="#415772"/>
+<rect class="cap" x="174" y="166" width="80" height="26" rx="8" fill="url(#k5)" stroke="#93c5fd" stroke-opacity=".38"/>
+<path d="M182 167H246" stroke="#fff" stroke-opacity=".22"/>
+<text x="214" y="183.14" font-size="11.5" fill="#93c5fd" font-weight="500" text-anchor="middle">MongoDB</text>
+</svg>

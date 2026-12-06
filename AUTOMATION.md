@@ -26,7 +26,17 @@ python3 scripts/update_profile.py
 python3 scripts/update_competitive.py
 ```
 
-Edit prose outside the `CONTRIBUTIONS` markers normally. The marked section, `assets/generated/`, and `assets/competitive.svg` are generated. Personal goals, project descriptions and skills remain manually maintained.
+Edit prose outside the `CONTRIBUTIONS` markers normally. The marked section and `assets/generated/` (statistic tiles, merge cards, competitive and activity tiles) are generated. Personal goals, project descriptions and skills remain manually maintained.
+
+## 3D design kit
+
+Every card shares one look from `scripts/design3d.py`: a dark slab with a lit top face, an extruded edge in the card's accent colour and a soft ground shadow, so it reads on GitHub's light and dark themes. Tiles are sized for the 846 px README column with GitHub's 4 px gap between inline images: 830 (full width), 413 (two per row), 274 (three) and 204 (four). On a phone the column is about 290 px, so tiles stack at full size; the header and contribution flow switch to taller `-mobile.svg` versions through `<picture>`.
+
+- `python3 scripts/render_design.py` rewrites the hand-made visuals: header, contribution flow, section bars, the "behind the work" tiles, the connect banner and the divider.
+- `python3 scripts/project_cards.py` rewrites the project cards and prints their README snippet.
+- The update scripts above draw the generated tiles with the same kit.
+
+SVGs use system fonts and inline CSS only (GitHub serves them as images). Animation is decorative and stops under `prefers-reduced-motion`. The isometric blocks in the header are decoration, not data.
 
 ## Contribution calendar and visual design
 

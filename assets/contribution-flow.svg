@@ -1,40 +1,47 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="830" height="156" viewBox="0 0 830 156" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" width="830" height="212" viewBox="0 0 830 212" role="img" aria-labelledby="title desc">
 <title id="title">From issue to impact</title>
-<desc id="desc">An illustration of the contribution process: understand an issue, write focused code, verify with tests, and collaborate toward a merge. Animation is decorative, not live status.</desc>
-<defs>
-<linearGradient id="surface" x2="1" y2="1"><stop stop-color="#111c2d"/><stop offset="1" stop-color="#090e18"/></linearGradient>
-<linearGradient id="track"><stop stop-color="#67e8f9"/><stop offset=".35" stop-color="#a5b4fc"/><stop offset=".7" stop-color="#fcd34d"/><stop offset="1" stop-color="#6ee7b7"/></linearGradient>
-</defs>
-<style>
-text{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif}
-.packet{animation:travel 7s ease-in-out infinite;opacity:0}
-.second{animation-delay:3.5s}
-@keyframes travel{0%{transform:translateX(0);opacity:0}10%{opacity:.9}90%{opacity:.9}100%{transform:translateX(579px);opacity:0}}
-@media(prefers-reduced-motion:reduce){.packet{animation:none;opacity:0}}
-</style>
-<rect x=".5" y=".5" width="829" height="151" rx="15" fill="url(#surface)" stroke="#233249"/>
-<text x="24" y="29" fill="#8093af" font-size="10" letter-spacing="2">FROM ISSUE TO IMPACT</text>
-<text x="805" y="29" text-anchor="end" fill="#62748e" font-size="10">SMALL CHANGES. REAL PROGRESS.</text>
-<path d="M125 77H704" stroke="#223349" stroke-width="2"/>
-<path d="M125 77H704" stroke="url(#track)" stroke-width="1" stroke-opacity=".45"/>
-<circle class="packet" cx="125" cy="77" r="3" fill="#b4e5ff"/>
-<circle class="packet second" cx="125" cy="77" r="3" fill="#c4b5fd"/>
-<g transform="translate(125 77)">
-<circle r="22" fill="#10212b" stroke="#67e8f9" stroke-opacity=".6"/>
-<circle r="9" fill="none" stroke="#67e8f9" stroke-width="1.6"/><path d="M0-5V1M0 5V6" stroke="#67e8f9" stroke-width="2" stroke-linecap="round"/>
-</g>
-<g transform="translate(318 77)">
-<circle r="22" fill="#1b1b34" stroke="#a5b4fc" stroke-opacity=".6"/>
-<path d="M-7-6L-13 0L-7 6M7-6L13 0L7 6M3-10L-3 10" fill="none" stroke="#a5b4fc" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
-</g>
-<g transform="translate(511 77)">
-<circle r="22" fill="#26231a" stroke="#fcd34d" stroke-opacity=".6"/>
-<path d="M-6-10H6M-3-10V-2L-10 9Q-11 12-7 12H7Q11 12 10 9L3-2V-10M-5 4H5" fill="none" stroke="#fcd34d" stroke-width="1.5" stroke-linecap="round"/>
-</g>
-<g transform="translate(704 77)">
-<circle r="22" fill="#112820" stroke="#6ee7b7" stroke-opacity=".6"/>
-<path d="M-5-8V9M7-8V-4Q7 3-5 3" fill="none" stroke="#6ee7b7" stroke-width="1.5"/>
-<g fill="#112820" stroke="#6ee7b7" stroke-width="1.5"><circle cx="-5" cy="-9" r="3"/><circle cx="7" cy="-9" r="3"/><circle cx="-5" cy="10" r="3"/></g>
-</g>
-<g font-size="12" font-weight="600" text-anchor="middle"><text x="125" y="126" fill="#a5e8f5">Understand</text><text x="318" y="126" fill="#c4c9ff">Build</text><text x="511" y="126" fill="#f9df93">Verify</text><text x="704" y="126" fill="#a0e8cc">Contribute</text></g>
+<desc id="desc">The contribution process: understand an issue, write a focused change, verify it with tests, and collaborate toward a merge. Animation is decorative, not live status.</desc>
+<style>text{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif}.mono{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}.packet{animation:travel 7s ease-in-out infinite;opacity:0}.late{animation-delay:-3.5s}@keyframes travel{0%{transform:translateX(0);opacity:0}10%,90%{opacity:.95}100%{transform:translateX(582px);opacity:0}}@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<defs><linearGradient id="rim" x2="1"><stop offset="0" stop-color="#188c9f"/><stop offset="0.17" stop-color="#267da6"/><stop offset="0.33" stop-color="#565da6"/><stop offset="0.5" stop-color="#6e5da7"/><stop offset="0.67" stop-color="#7f58a8"/><stop offset="0.83" stop-color="#a04d7b"/><stop offset="1" stop-color="#a54c5b"/></linearGradient><filter id="soft" x="0" y="0" width="830" height="212" filterUnits="userSpaceOnUse"><feGaussianBlur stdDeviation="6"/></filter><linearGradient id="s1f" x2=".35" y2="1"><stop stop-color="#17213a"/><stop offset="1" stop-color="#0b1222"/></linearGradient><radialGradient id="s1g" cx="0" cy="0" r="1" gradientTransform="scale(.9 1.4)"><stop stop-color="#67e8f9" stop-opacity="0.12"/><stop offset="1" stop-color="#67e8f9" stop-opacity="0"/></radialGradient><linearGradient id="s1r" x2="0" y2="1"><stop stop-color="#fff" stop-opacity=".34"/><stop offset=".2" stop-color="#fff" stop-opacity=".1"/><stop offset="1" stop-color="#fff" stop-opacity=".05"/></linearGradient><linearGradient id="track" x2="1"><stop offset="0" stop-color="#67e8f9"/><stop offset="0.33" stop-color="#a5b4fc"/><stop offset="0.67" stop-color="#fcd34d"/><stop offset="1" stop-color="#6ee7b7"/></linearGradient><linearGradient id="k2" x2="0" y2="1"><stop stop-color="#30596e"/><stop offset="1" stop-color="#203f51"/></linearGradient><linearGradient id="k3" x2="0" y2="1"><stop stop-color="#404c6f"/><stop offset="1" stop-color="#2c3651"/></linearGradient><linearGradient id="k4" x2="0" y2="1"><stop stop-color="#575441"/><stop offset="1" stop-color="#3b3b32"/></linearGradient><linearGradient id="k5" x2="0" y2="1"><stop stop-color="#32595d"/><stop offset="1" stop-color="#223f45"/></linearGradient></defs>
+<rect x="22" y="26" width="786" height="162" rx="18" fill="#01040b" fill-opacity=".55" filter="url(#soft)"/>
+<rect x="10" y="17" width="810" height="172" rx="18" fill="url(#rim)"/>
+<path d="M28 188.5H802" stroke="#000" stroke-opacity=".35"/>
+<rect class="face" x="10" y="8" width="810" height="172" rx="18" fill="url(#s1f)"/>
+<rect x="10" y="8" width="810" height="172" rx="18" fill="url(#s1g)"/>
+<rect x="10.5" y="8.5" width="809" height="171" rx="17.5" fill="none" stroke="url(#s1r)"/>
+<text x="34" y="38" font-size="11" fill="#9fb0c8" letter-spacing="2" class="mono">FROM ISSUE TO IMPACT</text>
+<text x="796" y="38" font-size="11" fill="#91a0b7" text-anchor="end" letter-spacing="1" class="mono">SMALL CHANGES. REAL PROGRESS.</text>
+<rect x="124" y="88" width="582" height="9" rx="4.5" fill="#070b16"/>
+<rect x="124" y="83" width="582" height="9" rx="4.5" fill="#1c2742"/>
+<rect x="124" y="83" width="582" height="9" rx="4.5" fill="url(#track)" fill-opacity=".35"/>
+<circle class="packet" cx="124" cy="87.5" r="3.2" fill="#e0f2fe"/>
+<circle class="packet late" cx="124" cy="87.5" r="3.2" fill="#ede9fe"/>
+<rect x="96" y="65" width="56" height="56" rx="14" fill="#2e6670"/>
+<rect class="cap" x="96" y="58" width="56" height="56" rx="14" fill="url(#k2)" stroke="#67e8f9" stroke-opacity=".38"/>
+<path d="M110 59H138" stroke="#fff" stroke-opacity=".22"/>
+<g transform="translate(124 86)" stroke="#67e8f9" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle r="9" fill="none"/><path d="M0-5V1M0 5V6" stroke-width="2.2"/></g>
+<text x="124" y="144" font-size="15" fill="#f3f6fb" font-weight="650" text-anchor="middle">Understand</text>
+<text x="124" y="164" font-size="12" fill="#b9c5d8" text-anchor="middle">Read the code, reproduce</text>
+<text x="158" y="64" font-size="10" fill="#67e8f9" font-weight="600" class="mono">01</text>
+<rect x="290" y="65" width="56" height="56" rx="14" fill="#485071"/>
+<rect class="cap" x="290" y="58" width="56" height="56" rx="14" fill="url(#k3)" stroke="#a5b4fc" stroke-opacity=".38"/>
+<path d="M304 59H332" stroke="#fff" stroke-opacity=".22"/>
+<g transform="translate(318 86)" stroke="#a5b4fc" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M-7-6L-13 0L-7 6M7-6L13 0L7 6M3-10L-3 10" fill="none"/></g>
+<text x="318" y="144" font-size="15" fill="#f3f6fb" font-weight="650" text-anchor="middle">Build</text>
+<text x="318" y="164" font-size="12" fill="#b9c5d8" text-anchor="middle">Small, focused change</text>
+<text x="352" y="64" font-size="10" fill="#a5b4fc" font-weight="600" class="mono">02</text>
+<rect x="484" y="65" width="56" height="56" rx="14" fill="#6d5d28"/>
+<rect class="cap" x="484" y="58" width="56" height="56" rx="14" fill="url(#k4)" stroke="#fcd34d" stroke-opacity=".38"/>
+<path d="M498 59H526" stroke="#fff" stroke-opacity=".22"/>
+<g transform="translate(512 86)" stroke="#fcd34d" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M-6-10H6M-3-10V-2L-10 9Q-11 12-7 12H7Q11 12 10 9L3-2V-10M-5 4H5" fill="none"/></g>
+<text x="512" y="144" font-size="15" fill="#f3f6fb" font-weight="650" text-anchor="middle">Verify</text>
+<text x="512" y="164" font-size="12" fill="#b9c5d8" text-anchor="middle">Tests and edge cases</text>
+<text x="546" y="64" font-size="10" fill="#fcd34d" font-weight="600" class="mono">03</text>
+<rect x="678" y="65" width="56" height="56" rx="14" fill="#316554"/>
+<rect class="cap" x="678" y="58" width="56" height="56" rx="14" fill="url(#k5)" stroke="#6ee7b7" stroke-opacity=".38"/>
+<path d="M692 59H720" stroke="#fff" stroke-opacity=".22"/>
+<g transform="translate(706 86)" stroke="#6ee7b7" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M-5-8V9M7-8V-4Q7 3-5 3" fill="none"/><g fill="#141d31"><circle cx="-5" cy="-9" r="3"/><circle cx="7" cy="-9" r="3"/><circle cx="-5" cy="10" r="3"/></g></g>
+<text x="706" y="144" font-size="15" fill="#f3f6fb" font-weight="650" text-anchor="middle">Contribute</text>
+<text x="706" y="164" font-size="12" fill="#b9c5d8" text-anchor="middle">Review, iterate, merge</text>
+<text x="740" y="64" font-size="10" fill="#6ee7b7" font-weight="600" class="mono">04</text>
 </svg>

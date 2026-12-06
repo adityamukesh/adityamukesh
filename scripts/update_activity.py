@@ -5,6 +5,10 @@ from html.parser import HTMLParser
 from pathlib import Path
 import re
 import subprocess
+import sys
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from design3d import INK, MUTED, SOFT, THIRD, Canvas, iso_cube, mix, slab
 
 ROOT = Path(__file__).resolve().parents[1]
 
@@ -71,23 +75,33 @@ def streaks(days):
     return current, longest
 
 
+def tile(title, value, label, accent, notes):
+    c = Canvas(THIRD, 184, title)
+    slab(c, 10, 6, 254, 150, accent, r=16, depth=8)
+    c.add(iso_cube(240, 27, 7, mix(accent, '#0b1020', .25), top=accent))
+    big = isinstance(value, int)
+    c.text(28, 76 if big else 70, str(value), 44 if big else 27, accent, weight=750, spacing=-.8)
+    c.text(28, 102, label, 10.5, INK, weight=600, spacing=1)
+    for i, line in enumerate(notes):
+        c.text(28, 128 + i * 15, line, 10.5, SOFT if i == 0 else MUTED)
+    return c.render()
+
+
 def render(total, days, stamp):
+    """Three raised tiles keyed by path. The yearly total is not drawn: the
+    first tile links to GitHub's own live count instead."""
     current, longest = streaks(days)
-    values = [('View live ↗', 'TOTAL ON GITHUB', '#58a6ff'),
-              (current, 'CURRENT STREAK · DAYS', '#3fb950'),
-              (longest, 'LONGEST IN WINDOW · DAYS', '#a371f7')]
-    parts = ['<svg xmlns="http://www.w3.org/2000/svg" width="830" height="192" viewBox="0 0 830 192" role="img">',
-             '<title>GitHub live contribution total link and streak snapshot</title>',
-             '<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#142033"/><stop offset="1" stop-color="#0d1117"/></linearGradient></defs>',
-             '<style>text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif}</style>',
-             '<rect x=".5" y=".5" width="829" height="191" rx="16" fill="url(#bg)" stroke="#30363d"/>']
-    for i, (value, label, color) in enumerate(values):
-        x = 138 + i * 277
-        parts += [f'<text x="{x}" y="79" text-anchor="middle" fill="{color}" font-size="{28 if isinstance(value, str) else 44}" font-weight="700">{value}</text>',
-                  f'<text x="{x}" y="110" text-anchor="middle" fill="#c9d1d9" font-size="10" letter-spacing="1">{label}</text>']
-    parts += [f'<text x="415" y="151" text-anchor="middle" fill="#9da7b3" font-size="11">GitHub public calendar · {days[0][0]} to {days[-1][0]}</text>',
-              f'<text x="415" y="173" text-anchor="middle" fill="#9da7b3" font-size="10">Checked {stamp} · refreshes hourly · GitHub may cache counts</text>', '</svg>\n']
-    return '\n'.join(parts)
+    return {
+        'assets/generated/activity-total.svg': tile(
+            'Live contribution total on GitHub', 'View live ↗', 'TOTAL ON GITHUB', '#7cb6ff',
+            ['Opens GitHub’s own count of', 'contributions in the last year']),
+        'assets/generated/activity-streak.svg': tile(
+            f'Current streak: {current} days', current, 'CURRENT STREAK · DAYS', '#4ade80',
+            [f'Checked {stamp}', 'Hourly · GitHub may cache counts']),
+        'assets/generated/activity-longest.svg': tile(
+            f'Longest streak in window: {longest} days', longest, 'LONGEST IN WINDOW · DAYS', '#c084fc',
+            [f'{days[0][0]} → {days[-1][0]}', 'GitHub public calendar window']),
+    }
 
 
 def hide_3d_total():
@@ -104,7 +118,8 @@ def main():
                            'https://github.com/users/adityamukesh/contributions'], check=True, capture_output=True, text=True).stdout
     total, days = parse_calendar(page)
     stamp = datetime.now(timezone.utc).strftime('%Y-%m-%d %H:%M UTC')
-    (ROOT / 'assets/generated/activity.svg').write_text(render(total, days, stamp))
+    for path, svg in render(total, days, stamp).items():
+        (ROOT / path).write_text(svg)
     print(f'Public GitHub calendar: {total} contributions; window ending {days[-1][0]}')
     hide_3d_total()
 

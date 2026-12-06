@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="274" height="214" viewBox="0 0 274 214" role="img" aria-labelledby="title">
+<title id="title">Languages: C++, Python, SQL, JavaScript, TypeScript</title>
+<style>text{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif}.mono{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}</style>
+<defs><filter id="soft" x="0" y="0" width="274" height="214" filterUnits="userSpaceOnUse"><feGaussianBlur stdDeviation="6"/></filter><linearGradient id="s1e" x1="0" y1="170" x2="0" y2="194" gradientUnits="userSpaceOnUse"><stop stop-color="#50b2c3"/><stop offset="1" stop-color="#224a53"/></linearGradient><linearGradient id="s1f" x2=".35" y2="1"><stop stop-color="#1e2a46"/><stop offset="1" stop-color="#0d1426"/></linearGradient><radialGradient id="s1g" cx="0" cy="0" r="1" gradientTransform="scale(.9 1.4)"><stop stop-color="#67e8f9" stop-opacity="0.16"/><stop offset="1" stop-color="#67e8f9" stop-opacity="0"/></radialGradient><linearGradient id="s1r" x2="0" y2="1"><stop stop-color="#fff" stop-opacity=".34"/><stop offset=".2" stop-color="#fff" stop-opacity=".1"/><stop offset="1" stop-color="#fff" stop-opacity=".05"/></linearGradient><linearGradient id="k2" x2="0" y2="1"><stop stop-color="#325d72"/><stop offset="1" stop-color="#224355"/></linearGradient><linearGradient id="k3" x2="0" y2="1"><stop stop-color="#2c4e63"/><stop offset="1" stop-color="#1b3345"/></linearGradient><linearGradient id="k4" x2="0" y2="1"><stop stop-color="#2c4e63"/><stop offset="1" stop-color="#1b3345"/></linearGradient><linearGradient id="k5" x2="0" y2="1"><stop stop-color="#2c4e63"/><stop offset="1" stop-color="#1b3345"/></linearGradient><linearGradient id="k6" x2="0" y2="1"><stop stop-color="#2c4e63"/><stop offset="1" stop-color="#1b3345"/></linearGradient><linearGradient id="k7" x2="0" y2="1"><stop stop-color="#2c4e63"/><stop offset="1" stop-color="#1b3345"/></linearGradient></defs>
+<rect x="22" y="23" width="230" height="170" rx="16" fill="#01040b" fill-opacity=".55" filter="url(#soft)"/>
+<rect x="10" y="14" width="254" height="180" rx="16" fill="url(#s1e)"/>
+<path d="M26 193.5H248" stroke="#000" stroke-opacity=".35"/>
+<rect class="face" x="10" y="6" width="254" height="180" rx="16" fill="url(#s1f)"/>
+<rect x="10" y="6" width="254" height="180" rx="16" fill="url(#s1g)"/>
+<rect x="10.5" y="6.5" width="253" height="179" rx="15.5" fill="none" stroke="url(#s1r)"/>
+<rect x="26" y="25" width="34" height="26" rx="7" fill="#2e6670"/>
+<rect class="cap" x="26" y="22" width="34" height="26" rx="7" fill="url(#k2)" stroke="#67e8f9" stroke-opacity=".38"/>
+<path d="M33 23H53" stroke="#fff" stroke-opacity=".22"/>
+<text x="43" y="39.14" font-size="11.5" fill="#67e8f9" font-weight="700" text-anchor="middle" class="mono">01</text>
+<text x="72" y="41" font-size="18" fill="#f3f6fb" font-weight="650">Languages</text>
+<rect x="26" y="70" width="50" height="26" rx="8" fill="#2e6670"/>
+<rect class="cap" x="26" y="66" width="50" height="26" rx="8" fill="url(#k3)" stroke="#67e8f9" stroke-opacity=".38"/>
+<path d="M34 67H68" stroke="#fff" stroke-opacity=".22"/>
+<text x="51" y="83.32" font-size="12" fill="#67e8f9" font-weight="500" text-anchor="middle">C++</text>
+<rect x="84" y="70" width="65" height="26" rx="8" fill="#2e6670"/>
+<rect class="cap" x="84" y="66" width="65" height="26" rx="8" fill="url(#k4)" stroke="#67e8f9" stroke-opacity=".38"/>
+<path d="M92 67H141" stroke="#fff" stroke-opacity=".22"/>
+<text x="116.5" y="83.32" font-size="12" fill="#67e8f9" font-weight="500" text-anchor="middle">Python</text>
+<rect x="157" y="70" width="51" height="26" rx="8" fill="#2e6670"/>
+<rect class="cap" x="157" y="66" width="51" height="26" rx="8" fill="url(#k5)" stroke="#67e8f9" stroke-opacity=".38"/>
+<path d="M165 67H200" stroke="#fff" stroke-opacity=".22"/>
+<text x="182.5" y="83.32" font-size="12" fill="#67e8f9" font-weight="500" text-anchor="middle">SQL</text>
+<rect x="26" y="110" width="85" height="26" rx="8" fill="#2e6670"/>
+<rect class="cap" x="26" y="106" width="85" height="26" rx="8" fill="url(#k6)" stroke="#67e8f9" stroke-opacity=".38"/>
+<path d="M34 107H103" stroke="#fff" stroke-opacity=".22"/>
+<text x="68.5" y="123.32" font-size="12" fill="#67e8f9" font-weight="500" text-anchor="middle">JavaScript</text>
+<rect x="119" y="110" width="86" height="26" rx="8" fill="#2e6670"/>
+<rect class="cap" x="119" y="106" width="86" height="26" rx="8" fill="url(#k7)" stroke="#67e8f9" stroke-opacity=".38"/>
+<path d="M127 107H197" stroke="#fff" stroke-opacity=".22"/>
+<text x="162" y="123.32" font-size="12" fill="#67e8f9" font-weight="500" text-anchor="middle">TypeScript</text>
+</svg>

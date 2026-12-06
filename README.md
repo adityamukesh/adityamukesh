@@ -1,32 +1,39 @@
 <div align="center">
-
-<img src="assets/header.svg" alt="Aditya Mukesh" width="830"/>
-
+<picture>
+<source media="(max-width: 600px)" srcset="assets/header-mobile.svg">
+<img src="assets/header.svg" alt="Aditya Mukesh — building useful software, in the open. Performance, reliability and developer tooling." width="830"/>
+</picture>
 </div>
 
 <p align="center"><a href="#linux-foundation--cncf-contributions">Featured contributions</a> · <a href="https://github.com/adityamukesh?tab=repositories">Repositories</a> · <a href="https://www.linkedin.com/in/aditya-mukesh-13a804377/">Connect</a></p>
 
-<br/>
-
 <div align="center">
+<picture>
+<source media="(max-width: 600px)" srcset="assets/contribution-flow-mobile.svg">
 <img src="assets/contribution-flow.svg" alt="From issue to impact: understand, build, verify, contribute" width="830"/>
+</picture>
 </div>
 
 <br/>
 
-<!--- OPEN SOURCE CONTRIBUTIONS --->
-<img src="assets/section-contributions.svg" alt="Open Source Contributions" width="830"/>
+<!--- 01 · OPEN-SOURCE CONTRIBUTIONS --->
+<div align="center"><picture><source media="(max-width: 600px)" srcset="assets/section-contributions-mobile.svg"><img src="assets/section-contributions.svg" alt="01 · Open-source contributions" width="830"/></picture></div>
 
 <!-- CONTRIBUTIONS:START -->
-<p align="center"><img src="assets/generated/dashboard.svg" width="830" alt="69 merged PRs · 44 repositories · 80 open PRs · 53 Linux Foundation/CNCF merges"/></p>
+<p align="center">
+<img src="assets/generated/stat-merged.svg" width="204" alt="69 merged PRs"/>
+<img src="assets/generated/stat-lf.svg" width="204" alt="53 Linux Foundation/CNCF merges"/>
+<img src="assets/generated/stat-repos.svg" width="204" alt="44 repositories"/>
+<img src="assets/generated/stat-open.svg" width="204" alt="80 open PRs"/>
+</p>
 <p align="center"><sub>Public contributions to other owners’ repositories · refreshed 2026-12-06 · updates daily</sub></p>
 <h3 align="center">Linux Foundation &amp; CNCF contributions</h3>
 <p align="center"><b>53 merged PRs</b> across KubeVirt, Kubernetes, Meshery, OpenTelemetry and Valkey</p>
 <div align="center">
-<a href="https://github.com/meshery/meshery.io/pull/3380"><img src="assets/generated/merge-1.svg" alt="meshery/meshery.io #3380 — [Docs] Remove the dead CNCF Meshery Community RSVP link from README" width="400"/></a>
-<a href="https://github.com/open-telemetry/opentelemetry-helm-charts/pull/2583"><img src="assets/generated/merge-2.svg" alt="open-telemetry/opentelemetry-helm-charts #2583 — docs(opentelemetry-ebpf-instrumentation): fix external ConfigMap key in instructions" width="400"/></a>
-<a href="https://github.com/kubevirt/ipam-extensions/pull/188"><img src="assets/generated/merge-3.svg" alt="kubevirt/ipam-extensions #188 — test: drop envtest from VM and VMI controller unit tests" width="400"/></a>
-<a href="https://github.com/kubernetes-sigs/kueue/pull/17988"><img src="assets/generated/merge-4.svg" alt="kubernetes-sigs/kueue #17988 — test: check that kueuectl deletes the standalone Workload" width="400"/></a>
+<a href="https://github.com/meshery/meshery.io/pull/3380"><img src="assets/generated/merge-1.svg" alt="meshery/meshery.io #3380 — [Docs] Remove the dead CNCF Meshery Community RSVP link from README" width="413"/></a>
+<a href="https://github.com/open-telemetry/opentelemetry-helm-charts/pull/2583"><img src="assets/generated/merge-2.svg" alt="open-telemetry/opentelemetry-helm-charts #2583 — docs(opentelemetry-ebpf-instrumentation): fix external ConfigMap key in instructions" width="413"/></a>
+<a href="https://github.com/kubevirt/ipam-extensions/pull/188"><img src="assets/generated/merge-3.svg" alt="kubevirt/ipam-extensions #188 — test: drop envtest from VM and VMI controller unit tests" width="413"/></a>
+<a href="https://github.com/kubernetes-sigs/kueue/pull/17988"><img src="assets/generated/merge-4.svg" alt="kubernetes-sigs/kueue #17988 — test: check that kueuectl deletes the standalone Workload" width="413"/></a>
 </div>
 
 <details>
@@ -129,18 +136,16 @@
 
 <br/>
 
-<!--- SELECTED WORK --->
-<img src="assets/section-selected-work.svg" alt="Selected Work" width="830"/>
-
-<br/>
+<!--- 02 · SELECTED PROJECTS --->
+<div align="center"><picture><source media="(max-width: 600px)" srcset="assets/section-selected-work-mobile.svg"><img src="assets/section-selected-work.svg" alt="02 · Selected projects" width="830"/></picture></div>
 
 <div align="center">
-<a href="https://github.com/adityamukesh/project-1"><img src="assets/card-taskflow.svg" alt="TaskFlow" width="400"/></a>
-<a href="https://github.com/adityamukesh/project-2"><img src="assets/card-spendwise.svg" alt="SpendWise" width="400"/></a>
-<a href="https://github.com/adityamukesh/project-3"><img src="assets/card-snip.svg" alt="Snip" width="400"/></a>
-<a href="https://github.com/adityamukesh/genai-aditya"><img src="assets/card-turbine-rag.svg" alt="Turbine Manual Assistant" width="400"/></a>
-<a href="https://aditya-mukesh.vercel.app"><img src="assets/card-portfolio.svg" alt="3D Portfolio" width="400"/></a>
-<a href="https://github.com/adityamukesh/assignment-6"><img src="assets/card-leave-management.svg" alt="Leave Management" width="400"/></a>
+<a href="https://github.com/adityamukesh/project-1"><img src="assets/card-taskflow.svg" alt="TaskFlow" width="413"/></a>
+<a href="https://github.com/adityamukesh/project-2"><img src="assets/card-spendwise.svg" alt="SpendWise" width="413"/></a>
+<a href="https://github.com/adityamukesh/project-3"><img src="assets/card-snip.svg" alt="Snip" width="413"/></a>
+<a href="https://github.com/adityamukesh/genai-aditya"><img src="assets/card-turbine-rag.svg" alt="Turbine Manual Assistant" width="413"/></a>
+<a href="https://aditya-mukesh.vercel.app"><img src="assets/card-portfolio.svg" alt="3D Portfolio" width="413"/></a>
+<a href="https://github.com/adityamukesh/assignment-6"><img src="assets/card-leave-management.svg" alt="Leave Management" width="413"/></a>
 </div>
 
 <p align="center"><sub><b>TaskFlow</b> <a href="https://project-1-nu-coral.vercel.app">live</a> · <a href="https://github.com/adityamukesh/project-1">code</a> &nbsp;|&nbsp; <b>SpendWise</b> <a href="https://project-2-jade-one.vercel.app">live</a> · <a href="https://github.com/adityamukesh/project-2">code</a> &nbsp;|&nbsp; <b>Snip</b> <a href="https://project-3-kappa-umber.vercel.app">live</a> · <a href="https://github.com/adityamukesh/project-3">code</a> &nbsp;|&nbsp; <b>Turbine Manual Assistant</b> <a href="https://github.com/adityamukesh/genai-aditya">code</a> &nbsp;|&nbsp; <b>3D Portfolio</b> <a href="https://aditya-mukesh.vercel.app">live</a> &nbsp;|&nbsp; <b>Leave Management</b> <a href="https://assignment-6-navy-one.vercel.app">live</a> · <a href="https://github.com/adityamukesh/assignment-6">code</a></sub></p>
@@ -150,85 +155,71 @@
 <details>
 <summary><b>Behind the work · focus, toolkit &amp; approach</b></summary>
 
-<!--- RADAR & FOCUS --->
-<img src="assets/section-initiatives.svg" alt="Radar & Focus" width="830"/>
-
 <br/>
 
-<div align="center">
-<img src="assets/focus-radar.svg" alt="Current Focus & Roadmap" width="830"/>
-</div>
+<!--- 03 · WHAT I'M BUILDING --->
+<div align="center"><picture><source media="(max-width: 600px)" srcset="assets/section-initiatives-mobile.svg"><img src="assets/section-initiatives.svg" alt="03 · What I’m building" width="830"/></picture></div>
 
-<br/>
+<p align="center">
+<img src="assets/focus-open-source.svg" width="274" alt="Open-source systems: performance, correctness and regression testing"/>
+<img src="assets/focus-full-stack.svg" width="274" alt="Full-stack applications: APIs, product interfaces and thoughtful user flows"/>
+<img src="assets/focus-algorithms.svg" width="274" alt="Algorithms and practice: data structures, graphs and problem solving"/>
+</p>
 
-<!--- ENGINEERING & TECH STACK --->
-<img src="assets/section-engineering.svg" alt="Engineering & Tech Stack" width="830"/>
+<!--- 04 · ENGINEERING TOOLKIT --->
+<div align="center"><picture><source media="(max-width: 600px)" srcset="assets/section-engineering-mobile.svg"><img src="assets/section-engineering.svg" alt="04 · Engineering toolkit" width="830"/></picture></div>
 
-<br/>
+<p align="center">
+<img src="assets/skills-languages.svg" width="274" alt="Languages: C++, Python, SQL, JavaScript, TypeScript"/>
+<img src="assets/skills-web.svg" width="274" alt="Web and backend: React, Node.js, Express, REST APIs, HTML, CSS, Tailwind CSS"/>
+<img src="assets/skills-data.svg" width="274" alt="Data and tools: MongoDB, PostgreSQL, Git, GitHub, Linux, Postman, VS Code"/>
+</p>
 
-<div align="center">
-<img src="assets/skills.svg" alt="Technical Skills" width="830"/>
-</div>
-
-<br/>
-
-<div align="center">
-<img src="assets/philosophy.svg" alt="Engineering Philosophy & Architecture" width="830"/>
-</div>
-
-<br/>
-
+<p align="center">
+<img src="assets/approach-understand.svg" width="274" alt="Understand the problem: follow the existing architecture and make the smallest useful change"/>
+<img src="assets/approach-prove.svg" width="274" alt="Prove the behavior: reproduce issues, test fixes, check edge cases and regressions"/>
+<img src="assets/approach-maintain.svg" width="274" alt="Make it maintainable: keep changes focused, document decisions and limitations"/>
+</p>
 
 </details>
 
 <br/>
 
-<!--- COMPETITIVE PROGRAMMING --->
-<img src="assets/section-competitive.svg" alt="Competitive Programming" width="830"/>
+<!--- 05 · PROBLEM SOLVING --->
+<div align="center"><picture><source media="(max-width: 600px)" srcset="assets/section-competitive-mobile.svg"><img src="assets/section-competitive.svg" alt="05 · Problem solving" width="830"/></picture></div>
+
+<p align="center">
+<a href="https://codeforces.com/profile/adityamukesh111"><img src="assets/generated/competitive-codeforces.svg" width="274" alt="Codeforces rating, solved problems and contests"/></a>
+<a href="https://leetcode.com/u/aditya_mukesh123/"><img src="assets/generated/competitive-leetcode.svg" width="274" alt="LeetCode solved problems by difficulty"/></a>
+<a href="https://www.codechef.com/users/coder_baby12"><img src="assets/generated/competitive-codechef.svg" width="274" alt="CodeChef rating, solved problems and contests"/></a>
+</p>
+
+<p align="center"><sub><a href="https://codeforces.com/profile/adityamukesh111">Codeforces ↗</a> · <a href="https://leetcode.com/u/aditya_mukesh123/">LeetCode ↗</a> · <a href="https://www.codechef.com/users/coder_baby12">CodeChef ↗</a> · scores refresh daily</sub></p>
 
 <br/>
 
+<!--- 06 · CONTRIBUTION ACTIVITY --->
+<div align="center"><picture><source media="(max-width: 600px)" srcset="assets/section-activity-mobile.svg"><img src="assets/section-activity.svg" alt="06 · Contribution activity" width="830"/></picture></div>
+
+<p align="center">
+<a href="https://github.com/adityamukesh#js-contribution-activity-description"><img src="assets/generated/activity-total.svg" width="274" alt="View the live contribution total on GitHub"/></a>
+<img src="assets/generated/activity-streak.svg" width="274" alt="Current contribution streak in days, hourly snapshot"/>
+<img src="assets/generated/activity-longest.svg" width="274" alt="Longest contribution streak in the calendar window, hourly snapshot"/>
+</p>
+
 <div align="center">
-<img src="assets/competitive.svg" alt="Competitive Programming Stats" width="830"/>
+<a href="https://github.com/adityamukesh"><img src="profile-3d-contrib/profile-night-rainbow.svg" alt="3D contribution graph of the last year" width="830"/></a>
 </div>
 
 <br/>
 
-<p align="center"><a href="https://codeforces.com/profile/adityamukesh111">Codeforces ↗</a> · <a href="https://leetcode.com/u/aditya_mukesh123/">LeetCode ↗</a> · <a href="https://www.codechef.com/users/coder_baby12">CodeChef ↗</a></p>
-
-<br/>
-
-<!--- CONTRIBUTION & GITHUB ACTIVITY --->
-<img src="assets/section-activity.svg" alt="Contribution Activity" width="830"/>
-
-<br/>
+<!--- 07 · LET'S CONNECT --->
+<div align="center"><picture><source media="(max-width: 600px)" srcset="assets/section-elsewhere-mobile.svg"><img src="assets/section-elsewhere.svg" alt="07 · Let’s connect" width="830"/></picture></div>
 
 <div align="center">
-<a href="https://github.com/adityamukesh#js-contribution-activity-description"><img src="assets/generated/activity.svg" alt="View the live contribution total on GitHub; streaks are hourly snapshots" width="830"/></a>
-</div>
-
-<br/>
-
-<details>
-<summary><b>Explore the 3D contribution map</b></summary>
-
-<div align="center">
-<a href="https://github.com/adityamukesh">
-  <img src="profile-3d-contrib/profile-night-rainbow.svg" alt="3D Contribution Graph" width="830"/>
-</a>
-</div>
-
-</details>
-
-<br/>
-
-<!--- CONNECT & ELSEWHERE --->
-<img src="assets/section-elsewhere.svg" alt="Connect & Elsewhere" width="830"/>
-
-<br/>
-
-<div align="center">
-<a href="https://www.linkedin.com/in/aditya-mukesh-13a804377/"><img src="assets/connect.svg" alt="Connect with Aditya Mukesh on LinkedIn" width="830"/></a>
+<a href="https://www.linkedin.com/in/aditya-mukesh-13a804377/"><picture><source media="(max-width: 600px)" srcset="assets/connect-mobile.svg"><img src="assets/connect.svg" alt="Connect with Aditya Mukesh on LinkedIn" width="830"/></picture></a>
 </div>
 
 <p align="center"><a href="https://www.linkedin.com/in/aditya-mukesh-13a804377/">LinkedIn</a> · <a href="https://github.com/adityamukesh?tab=repositories">GitHub repositories</a> · <a href="#linux-foundation--cncf-contributions">Back to featured work ↑</a></p>
+
+<img src="assets/divider.svg" alt="" width="830"/>

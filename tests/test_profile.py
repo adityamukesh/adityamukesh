@@ -21,7 +21,9 @@ def pr(number, date='2026-10-28T12:00:00Z'):
 class ProfileTests(unittest.TestCase):
     def test_counts_order_escape_and_preservation(self):
         section, assets = profile.render([pr(1, '2026-10-01'), pr(2)], [pr(3)], 'user', '2026-10-29')
-        self.assertIn('2 merged PRs · 1 repositories · 1 open PRs', section)
+        for alt in ('2 merged PRs', '1 repositories', '1 open PRs', '0 Linux Foundation/CNCF merges'):
+            self.assertIn(f'alt="{alt}"', section)
+        self.assertIn('assets/generated/stat-merged.svg', assets)
         self.assertIn('#2', assets['assets/generated/merge-1.svg'])
         self.assertIn('&#124;', section)
         for svg in assets.values():
@@ -48,6 +50,8 @@ class ProfileTests(unittest.TestCase):
         ext = pr(8)
         ext['repository_url'] = 'https://api.github.com/repos/meshery-extensions/meshery-istio'
         self.assertEqual(profile.foundation(ext), 'Meshery · CNCF')
+        self.assertIn('>MESHERY<', profile.card(ext))
+        self.assertNotIn('OPEN SOURCE', profile.card(ext))
         self.assertIn('2 merged PRs</b> across Kubernetes and Meshery', section)
         self.assertTrue(any('MESHERY' in svg for svg in assets.values()))
         for svg in assets.values():
@@ -105,8 +109,12 @@ class ProfileTests(unittest.TestCase):
             competitive.parse_codechef('<html>Access denied</html>')
 
     def test_stale_and_missing_scores_are_labelled(self):
-        svg = competitive.render({'Codeforces': {'value': '808', 'detail': 'A & B', 'updated': '2026-10-28'}}, '2026-10-29')
-        ElementTree.fromstring(svg)
+        tiles = competitive.render({'Codeforces': {'value': '808', 'detail': 'A & B', 'updated': '2026-10-28'}}, '2026-10-29')
+        self.assertEqual(len(tiles), 3)
+        for tile in tiles.values():
+            ElementTree.fromstring(tile)
+        svg = ''.join(tiles.values())
+        self.assertIn('A &amp; B', svg)
         self.assertIn('Last verified 2026-10-28', svg)
         self.assertIn('refresh unavailable', svg)
         self.assertIn('Unavailable', svg)
