@@ -18,12 +18,12 @@
 <img src="assets/section-contributions.svg" alt="Open Source Contributions" width="830"/>
 
 <!-- CONTRIBUTIONS:START -->
-<p align="center"><img src="assets/generated/dashboard.svg" width="830" alt="44 merged PRs · 27 repositories · 60 open PRs · 28 Linux Foundation/CNCF merges"/></p>
-<p align="center"><sub>Public contributions to other owners’ repositories · refreshed 2026-12-05 · updates daily</sub></p>
+<p align="center"><img src="assets/generated/dashboard.svg" width="830" alt="49 merged PRs · 28 repositories · 64 open PRs · 33 Linux Foundation/CNCF merges"/></p>
+<p align="center"><sub>Public contributions to other owners’ repositories · refreshed 2026-12-06 · updates daily</sub></p>
 <h3 align="center">Linux Foundation &amp; CNCF contributions</h3>
-<p align="center"><b>28 merged PRs</b> across KubeVirt, Kubernetes, Meshery, OpenTelemetry and Valkey</p>
+<p align="center"><b>33 merged PRs</b> across KubeVirt, Kubernetes, Meshery, OpenTelemetry and Valkey</p>
 <div align="center">
-<a href="https://github.com/meshery/meshkit/pull/1238"><img src="assets/generated/merge-1.svg" alt="meshery/meshkit #1238 — [Docs] Fix retired GitHub learning links and the Repository Overview link" width="400"/></a>
+<a href="https://github.com/meshery/play/pull/343"><img src="assets/generated/merge-1.svg" alt="meshery/play #343 — [Chore] Fix the &quot;classs&quot; typo in Accordion component comments" width="400"/></a>
 <a href="https://github.com/open-telemetry/opentelemetry-helm-charts/pull/2583"><img src="assets/generated/merge-2.svg" alt="open-telemetry/opentelemetry-helm-charts #2583 — docs(opentelemetry-ebpf-instrumentation): fix external ConfigMap key in instructions" width="400"/></a>
 <a href="https://github.com/kubevirt/ipam-extensions/pull/188"><img src="assets/generated/merge-3.svg" alt="kubevirt/ipam-extensions #188 — test: drop envtest from VM and VMI controller unit tests" width="400"/></a>
 <a href="https://github.com/kubernetes-sigs/kueue/pull/17988"><img src="assets/generated/merge-4.svg" alt="kubernetes-sigs/kueue #17988 — test: check that kueuectl deletes the standalone Workload" width="400"/></a>
@@ -34,6 +34,11 @@
 
 | Project | Merged contribution |
 | :--- | :--- |
+| **meshery/play** | [#343 · &#91;Chore&#93; Fix the &quot;classs&quot; typo in Accordion component comments](https://github.com/meshery/play/pull/343) |
+| **meshery/meshery.io** | [#3401 · &#91;Chore&#93; Fix the Gitpod docs link and a typo in config file comments](https://github.com/meshery/meshery.io/pull/3401) |
+| **meshery/meshery-adapter-library** | [#221 · &#91;Docs&#93; Point the newcomers welcome guide links at the Meshery newcomers page](https://github.com/meshery/meshery-adapter-library/pull/221) |
+| **meshery/meshery.io** | [#3399 · &#91;Blog&#93; Point dead Kubernetes tutorial links at the Kanvas tutorials](https://github.com/meshery/meshery.io/pull/3399) |
+| **meshery/meshery.io** | [#3397 · &#91;Programs&#93; Fix Sangram Rath and Ian Whitney mentor links on the GSoC 2025 page](https://github.com/meshery/meshery.io/pull/3397) |
 | **meshery/meshkit** | [#1238 · &#91;Docs&#93; Fix retired GitHub learning links and the Repository Overview link](https://github.com/meshery/meshkit/pull/1238) |
 | **meshery/meshery.io** | [#3331 · Fix dead Screenshot Service link in the v0.7 release post](https://github.com/meshery/meshery.io/pull/3331) |
 | **meshery/meshery.io** | [#3372 · &#91;CI&#93; Fix dead links in the label-commenter comments](https://github.com/meshery/meshery.io/pull/3372) |
@@ -88,16 +93,16 @@
 
 | Project | Contribution |
 | :--- | :--- |
-| meshery/meshery | [#24964 · fix(ui): keep dashboard action button names stable while tooltips are open](https://github.com/meshery/meshery/pull/24964) |
-| meshery/meshkit | [#1211 · docs: fix typos in utils readme and gitflow contributing guide](https://github.com/meshery/meshkit/pull/1211) |
+| kubernetes-sigs/kubernetes-mixin | [#1340 · Fix the KubeCPUOvercommit and KubeMemoryOvercommit](https://github.com/kubernetes-sigs/kubernetes-mixin/pull/1340) |
+| meshery/meshsync | [#671 · &#91;Docs&#93; Pin the design spec GQLSubscription links to a meshery/meshery permalink](https://github.com/meshery/meshsync/pull/671) |
+| meshery/meshsync | [#669 · &#91;Docs&#93; Fix the meshery.io contributing link in the bug report template](https://github.com/meshery/meshsync/pull/669) |
+| meshery/.github | [#73 · &#91;Docs&#93; Fix dead MeshModel, schema and image links in the MeshModel issue template](https://github.com/meshery/.github/pull/73) |
+| meshery/meet | [#35 · &#91;Docs&#93; Remove the dead Gurubase badge from the README](https://github.com/meshery/meet/pull/35) |
 | meshery/meshkit | [#1235 · ci: point the component/ui label comment at the current E2E testing guide](https://github.com/meshery/meshkit/pull/1235) |
+| meshery/meshery-adapter-library | [#219 · &#91;Docs&#93; Fix typos in CONTRIBUTING-gitflow.md and adapter comments](https://github.com/meshery/meshery-adapter-library/pull/219) |
 | meshery/meshery.io | [#3380 · &#91;Docs&#93; Remove the dead CNCF Meshery Community RSVP link from README](https://github.com/meshery/meshery.io/pull/3380) |
-| meshery/schemas | [#1451 · &#91;Docs&#93; Fix dead handbook and models links in the issue templates](https://github.com/meshery/schemas/pull/1451) |
-| meshery/meshery-operator | [#993 · &#91;Docs&#93; Fix the Build &amp; Release link in the issue templates](https://github.com/meshery/meshery-operator/pull/993) |
-| meshery/meshery | [#25035 · &#91;Docs&#93; Fix dead links in the security self-assessment](https://github.com/meshery/meshery/pull/25035) |
-| meshery/play | [#340 · &#91;Docs&#93; Replace retired GitHub learning links in CONTRIBUTING.md](https://github.com/meshery/play/pull/340) |
-| meshery/scoop-bucket | [#47 · &#91;Docs&#93; Fix the Scoop docs and Repository Overview links in README](https://github.com/meshery/scoop-bucket/pull/47) |
 | meshery/meshery-operator | [#991 · &#91;Docs&#93; Fix the community member form link in README](https://github.com/meshery/meshery-operator/pull/991) |
+| meshery/meshkit | [#1211 · docs: fix typos in utils readme and gitflow contributing guide](https://github.com/meshery/meshkit/pull/1211) |
 
 </details>
 <!-- CONTRIBUTIONS:END -->
