@@ -24,7 +24,7 @@
 <img src="assets/versioned/stat-merged.e010170932.svg" width="204" alt="69 merged PRs"/>
 <img src="assets/versioned/stat-lf.fde11f52ad.svg" width="204" alt="53 Linux Foundation/CNCF merges"/>
 <img src="assets/versioned/stat-repos.3988131eed.svg" width="204" alt="44 repositories"/>
-<img src="assets/versioned/stat-open.109b22e6db.svg" width="204" alt="80 open PRs"/>
+<img src="assets/versioned/stat-open.709243d11a.svg" width="204" alt="85 open PRs"/>
 </p>
 <p align="center"><sub>Public contributions to other owners’ repositories · refreshed 2026-12-06 · updates daily</sub></p>
 <h3 align="center">Linux Foundation &amp; CNCF contributions</h3>
@@ -120,16 +120,16 @@
 
 | Project | Contribution |
 | :--- | :--- |
+| meshery/meshery | [#25153 · &#91;Docs&#93; Use make generate-ts in the schema contributor flows](https://github.com/meshery/meshery/pull/25153) |
+| meshery-extensions/meshery-nginx-sm | [#347 · &#91;CI&#93; Replace retired artifact actions and pin the Meshery checkout in E2E tests](https://github.com/meshery-extensions/meshery-nginx-sm/pull/347) |
+| meshery/meshery | [#25149 · &#91;Docs&#93; Match the adapter test workflow docs to test_adaptersv2.yaml](https://github.com/meshery/meshery/pull/25149) |
+| meshery/meshery | [#25150 · &#91;Docs&#93; Name the workflow that syncs the permissions spreadsheet](https://github.com/meshery/meshery/pull/25150) |
+| meshery-extensions/meshery-app-mesh | [#213 · &#91;Tests&#93; Add unit tests for the adapter operations in internal/config](https://github.com/meshery-extensions/meshery-app-mesh/pull/213) |
 | meshery-extensions/meshery-istio | [#779 · &#91;Chore&#93; Fix &quot;registeration&quot;, &quot;Overidden&quot; and other typos in logs and comments](https://github.com/meshery-extensions/meshery-istio/pull/779) |
 | meshery-extensions/meshery-traefik-mesh | [#369 · &#91;Docs&#93; Point the README Docker Pulls badge at meshery/meshery-traefik-mesh](https://github.com/meshery-extensions/meshery-traefik-mesh/pull/369) |
 | meshery-extensions/digitalocean-academy | [#132 · &#91;CI&#93; Fix invalid YAML and the dead welcome guide link in .github/config.yml](https://github.com/meshery-extensions/digitalocean-academy/pull/132) |
 | meshery-extensions/meshery-cilium | [#212 · &#91;Chore&#93; Fix &quot;prasing&quot;, &quot;vaild&quot; and other typos in errors, logs and comments](https://github.com/meshery-extensions/meshery-cilium/pull/212) |
 | meshery-extensions/digitalocean-academy | [#130 · &#91;Learning Path&#93; Fix the doctl Linux install command](https://github.com/meshery-extensions/digitalocean-academy/pull/130) |
-| meshery-extensions/meshery-academy | [#186 · &#91;Docs&#93; Fix the Sistent contributor guide links in the CMC certification](https://github.com/meshery-extensions/meshery-academy/pull/186) |
-| meshery-extensions/tcslabs-academy | [#82 · &#91;Docs&#93; Fix the Kanvas documentation link in the Kanvas lesson](https://github.com/meshery-extensions/tcslabs-academy/pull/82) |
-| meshery-extensions/meshery-traefik-mesh | [#365 · &#91;Chore&#93; Fix &quot;registeration&quot;, &quot;prividers&quot; and &quot;intance&quot; typos](https://github.com/meshery-extensions/meshery-traefik-mesh/pull/365) |
-| meshery-extensions/.github | [#50 · &#91;Docs&#93; Fix the Helm CLI Plugin link in the organization profile](https://github.com/meshery-extensions/.github/pull/50) |
-| meshery-extensions/kubectl-kanvas-snapshot | [#62 · &#91;Docs&#93; Fix README typos and dead Meshery Extensions links](https://github.com/meshery-extensions/kubectl-kanvas-snapshot/pull/62) |
 
 </details>
 <!-- CONTRIBUTIONS:END -->
