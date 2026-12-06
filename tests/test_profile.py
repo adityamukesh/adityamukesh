@@ -45,6 +45,9 @@ class ProfileTests(unittest.TestCase):
         kube['repository_url'] = 'https://api.github.com/repos/kubernetes-sigs/kueue'
         section, assets = profile.render([mesh, kube], [], 'user', '2026-11-30')
         self.assertEqual(profile.foundation(mesh), 'Meshery · CNCF')
+        ext = pr(8)
+        ext['repository_url'] = 'https://api.github.com/repos/meshery-extensions/meshery-istio'
+        self.assertEqual(profile.foundation(ext), 'Meshery · CNCF')
         self.assertIn('2 merged PRs</b> across Kubernetes and Meshery', section)
         self.assertTrue(any('MESHERY' in svg for svg in assets.values()))
         for svg in assets.values():

@@ -18,6 +18,7 @@ FOUNDATIONS = {
     'open-telemetry': 'OpenTelemetry · CNCF',
     'valkey-io': 'Valkey · Linux Foundation',
     'meshery': 'Meshery · CNCF',
+    'meshery-extensions': 'Meshery · CNCF',
     'kubevirt': 'KubeVirt · CNCF',
     'hiero-ledger': 'Hiero · LF Decentralized Trust',
 }

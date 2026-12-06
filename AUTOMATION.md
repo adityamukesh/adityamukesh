@@ -10,7 +10,7 @@ The workflow updates:
 - LeetCode accepted-problem counts through its public GraphQL endpoint.
 - CodeChef's displayed profile rating, maximum rating, solved count and contest count. Its displayed current rating may lag its contest-history graph while a new rating is being finalized.
 
-Source affiliations: [Hiero](https://www.lfdecentralizedtrust.org/projects/hiero), [KubeVirt](https://www.cncf.io/projects/kubevirt/), [Kubernetes](https://www.cncf.io/projects/kubernetes/), [Meshery](https://www.cncf.io/projects/meshery/), [OpenTelemetry](https://www.cncf.io/projects/opentelemetry/), [Valkey](https://valkey.io/).
+Source affiliations: [Hiero](https://www.lfdecentralizedtrust.org/projects/hiero), [KubeVirt](https://www.cncf.io/projects/kubevirt/), [Kubernetes](https://www.cncf.io/projects/kubernetes/), [Meshery](https://www.cncf.io/projects/meshery/) (including its official [meshery-extensions](https://github.com/meshery-extensions) organization, listed at [meshery.io/extensions](https://meshery.io/extensions)), [OpenTelemetry](https://www.cncf.io/projects/opentelemetry/), [Valkey](https://valkey.io/).
 
 Competitive sources refresh independently. If one is unavailable or changes its response format, its last verified values and date remain visible and the workflow reports a failure after publishing the successful updates. No missing data is replaced with zero. Incomplete GitHub search results stop publication. GitHub's 1,000-result search cap is guarded rather than silently truncating totals; beyond that, the query needs date partitions.
 
