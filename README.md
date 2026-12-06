@@ -18,12 +18,12 @@
 <img src="assets/section-contributions.svg" alt="Open Source Contributions" width="830"/>
 
 <!-- CONTRIBUTIONS:START -->
-<p align="center"><img src="assets/generated/dashboard.svg" width="830" alt="55 merged PRs · 34 repositories · 74 open PRs · 39 Linux Foundation/CNCF merges"/></p>
+<p align="center"><img src="assets/generated/dashboard.svg" width="830" alt="57 merged PRs · 35 repositories · 82 open PRs · 41 Linux Foundation/CNCF merges"/></p>
 <p align="center"><sub>Public contributions to other owners’ repositories · refreshed 2026-12-06 · updates daily</sub></p>
 <h3 align="center">Linux Foundation &amp; CNCF contributions</h3>
-<p align="center"><b>39 merged PRs</b> across KubeVirt, Kubernetes, Meshery, OpenTelemetry and Valkey</p>
+<p align="center"><b>41 merged PRs</b> across KubeVirt, Kubernetes, Meshery, OpenTelemetry and Valkey</p>
 <div align="center">
-<a href="https://github.com/meshery-extensions/meshery-adapter-template/pull/90"><img src="assets/generated/merge-1.svg" alt="meshery-extensions/meshery-adapter-template #90 — [Chore] Fix &quot;intance&quot;, &quot;intializes&quot; and &quot;documenation&quot; typos" width="400"/></a>
+<a href="https://github.com/meshery-extensions/meshery-linkerd/pull/673"><img src="assets/generated/merge-1.svg" alt="meshery-extensions/meshery-linkerd #673 — [Chore] Fix &quot;defaut&quot;, &quot;Overiding&quot; and other comment typos" width="400"/></a>
 <a href="https://github.com/open-telemetry/opentelemetry-helm-charts/pull/2583"><img src="assets/generated/merge-2.svg" alt="open-telemetry/opentelemetry-helm-charts #2583 — docs(opentelemetry-ebpf-instrumentation): fix external ConfigMap key in instructions" width="400"/></a>
 <a href="https://github.com/kubevirt/ipam-extensions/pull/188"><img src="assets/generated/merge-3.svg" alt="kubevirt/ipam-extensions #188 — test: drop envtest from VM and VMI controller unit tests" width="400"/></a>
 <a href="https://github.com/kubernetes-sigs/kueue/pull/17988"><img src="assets/generated/merge-4.svg" alt="kubernetes-sigs/kueue #17988 — test: check that kueuectl deletes the standalone Workload" width="400"/></a>
@@ -34,6 +34,8 @@
 
 | Project | Merged contribution |
 | :--- | :--- |
+| **meshery-extensions/meshery-linkerd** | [#673 · &#91;Chore&#93; Fix &quot;defaut&quot;, &quot;Overiding&quot; and other comment typos](https://github.com/meshery-extensions/meshery-linkerd/pull/673) |
+| **meshery-extensions/digitalocean-academy** | [#128 · &#91;Docs&#93; Fix dead GitHub learning and E2E test guide links](https://github.com/meshery-extensions/digitalocean-academy/pull/128) |
 | **meshery-extensions/meshery-adapter-template** | [#90 · &#91;Chore&#93; Fix &quot;intance&quot;, &quot;intializes&quot; and &quot;documenation&quot; typos](https://github.com/meshery-extensions/meshery-adapter-template/pull/90) |
 | **meshery-extensions/meshery-kuma** | [#516 · &#91;CI&#93; Fix the 404 community member link in label comments](https://github.com/meshery-extensions/meshery-kuma/pull/516) |
 | **meshery-extensions/meshery-linkerd** | [#675 · &#91;CI&#93; Fix the 404 community member link in label comments](https://github.com/meshery-extensions/meshery-linkerd/pull/675) |
@@ -99,16 +101,16 @@
 
 | Project | Contribution |
 | :--- | :--- |
-| meshery-extensions/kubectl-meshsync-snapshot | [#106 · &#91;Docs&#93; Fix dead links in CONTRIBUTING.md, README and the Models template](https://github.com/meshery-extensions/kubectl-meshsync-snapshot/pull/106) |
-| meshery-extensions/meshery-kuma | [#514 · &#91;Chore&#93; Fix typos in error messages, log line and bug report template](https://github.com/meshery-extensions/meshery-kuma/pull/514) |
-| meshery-extensions/shape-builder | [#245 · &#91;Docs&#93; Fix the dead Models Repository link in the Models issue template](https://github.com/meshery-extensions/shape-builder/pull/245) |
-| meshery/meshery | [#24902 · fix(ui): report size-audit paths with forward slashes on every platform](https://github.com/meshery/meshery/pull/24902) |
-| meshery-extensions/meshery-academy | [#184 · &#91;Docs&#93; Fix dead GitHub learning and E2E test guide links](https://github.com/meshery-extensions/meshery-academy/pull/184) |
-| meshery-extensions/digitalocean-academy | [#128 · &#91;Docs&#93; Fix dead GitHub learning and E2E test guide links](https://github.com/meshery-extensions/digitalocean-academy/pull/128) |
-| meshery-extensions/meshery-istio | [#779 · &#91;Chore&#93; Fix &quot;registeration&quot;, &quot;Overidden&quot; and other typos in logs and comments](https://github.com/meshery-extensions/meshery-istio/pull/779) |
-| meshery-extensions/meshery-linkerd | [#673 · &#91;Chore&#93; Fix &quot;defaut&quot;, &quot;Overiding&quot; and other comment typos](https://github.com/meshery-extensions/meshery-linkerd/pull/673) |
-| meshery-extensions/meshery-academy | [#182 · &#91;Docs&#93; Fix &quot;Knowledgable&quot; and other typos in certification content](https://github.com/meshery-extensions/meshery-academy/pull/182) |
-| meshery-extensions/digitalocean-academy | [#126 · &#91;Docs&#93; Fix &quot;Kubenetes&quot;, &quot;NGNIX&quot; and other typos in learning content](https://github.com/meshery-extensions/digitalocean-academy/pull/126) |
+| meshery-extensions/meshery-consul | [#519 · &#91;Docs&#93; Fix dead links in issue templates and label comments, and two typos](https://github.com/meshery-extensions/meshery-consul/pull/519) |
+| meshery-extensions/meshery-nsm | [#216 · &#91;Docs&#93; Fix the dead Build &amp; Release link and typos](https://github.com/meshery-extensions/meshery-nsm/pull/216) |
+| meshery-extensions/meshery-nginx-sm | [#346 · &#91;Chore&#93; Fix &quot;intance&quot;, &quot;informations&quot; and &quot;peform&quot; typos](https://github.com/meshery-extensions/meshery-nginx-sm/pull/346) |
+| meshery-extensions/meshery-cilium | [#212 · &#91;Chore&#93; Fix &quot;prasing&quot;, &quot;vaild&quot; and other typos in errors, logs and comments](https://github.com/meshery-extensions/meshery-cilium/pull/212) |
+| meshery-extensions/meshery-nighthawk | [#94 · &#91;Docs&#93; Fix the broken README logo, dead links and typos](https://github.com/meshery-extensions/meshery-nighthawk/pull/94) |
+| meshery-extensions/meshery-cilium | [#214 · &#91;Docs&#93; Fix dead links in issue templates and CONTRIBUTING.md](https://github.com/meshery-extensions/meshery-cilium/pull/214) |
+| meshery-extensions/meshery-traefik-mesh | [#365 · &#91;Chore&#93; Fix &quot;registeration&quot;, &quot;prividers&quot; and &quot;intance&quot; typos](https://github.com/meshery-extensions/meshery-traefik-mesh/pull/365) |
+| meshery-extensions/meshery-traefik-mesh | [#367 · &#91;CI&#93; Fix dead links in issue templates and repair label-commenter config](https://github.com/meshery-extensions/meshery-traefik-mesh/pull/367) |
+| meshery-extensions/meshery-app-mesh | [#212 · &#91;Docs&#93; Fix dead links in issue templates and label comments](https://github.com/meshery-extensions/meshery-app-mesh/pull/212) |
+| meshery-extensions/meshery-app-mesh | [#210 · &#91;Chore&#93; Fix &quot;registeration&quot;, &quot;appropropriate&quot; and other typos](https://github.com/meshery-extensions/meshery-app-mesh/pull/210) |
 
 </details>
 <!-- CONTRIBUTIONS:END -->
