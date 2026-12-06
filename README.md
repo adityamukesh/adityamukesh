@@ -18,12 +18,12 @@
 <img src="assets/section-contributions.svg" alt="Open Source Contributions" width="830"/>
 
 <!-- CONTRIBUTIONS:START -->
-<p align="center"><img src="assets/generated/dashboard.svg" width="830" alt="66 merged PRs · 42 repositories · 83 open PRs · 50 Linux Foundation/CNCF merges"/></p>
+<p align="center"><img src="assets/generated/dashboard.svg" width="830" alt="67 merged PRs · 43 repositories · 82 open PRs · 51 Linux Foundation/CNCF merges"/></p>
 <p align="center"><sub>Public contributions to other owners’ repositories · refreshed 2026-12-06 · updates daily</sub></p>
 <h3 align="center">Linux Foundation &amp; CNCF contributions</h3>
-<p align="center"><b>50 merged PRs</b> across KubeVirt, Kubernetes, Meshery, OpenTelemetry and Valkey</p>
+<p align="center"><b>51 merged PRs</b> across KubeVirt, Kubernetes, Meshery, OpenTelemetry and Valkey</p>
 <div align="center">
-<a href="https://github.com/meshery-extensions/kubectl-kanvas-snapshot/pull/64"><img src="assets/generated/merge-1.svg" alt="meshery-extensions/kubectl-kanvas-snapshot #64 — [Docs] Fix dead links in contributor docs and templates" width="400"/></a>
+<a href="https://github.com/meshery-extensions/meshery-cilium/pull/214"><img src="assets/generated/merge-1.svg" alt="meshery-extensions/meshery-cilium #214 — [Docs] Fix dead links in issue templates and CONTRIBUTING.md" width="400"/></a>
 <a href="https://github.com/open-telemetry/opentelemetry-helm-charts/pull/2583"><img src="assets/generated/merge-2.svg" alt="open-telemetry/opentelemetry-helm-charts #2583 — docs(opentelemetry-ebpf-instrumentation): fix external ConfigMap key in instructions" width="400"/></a>
 <a href="https://github.com/kubevirt/ipam-extensions/pull/188"><img src="assets/generated/merge-3.svg" alt="kubevirt/ipam-extensions #188 — test: drop envtest from VM and VMI controller unit tests" width="400"/></a>
 <a href="https://github.com/kubernetes-sigs/kueue/pull/17988"><img src="assets/generated/merge-4.svg" alt="kubernetes-sigs/kueue #17988 — test: check that kueuectl deletes the standalone Workload" width="400"/></a>
@@ -34,6 +34,7 @@
 
 | Project | Merged contribution |
 | :--- | :--- |
+| **meshery-extensions/meshery-cilium** | [#214 · &#91;Docs&#93; Fix dead links in issue templates and CONTRIBUTING.md](https://github.com/meshery-extensions/meshery-cilium/pull/214) |
 | **meshery-extensions/kubectl-kanvas-snapshot** | [#64 · &#91;Docs&#93; Fix dead links in contributor docs and templates](https://github.com/meshery-extensions/kubectl-kanvas-snapshot/pull/64) |
 | **meshery-extensions/meshery-app-mesh** | [#210 · &#91;Chore&#93; Fix &quot;registeration&quot;, &quot;appropropriate&quot; and other typos](https://github.com/meshery-extensions/meshery-app-mesh/pull/210) |
 | **meshery-extensions/meshery-traefik-mesh** | [#367 · &#91;CI&#93; Fix dead links in issue templates and repair label-commenter config](https://github.com/meshery-extensions/meshery-traefik-mesh/pull/367) |
