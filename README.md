@@ -21,16 +21,16 @@
 
 <!-- CONTRIBUTIONS:START -->
 <p align="center">
-<img src="assets/versioned/stat-merged.e010170932.svg" width="204" alt="69 merged PRs"/>
-<img src="assets/versioned/stat-lf.fde11f52ad.svg" width="204" alt="53 Linux Foundation/CNCF merges"/>
-<img src="assets/versioned/stat-repos.3988131eed.svg" width="204" alt="44 repositories"/>
-<img src="assets/versioned/stat-open.709243d11a.svg" width="204" alt="85 open PRs"/>
+<img src="assets/versioned/stat-merged.79be1a5658.svg" width="204" alt="70 merged PRs"/>
+<img src="assets/versioned/stat-lf.d4701d26f0.svg" width="204" alt="54 Linux Foundation/CNCF merges"/>
+<img src="assets/versioned/stat-repos.70c9dbf607.svg" width="204" alt="45 repositories"/>
+<img src="assets/versioned/stat-open.81f7b8cef0.svg" width="204" alt="84 open PRs"/>
 </p>
-<p align="center"><sub>Public contributions to other owners’ repositories · refreshed 2026-12-06 · updates daily</sub></p>
+<p align="center"><sub>Public contributions to other owners’ repositories · refreshed 2026-12-07 · updates daily</sub></p>
 <h3 align="center">Linux Foundation &amp; CNCF contributions</h3>
-<p align="center"><b>53 merged PRs</b> across KubeVirt, Kubernetes, Meshery, OpenTelemetry and Valkey</p>
+<p align="center"><b>54 merged PRs</b> across KubeVirt, Kubernetes, Meshery, OpenTelemetry and Valkey</p>
 <div align="center">
-<a href="https://github.com/meshery/meshery.io/pull/3380"><img src="assets/versioned/merge-1.def7ff3c3b.svg" alt="meshery/meshery.io #3380 — [Docs] Remove the dead CNCF Meshery Community RSVP link from README" width="413"/></a>
+<a href="https://github.com/meshery/meshery/pull/25153"><img src="assets/versioned/merge-1.c1f8c04c7a.svg" alt="meshery/meshery #25153 — [Docs] Use make generate-ts in the schema contributor flows" width="413"/></a>
 <a href="https://github.com/open-telemetry/opentelemetry-helm-charts/pull/2583"><img src="assets/versioned/merge-2.52ecd12373.svg" alt="open-telemetry/opentelemetry-helm-charts #2583 — docs(opentelemetry-ebpf-instrumentation): fix external ConfigMap key in instructions" width="413"/></a>
 <a href="https://github.com/kubevirt/ipam-extensions/pull/188"><img src="assets/versioned/merge-3.e3c12f52cb.svg" alt="kubevirt/ipam-extensions #188 — test: drop envtest from VM and VMI controller unit tests" width="413"/></a>
 <a href="https://github.com/kubernetes-sigs/kueue/pull/17988"><img src="assets/versioned/merge-4.d4e12dbfd3.svg" alt="kubernetes-sigs/kueue #17988 — test: check that kueuectl deletes the standalone Workload" width="413"/></a>
@@ -41,6 +41,7 @@
 
 | Project | Merged contribution |
 | :--- | :--- |
+| **meshery/meshery** | [#25153 · &#91;Docs&#93; Use make generate-ts in the schema contributor flows](https://github.com/meshery/meshery/pull/25153) |
 | **meshery/meshery.io** | [#3380 · &#91;Docs&#93; Remove the dead CNCF Meshery Community RSVP link from README](https://github.com/meshery/meshery.io/pull/3380) |
 | **meshery-extensions/meshery-nsm** | [#216 · &#91;Docs&#93; Fix the dead Build &amp; Release link and typos](https://github.com/meshery-extensions/meshery-nsm/pull/216) |
 | **meshery-extensions/meshery-cilium** | [#214 · &#91;Docs&#93; Fix dead links in issue templates and CONTRIBUTING.md](https://github.com/meshery-extensions/meshery-cilium/pull/214) |
@@ -120,16 +121,16 @@
 
 | Project | Contribution |
 | :--- | :--- |
-| meshery/meshery | [#25153 · &#91;Docs&#93; Use make generate-ts in the schema contributor flows](https://github.com/meshery/meshery/pull/25153) |
-| meshery-extensions/meshery-nginx-sm | [#347 · &#91;CI&#93; Replace retired artifact actions and pin the Meshery checkout in E2E tests](https://github.com/meshery-extensions/meshery-nginx-sm/pull/347) |
-| meshery/meshery | [#25149 · &#91;Docs&#93; Match the adapter test workflow docs to test_adaptersv2.yaml](https://github.com/meshery/meshery/pull/25149) |
-| meshery/meshery | [#25150 · &#91;Docs&#93; Name the workflow that syncs the permissions spreadsheet](https://github.com/meshery/meshery/pull/25150) |
+| hiero-ledger/hiero-sdk-tck | [#920 · docs: explain why an empty topic message fails with an SDK internal error](https://github.com/hiero-ledger/hiero-sdk-tck/pull/920) |
+| hiero-ledger/hiero-sdk-tck | [#921 · fix: query allowances by owner in spender-side allowance checks](https://github.com/hiero-ledger/hiero-sdk-tck/pull/921) |
+| hiero-ledger/hiero-sdk-tck | [#919 · docs: document the setOperator JSON-RPC method](https://github.com/hiero-ledger/hiero-sdk-tck/pull/919) |
 | meshery-extensions/meshery-app-mesh | [#213 · &#91;Tests&#93; Add unit tests for the adapter operations in internal/config](https://github.com/meshery-extensions/meshery-app-mesh/pull/213) |
+| meshery/meshery | [#25150 · &#91;Docs&#93; Name the workflow that syncs the permissions spreadsheet](https://github.com/meshery/meshery/pull/25150) |
+| meshery/meshery | [#25149 · &#91;Docs&#93; Match the adapter test workflow docs to test_adaptersv2.yaml](https://github.com/meshery/meshery/pull/25149) |
+| meshery-extensions/meshery-nginx-sm | [#347 · &#91;CI&#93; Replace retired artifact actions and pin the Meshery checkout in E2E tests](https://github.com/meshery-extensions/meshery-nginx-sm/pull/347) |
+| meshery-extensions/digitalocean-academy | [#130 · &#91;Learning Path&#93; Fix the doctl Linux install command](https://github.com/meshery-extensions/digitalocean-academy/pull/130) |
 | meshery-extensions/meshery-istio | [#779 · &#91;Chore&#93; Fix &quot;registeration&quot;, &quot;Overidden&quot; and other typos in logs and comments](https://github.com/meshery-extensions/meshery-istio/pull/779) |
 | meshery-extensions/meshery-traefik-mesh | [#369 · &#91;Docs&#93; Point the README Docker Pulls badge at meshery/meshery-traefik-mesh](https://github.com/meshery-extensions/meshery-traefik-mesh/pull/369) |
-| meshery-extensions/digitalocean-academy | [#132 · &#91;CI&#93; Fix invalid YAML and the dead welcome guide link in .github/config.yml](https://github.com/meshery-extensions/digitalocean-academy/pull/132) |
-| meshery-extensions/meshery-cilium | [#212 · &#91;Chore&#93; Fix &quot;prasing&quot;, &quot;vaild&quot; and other typos in errors, logs and comments](https://github.com/meshery-extensions/meshery-cilium/pull/212) |
-| meshery-extensions/digitalocean-academy | [#130 · &#91;Learning Path&#93; Fix the doctl Linux install command](https://github.com/meshery-extensions/digitalocean-academy/pull/130) |
 
 </details>
 <!-- CONTRIBUTIONS:END -->
@@ -189,9 +190,9 @@
 <div align="center"><picture><source media="(max-width: 600px)" srcset="assets/section-competitive-mobile.svg"><img src="assets/section-competitive.svg" alt="05 · Problem solving" width="830"/></picture></div>
 
 <p align="center">
-<a href="https://codeforces.com/profile/adityamukesh111"><img src="assets/versioned/competitive-codeforces.fe5b6194d5.svg" width="274" alt="Codeforces rating, solved problems and contests"/></a>
-<a href="https://leetcode.com/u/aditya_mukesh123/"><img src="assets/versioned/competitive-leetcode.de73a559bc.svg" width="274" alt="LeetCode solved problems by difficulty"/></a>
-<a href="https://www.codechef.com/users/coder_baby12"><img src="assets/versioned/competitive-codechef.abb4a2bed9.svg" width="274" alt="CodeChef rating, solved problems and contests"/></a>
+<a href="https://codeforces.com/profile/adityamukesh111"><img src="assets/versioned/competitive-codeforces.ccb8084181.svg" width="274" alt="Codeforces rating, solved problems and contests"/></a>
+<a href="https://leetcode.com/u/aditya_mukesh123/"><img src="assets/versioned/competitive-leetcode.8d0f05709b.svg" width="274" alt="LeetCode solved problems by difficulty"/></a>
+<a href="https://www.codechef.com/users/coder_baby12"><img src="assets/versioned/competitive-codechef.b8d3f1f863.svg" width="274" alt="CodeChef rating, solved problems and contests"/></a>
 </p>
 
 <p align="center"><sub><a href="https://codeforces.com/profile/adityamukesh111">Codeforces ↗</a> · <a href="https://leetcode.com/u/aditya_mukesh123/">LeetCode ↗</a> · <a href="https://www.codechef.com/users/coder_baby12">CodeChef ↗</a> · scores refresh daily</sub></p>
