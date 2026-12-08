@@ -204,8 +204,8 @@
 
 <p align="center">
 <a href="https://github.com/adityamukesh#js-contribution-activity-description"><img src="assets/versioned/activity-total.9b8818e110.svg" width="274" alt="View the live contribution total on GitHub"/></a>
-<img src="assets/versioned/activity-streak.38ba4b1d28.svg" width="274" alt="Current contribution streak in days, hourly snapshot"/>
-<img src="assets/versioned/activity-longest.1c622fdb2f.svg" width="274" alt="Longest contribution streak in the calendar window, hourly snapshot"/>
+<img src="assets/versioned/activity-streak.dad698b094.svg" width="274" alt="Current contribution streak in days, hourly snapshot"/>
+<img src="assets/versioned/activity-longest.dbf6c24222.svg" width="274" alt="Longest contribution streak in the calendar window, hourly snapshot"/>
 </p>
 
 <div align="center">
