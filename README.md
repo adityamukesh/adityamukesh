@@ -24,7 +24,7 @@
 <img src="assets/versioned/stat-merged.999fbbd0bc.svg" width="204" alt="72 merged PRs"/>
 <img src="assets/versioned/stat-lf.1ccfbb8890.svg" width="204" alt="56 Linux Foundation/CNCF merges"/>
 <img src="assets/versioned/stat-repos.c521db81e5.svg" width="204" alt="46 repositories"/>
-<img src="assets/versioned/stat-open.5c602aef74.svg" width="204" alt="82 open PRs"/>
+<img src="assets/versioned/stat-open.709243d11a.svg" width="204" alt="85 open PRs"/>
 </p>
 <p align="center"><sub>Public contributions to other owners’ repositories · refreshed 2026-12-09 · updates daily</sub></p>
 <h3 align="center">Linux Foundation &amp; CNCF contributions</h3>
@@ -123,6 +123,9 @@
 
 | Project | Contribution |
 | :--- | :--- |
+| meshery-extensions/kanvas-snapshot | [#189 · &#91;Docs&#93; Fix the E2E tests guide link and &quot;ouput&quot;/&quot;wit&quot; typos](https://github.com/meshery-extensions/kanvas-snapshot/pull/189) |
+| meshery-extensions/integrations-workflow | [#15 · &#91;Docs&#93; Fix the Models Repository link in the Models issue template](https://github.com/meshery-extensions/integrations-workflow/pull/15) |
+| meshery-extensions/meshery-terraform | [#9 · &#91;Docs&#93; Fix the Models Repository link in the Models issue template](https://github.com/meshery-extensions/meshery-terraform/pull/9) |
 | kyverno/policies | [#1768 · feat(other-mpol): add add-node-affinity MutatingPolicy](https://github.com/kyverno/policies/pull/1768) |
 | meshery/meshery | [#24760 · &#91;Tests&#93; Fix typos in connection list e2e titles and meshsync setup output](https://github.com/meshery/meshery/pull/24760) |
 | kubernetes-sigs/kubernetes-mixin | [#1340 · Fix the KubeCPUOvercommit and KubeMemoryOvercommit](https://github.com/kubernetes-sigs/kubernetes-mixin/pull/1340) |
@@ -130,9 +133,6 @@
 | meshery-extensions/meshery-app-mesh | [#213 · &#91;Tests&#93; Add unit tests for the adapter operations in internal/config](https://github.com/meshery-extensions/meshery-app-mesh/pull/213) |
 | hiero-ledger/hiero-sdk-tck | [#921 · fix: query allowances by owner in spender-side allowance checks](https://github.com/hiero-ledger/hiero-sdk-tck/pull/921) |
 | hiero-ledger/hiero-sdk-tck | [#919 · docs: document the setOperator JSON-RPC method](https://github.com/hiero-ledger/hiero-sdk-tck/pull/919) |
-| meshery/meshery | [#25150 · &#91;Docs&#93; Name the workflow that syncs the permissions spreadsheet](https://github.com/meshery/meshery/pull/25150) |
-| meshery/meshery | [#25149 · &#91;Docs&#93; Match the adapter test workflow docs to test_adaptersv2.yaml](https://github.com/meshery/meshery/pull/25149) |
-| meshery-extensions/meshery-nginx-sm | [#347 · &#91;CI&#93; Replace retired artifact actions and pin the Meshery checkout in E2E tests](https://github.com/meshery-extensions/meshery-nginx-sm/pull/347) |
 
 </details>
 <!-- CONTRIBUTIONS:END -->
