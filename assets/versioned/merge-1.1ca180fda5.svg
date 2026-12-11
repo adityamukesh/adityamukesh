@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="413" height="200" viewBox="0 0 413 200" role="img" aria-labelledby="title">
-<title id="title">meshery-extensions/meshery-traefik-mesh #369 — [Docs] Point the README Docker Pulls badge at meshery/meshery-traefik-mesh</title>
+<title id="title">meshery/meshery-operator #993 — [Docs] Fix the Build &amp; Release link in the issue templates</title>
 <style>text{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif}.mono{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}</style>
 <defs><filter id="soft" x="0" y="0" width="413" height="200" filterUnits="userSpaceOnUse"><feGaussianBlur stdDeviation="6"/></filter><linearGradient id="s1e" x1="0" y1="156" x2="0" y2="180" gradientUnits="userSpaceOnUse"><stop stop-color="#30a89b"/><stop offset="1" stop-color="#154643"/></linearGradient><linearGradient id="s1f" x2=".35" y2="1"><stop stop-color="#1e2a46"/><stop offset="1" stop-color="#0d1426"/></linearGradient><radialGradient id="s1g" cx="0" cy="0" r="1" gradientTransform="scale(.9 1.4)"><stop stop-color="#3ddbc4" stop-opacity="0.16"/><stop offset="1" stop-color="#3ddbc4" stop-opacity="0"/></radialGradient><linearGradient id="s1r" x2="0" y2="1"><stop stop-color="#fff" stop-opacity=".34"/><stop offset=".2" stop-color="#fff" stop-opacity=".1"/><stop offset="1" stop-color="#fff" stop-opacity=".05"/></linearGradient><linearGradient id="k2" x2="0" y2="1"><stop stop-color="#234b58"/><stop offset="1" stop-color="#16313e"/></linearGradient></defs>
 <rect x="22" y="23" width="369" height="156" rx="16" fill="#01040b" fill-opacity=".55" filter="url(#soft)"/>
@@ -14,11 +14,11 @@
 <rect class="cap" x="303" y="17" width="82" height="24" rx="12" fill="url(#k2)" stroke="#3ddbc4" stroke-opacity=".38"/>
 <path d="M315 18H373" stroke="#fff" stroke-opacity=".22"/>
 <text x="344" y="32.6" font-size="10" fill="#77e6d6" font-weight="700" text-anchor="middle" letter-spacing="0.8">✓ MERGED</text>
-<text x="28" y="61" font-size="11" fill="#91a0b7" class="mono">meshery-extensions/meshery-traefik-mesh</text>
-<text x="28" y="89" font-size="14.5" fill="#f3f6fb" font-weight="600">[Docs] Point the README Docker Pulls</text>
-<text x="28" y="110" font-size="14.5" fill="#f3f6fb" font-weight="600">badge at meshery/meshery-traefik-mesh</text>
+<text x="28" y="61" font-size="11" fill="#91a0b7" class="mono">meshery/meshery-operator</text>
+<text x="28" y="89" font-size="14.5" fill="#f3f6fb" font-weight="600">[Docs] Fix the Build &amp; Release link in the</text>
+<text x="28" y="110" font-size="14.5" fill="#f3f6fb" font-weight="600">issue templates</text>
 <text x="28" y="135" font-size="11" fill="#3ddbc4">Meshery · CNCF</text>
 <path d="M28 147H385" stroke="#2b3a55"/>
-<text x="28" y="164" font-size="12" fill="#b9c5d8" font-weight="700" class="mono">#369</text>
-<text x="385" y="164" font-size="11" fill="#91a0b7" text-anchor="end">merged 2026-12-08  ↗</text>
+<text x="28" y="164" font-size="12" fill="#b9c5d8" font-weight="700" class="mono">#993</text>
+<text x="385" y="164" font-size="11" fill="#91a0b7" text-anchor="end">merged 2026-12-11  ↗</text>
 </svg>

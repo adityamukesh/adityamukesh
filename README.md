@@ -21,17 +21,17 @@
 
 <!-- CONTRIBUTIONS:START -->
 <p align="center">
-<img src="assets/versioned/stat-merged.999fbbd0bc.svg" width="204" alt="72 merged PRs"/>
-<img src="assets/versioned/stat-lf.1ccfbb8890.svg" width="204" alt="56 Linux Foundation/CNCF merges"/>
+<img src="assets/versioned/stat-merged.5d28e20b56.svg" width="204" alt="73 merged PRs"/>
+<img src="assets/versioned/stat-lf.6584e05f76.svg" width="204" alt="57 Linux Foundation/CNCF merges"/>
 <img src="assets/versioned/stat-repos.c521db81e5.svg" width="204" alt="46 repositories"/>
-<img src="assets/versioned/stat-open.709243d11a.svg" width="204" alt="85 open PRs"/>
+<img src="assets/versioned/stat-open.81f7b8cef0.svg" width="204" alt="84 open PRs"/>
 </p>
-<p align="center"><sub>Public contributions to other owners’ repositories · refreshed 2026-12-10 · updates daily</sub></p>
+<p align="center"><sub>Public contributions to other owners’ repositories · refreshed 2026-12-11 · updates daily</sub></p>
 <h3 align="center">Linux Foundation &amp; CNCF contributions</h3>
-<p align="center"><b>56 merged PRs</b> across Hiero, KubeVirt, Kubernetes, Meshery, OpenTelemetry and Valkey</p>
+<p align="center"><b>57 merged PRs</b> across Hiero, KubeVirt, Kubernetes, Meshery, OpenTelemetry and Valkey</p>
 <div align="center">
-<a href="https://github.com/hiero-ledger/hiero-sdk-tck/pull/920"><img src="assets/versioned/merge-1.df4168e849.svg" alt="hiero-ledger/hiero-sdk-tck #920 — docs: explain why an empty topic message fails with an SDK internal error" width="413"/></a>
-<a href="https://github.com/meshery-extensions/meshery-traefik-mesh/pull/369"><img src="assets/versioned/merge-2.66b3dfb63c.svg" alt="meshery-extensions/meshery-traefik-mesh #369 — [Docs] Point the README Docker Pulls badge at meshery/meshery-traefik-mesh" width="413"/></a>
+<a href="https://github.com/meshery/meshery-operator/pull/993"><img src="assets/versioned/merge-1.1ca180fda5.svg" alt="meshery/meshery-operator #993 — [Docs] Fix the Build &amp; Release link in the issue templates" width="413"/></a>
+<a href="https://github.com/hiero-ledger/hiero-sdk-tck/pull/920"><img src="assets/versioned/merge-2.df4168e849.svg" alt="hiero-ledger/hiero-sdk-tck #920 — docs: explain why an empty topic message fails with an SDK internal error" width="413"/></a>
 <a href="https://github.com/open-telemetry/opentelemetry-helm-charts/pull/2583"><img src="assets/versioned/merge-3.52ecd12373.svg" alt="open-telemetry/opentelemetry-helm-charts #2583 — docs(opentelemetry-ebpf-instrumentation): fix external ConfigMap key in instructions" width="413"/></a>
 <a href="https://github.com/kubevirt/ipam-extensions/pull/188"><img src="assets/versioned/merge-4.e3c12f52cb.svg" alt="kubevirt/ipam-extensions #188 — test: drop envtest from VM and VMI controller unit tests" width="413"/></a>
 </div>
@@ -41,6 +41,7 @@
 
 | Project | Merged contribution |
 | :--- | :--- |
+| **meshery/meshery-operator** | [#993 · &#91;Docs&#93; Fix the Build &amp; Release link in the issue templates](https://github.com/meshery/meshery-operator/pull/993) |
 | **hiero-ledger/hiero-sdk-tck** | [#920 · docs: explain why an empty topic message fails with an SDK internal error](https://github.com/hiero-ledger/hiero-sdk-tck/pull/920) |
 | **meshery-extensions/meshery-traefik-mesh** | [#369 · &#91;Docs&#93; Point the README Docker Pulls badge at meshery/meshery-traefik-mesh](https://github.com/meshery-extensions/meshery-traefik-mesh/pull/369) |
 | **meshery/meshery** | [#25153 · &#91;Docs&#93; Use make generate-ts in the schema contributor flows](https://github.com/meshery/meshery/pull/25153) |
@@ -123,16 +124,16 @@
 
 | Project | Contribution |
 | :--- | :--- |
+| open-telemetry/opentelemetry-demo | [#4390 · fix(agent): trace the requests vcrpy sends to the real server](https://github.com/open-telemetry/opentelemetry-demo/pull/4390) |
+| kyverno/policies | [#1768 · feat(other-mpol): add add-node-affinity MutatingPolicy](https://github.com/kyverno/policies/pull/1768) |
+| open-telemetry/opentelemetry-rust | [#3837 · test(prometheus): confirm TextEncoder writes _sum when sample_sum is unset](https://github.com/open-telemetry/opentelemetry-rust/pull/3837) |
+| meshery-extensions/integrations-workflow | [#15 · &#91;Docs&#93; Fix the Models Repository link in the Models issue template](https://github.com/meshery-extensions/integrations-workflow/pull/15) |
 | hiero-ledger/hiero-sdk-tck | [#921 · fix: query allowances by owner in spender-side allowance checks](https://github.com/hiero-ledger/hiero-sdk-tck/pull/921) |
 | hiero-ledger/hiero-sdk-tck | [#919 · docs: document the setOperator JSON-RPC method](https://github.com/hiero-ledger/hiero-sdk-tck/pull/919) |
 | meshery/meshery | [#25149 · &#91;Docs&#93; Match the adapter test workflow docs to test_adaptersv2.yaml](https://github.com/meshery/meshery/pull/25149) |
-| kyverno/policies | [#1768 · feat(other-mpol): add add-node-affinity MutatingPolicy](https://github.com/kyverno/policies/pull/1768) |
 | meshery-extensions/digitalocean-academy | [#130 · &#91;Learning Path&#93; Fix the doctl Linux install command](https://github.com/meshery-extensions/digitalocean-academy/pull/130) |
-| open-telemetry/opentelemetry-demo | [#4390 · fix(agent): trace the requests vcrpy sends to the real server](https://github.com/open-telemetry/opentelemetry-demo/pull/4390) |
 | meshery/meshery | [#25035 · &#91;Docs&#93; Fix dead links in the security self-assessment](https://github.com/meshery/meshery/pull/25035) |
 | meshery-extensions/kanvas-snapshot | [#189 · &#91;Docs&#93; Fix the E2E tests guide link and &quot;ouput&quot;/&quot;wit&quot; typos](https://github.com/meshery-extensions/kanvas-snapshot/pull/189) |
-| meshery-extensions/integrations-workflow | [#15 · &#91;Docs&#93; Fix the Models Repository link in the Models issue template](https://github.com/meshery-extensions/integrations-workflow/pull/15) |
-| meshery-extensions/meshery-terraform | [#9 · &#91;Docs&#93; Fix the Models Repository link in the Models issue template](https://github.com/meshery-extensions/meshery-terraform/pull/9) |
 
 </details>
 <!-- CONTRIBUTIONS:END -->
@@ -192,9 +193,9 @@
 <div align="center"><picture><source media="(max-width: 600px)" srcset="assets/section-competitive-mobile.svg"><img src="assets/section-competitive.svg" alt="05 · Problem solving" width="830"/></picture></div>
 
 <p align="center">
-<a href="https://codeforces.com/profile/adityamukesh111"><img src="assets/versioned/competitive-codeforces.26b786f28a.svg" width="274" alt="Codeforces rating, solved problems and contests"/></a>
-<a href="https://leetcode.com/u/aditya_mukesh123/"><img src="assets/versioned/competitive-leetcode.555c4c4bf8.svg" width="274" alt="LeetCode solved problems by difficulty"/></a>
-<a href="https://www.codechef.com/users/coder_baby12"><img src="assets/versioned/competitive-codechef.a6af211008.svg" width="274" alt="CodeChef rating, solved problems and contests"/></a>
+<a href="https://codeforces.com/profile/adityamukesh111"><img src="assets/versioned/competitive-codeforces.4c2ce41fb1.svg" width="274" alt="Codeforces rating, solved problems and contests"/></a>
+<a href="https://leetcode.com/u/aditya_mukesh123/"><img src="assets/versioned/competitive-leetcode.168e0fe087.svg" width="274" alt="LeetCode solved problems by difficulty"/></a>
+<a href="https://www.codechef.com/users/coder_baby12"><img src="assets/versioned/competitive-codechef.7a7e5c276f.svg" width="274" alt="CodeChef rating, solved problems and contests"/></a>
 </p>
 
 <p align="center"><sub><a href="https://codeforces.com/profile/adityamukesh111">Codeforces ↗</a> · <a href="https://leetcode.com/u/aditya_mukesh123/">LeetCode ↗</a> · <a href="https://www.codechef.com/users/coder_baby12">CodeChef ↗</a> · scores refresh daily</sub></p>
