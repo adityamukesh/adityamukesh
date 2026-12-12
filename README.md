@@ -21,19 +21,19 @@
 
 <!-- CONTRIBUTIONS:START -->
 <p align="center">
-<img src="assets/versioned/stat-merged.5d28e20b56.svg" width="204" alt="73 merged PRs"/>
-<img src="assets/versioned/stat-lf.6584e05f76.svg" width="204" alt="57 Linux Foundation/CNCF merges"/>
+<img src="assets/versioned/stat-merged.d73538f230.svg" width="204" alt="74 merged PRs"/>
+<img src="assets/versioned/stat-lf.4bc8aefcb7.svg" width="204" alt="58 Linux Foundation/CNCF merges"/>
 <img src="assets/versioned/stat-repos.c521db81e5.svg" width="204" alt="46 repositories"/>
-<img src="assets/versioned/stat-open.81f7b8cef0.svg" width="204" alt="84 open PRs"/>
+<img src="assets/versioned/stat-open.f4e62656f7.svg" width="204" alt="83 open PRs"/>
 </p>
-<p align="center"><sub>Public contributions to other owners’ repositories · refreshed 2026-12-11 · updates daily</sub></p>
+<p align="center"><sub>Public contributions to other owners’ repositories · refreshed 2026-12-12 · updates daily</sub></p>
 <h3 align="center">Linux Foundation &amp; CNCF contributions</h3>
-<p align="center"><b>57 merged PRs</b> across Hiero, KubeVirt, Kubernetes, Meshery, OpenTelemetry and Valkey</p>
+<p align="center"><b>58 merged PRs</b> across Hiero, KubeVirt, Kubernetes, Meshery, OpenTelemetry and Valkey</p>
 <div align="center">
-<a href="https://github.com/meshery/meshery-operator/pull/993"><img src="assets/versioned/merge-1.1ca180fda5.svg" alt="meshery/meshery-operator #993 — [Docs] Fix the Build &amp; Release link in the issue templates" width="413"/></a>
-<a href="https://github.com/hiero-ledger/hiero-sdk-tck/pull/920"><img src="assets/versioned/merge-2.df4168e849.svg" alt="hiero-ledger/hiero-sdk-tck #920 — docs: explain why an empty topic message fails with an SDK internal error" width="413"/></a>
-<a href="https://github.com/open-telemetry/opentelemetry-helm-charts/pull/2583"><img src="assets/versioned/merge-3.52ecd12373.svg" alt="open-telemetry/opentelemetry-helm-charts #2583 — docs(opentelemetry-ebpf-instrumentation): fix external ConfigMap key in instructions" width="413"/></a>
-<a href="https://github.com/kubevirt/ipam-extensions/pull/188"><img src="assets/versioned/merge-4.e3c12f52cb.svg" alt="kubevirt/ipam-extensions #188 — test: drop envtest from VM and VMI controller unit tests" width="413"/></a>
+<a href="https://github.com/valkey-io/valkey/pull/5009"><img src="assets/versioned/merge-1.4f8d265013.svg" alt="valkey-io/valkey #5009 — Deflake Backlog cursor stays pinned repl-compression test" width="413"/></a>
+<a href="https://github.com/meshery/meshery-operator/pull/993"><img src="assets/versioned/merge-2.1ca180fda5.svg" alt="meshery/meshery-operator #993 — [Docs] Fix the Build &amp; Release link in the issue templates" width="413"/></a>
+<a href="https://github.com/hiero-ledger/hiero-sdk-tck/pull/920"><img src="assets/versioned/merge-3.df4168e849.svg" alt="hiero-ledger/hiero-sdk-tck #920 — docs: explain why an empty topic message fails with an SDK internal error" width="413"/></a>
+<a href="https://github.com/open-telemetry/opentelemetry-helm-charts/pull/2583"><img src="assets/versioned/merge-4.52ecd12373.svg" alt="open-telemetry/opentelemetry-helm-charts #2583 — docs(opentelemetry-ebpf-instrumentation): fix external ConfigMap key in instructions" width="413"/></a>
 </div>
 
 <details>
@@ -41,6 +41,7 @@
 
 | Project | Merged contribution |
 | :--- | :--- |
+| **valkey-io/valkey** | [#5009 · Deflake Backlog cursor stays pinned repl-compression test](https://github.com/valkey-io/valkey/pull/5009) |
 | **meshery/meshery-operator** | [#993 · &#91;Docs&#93; Fix the Build &amp; Release link in the issue templates](https://github.com/meshery/meshery-operator/pull/993) |
 | **hiero-ledger/hiero-sdk-tck** | [#920 · docs: explain why an empty topic message fails with an SDK internal error](https://github.com/hiero-ledger/hiero-sdk-tck/pull/920) |
 | **meshery-extensions/meshery-traefik-mesh** | [#369 · &#91;Docs&#93; Point the README Docker Pulls badge at meshery/meshery-traefik-mesh](https://github.com/meshery-extensions/meshery-traefik-mesh/pull/369) |
@@ -193,9 +194,9 @@
 <div align="center"><picture><source media="(max-width: 600px)" srcset="assets/section-competitive-mobile.svg"><img src="assets/section-competitive.svg" alt="05 · Problem solving" width="830"/></picture></div>
 
 <p align="center">
-<a href="https://codeforces.com/profile/adityamukesh111"><img src="assets/versioned/competitive-codeforces.4c2ce41fb1.svg" width="274" alt="Codeforces rating, solved problems and contests"/></a>
-<a href="https://leetcode.com/u/aditya_mukesh123/"><img src="assets/versioned/competitive-leetcode.168e0fe087.svg" width="274" alt="LeetCode solved problems by difficulty"/></a>
-<a href="https://www.codechef.com/users/coder_baby12"><img src="assets/versioned/competitive-codechef.7a7e5c276f.svg" width="274" alt="CodeChef rating, solved problems and contests"/></a>
+<a href="https://codeforces.com/profile/adityamukesh111"><img src="assets/versioned/competitive-codeforces.f0ea8ec70a.svg" width="274" alt="Codeforces rating, solved problems and contests"/></a>
+<a href="https://leetcode.com/u/aditya_mukesh123/"><img src="assets/versioned/competitive-leetcode.329dbd3001.svg" width="274" alt="LeetCode solved problems by difficulty"/></a>
+<a href="https://www.codechef.com/users/coder_baby12"><img src="assets/versioned/competitive-codechef.762801c468.svg" width="274" alt="CodeChef rating, solved problems and contests"/></a>
 </p>
 
 <p align="center"><sub><a href="https://codeforces.com/profile/adityamukesh111">Codeforces ↗</a> · <a href="https://leetcode.com/u/aditya_mukesh123/">LeetCode ↗</a> · <a href="https://www.codechef.com/users/coder_baby12">CodeChef ↗</a> · scores refresh daily</sub></p>
