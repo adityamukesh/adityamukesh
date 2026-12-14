@@ -213,7 +213,7 @@
 </p>
 
 <div align="center">
-<a href="https://github.com/adityamukesh"><img src="assets/versioned/profile-night-rainbow.c17f2dcb33.svg" alt="3D contribution graph of the last year" width="830"/></a>
+<a href="https://github.com/adityamukesh"><img src="assets/versioned/profile-night-rainbow.46467b4ab8.svg" alt="3D contribution graph of the last year" width="830"/></a>
 </div>
 
 <br/>
