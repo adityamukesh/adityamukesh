@@ -21,18 +21,18 @@
 
 <!-- CONTRIBUTIONS:START -->
 <p align="center">
-<img src="assets/versioned/stat-merged.d73538f230.svg" width="204" alt="74 merged PRs"/>
-<img src="assets/versioned/stat-lf.4bc8aefcb7.svg" width="204" alt="58 Linux Foundation/CNCF merges"/>
-<img src="assets/versioned/stat-repos.c521db81e5.svg" width="204" alt="46 repositories"/>
-<img src="assets/versioned/stat-open.f4e62656f7.svg" width="204" alt="83 open PRs"/>
+<img src="assets/versioned/stat-merged.83d046ab16.svg" width="204" alt="75 merged PRs"/>
+<img src="assets/versioned/stat-lf.93f35d9035.svg" width="204" alt="59 Linux Foundation/CNCF merges"/>
+<img src="assets/versioned/stat-repos.db6b0ff63b.svg" width="204" alt="47 repositories"/>
+<img src="assets/versioned/stat-open.5c602aef74.svg" width="204" alt="82 open PRs"/>
 </p>
-<p align="center"><sub>Public contributions to other owners’ repositories · refreshed 2026-12-14 · updates daily</sub></p>
+<p align="center"><sub>Public contributions to other owners’ repositories · refreshed 2026-12-15 · updates daily</sub></p>
 <h3 align="center">Linux Foundation &amp; CNCF contributions</h3>
-<p align="center"><b>58 merged PRs</b> across Hiero, KubeVirt, Kubernetes, Meshery, OpenTelemetry and Valkey</p>
+<p align="center"><b>59 merged PRs</b> across Hiero, KubeVirt, Kubernetes, Meshery, OpenTelemetry and Valkey</p>
 <div align="center">
-<a href="https://github.com/valkey-io/valkey/pull/5009"><img src="assets/versioned/merge-1.4f8d265013.svg" alt="valkey-io/valkey #5009 — Deflake Backlog cursor stays pinned repl-compression test" width="413"/></a>
-<a href="https://github.com/meshery/meshery-operator/pull/993"><img src="assets/versioned/merge-2.1ca180fda5.svg" alt="meshery/meshery-operator #993 — [Docs] Fix the Build &amp; Release link in the issue templates" width="413"/></a>
-<a href="https://github.com/hiero-ledger/hiero-sdk-tck/pull/920"><img src="assets/versioned/merge-3.df4168e849.svg" alt="hiero-ledger/hiero-sdk-tck #920 — docs: explain why an empty topic message fails with an SDK internal error" width="413"/></a>
+<a href="https://github.com/hiero-ledger/hiero-json-rpc-relay/pull/6047"><img src="assets/versioned/merge-1.e4283c7f50.svg" alt="hiero-ledger/hiero-json-rpc-relay #6047 — ci: use standard bash syntax in workflows and scripts" width="413"/></a>
+<a href="https://github.com/valkey-io/valkey/pull/5009"><img src="assets/versioned/merge-2.4f8d265013.svg" alt="valkey-io/valkey #5009 — Deflake Backlog cursor stays pinned repl-compression test" width="413"/></a>
+<a href="https://github.com/meshery/meshery-operator/pull/993"><img src="assets/versioned/merge-3.1ca180fda5.svg" alt="meshery/meshery-operator #993 — [Docs] Fix the Build &amp; Release link in the issue templates" width="413"/></a>
 <a href="https://github.com/open-telemetry/opentelemetry-helm-charts/pull/2583"><img src="assets/versioned/merge-4.52ecd12373.svg" alt="open-telemetry/opentelemetry-helm-charts #2583 — docs(opentelemetry-ebpf-instrumentation): fix external ConfigMap key in instructions" width="413"/></a>
 </div>
 
@@ -41,6 +41,7 @@
 
 | Project | Merged contribution |
 | :--- | :--- |
+| **hiero-ledger/hiero-json-rpc-relay** | [#6047 · ci: use standard bash syntax in workflows and scripts](https://github.com/hiero-ledger/hiero-json-rpc-relay/pull/6047) |
 | **valkey-io/valkey** | [#5009 · Deflake Backlog cursor stays pinned repl-compression test](https://github.com/valkey-io/valkey/pull/5009) |
 | **meshery/meshery-operator** | [#993 · &#91;Docs&#93; Fix the Build &amp; Release link in the issue templates](https://github.com/meshery/meshery-operator/pull/993) |
 | **hiero-ledger/hiero-sdk-tck** | [#920 · docs: explain why an empty topic message fails with an SDK internal error](https://github.com/hiero-ledger/hiero-sdk-tck/pull/920) |
@@ -126,6 +127,7 @@
 | Project | Contribution |
 | :--- | :--- |
 | open-telemetry/opentelemetry-demo | [#4390 · fix(agent): trace the requests vcrpy sends to the real server](https://github.com/open-telemetry/opentelemetry-demo/pull/4390) |
+| meshery/meet | [#35 · &#91;Docs&#93; Remove the dead Gurubase badge from the README](https://github.com/meshery/meet/pull/35) |
 | meshery/meshery | [#24689 · &#91;Docs&#93; Fix typos in contributing guides](https://github.com/meshery/meshery/pull/24689) |
 | kyverno/policies | [#1768 · feat(other-mpol): add add-node-affinity MutatingPolicy](https://github.com/kyverno/policies/pull/1768) |
 | open-telemetry/opentelemetry-rust | [#3837 · test(prometheus): confirm TextEncoder writes _sum when sample_sum is unset](https://github.com/open-telemetry/opentelemetry-rust/pull/3837) |
@@ -134,7 +136,6 @@
 | hiero-ledger/hiero-sdk-tck | [#919 · docs: document the setOperator JSON-RPC method](https://github.com/hiero-ledger/hiero-sdk-tck/pull/919) |
 | meshery/meshery | [#25149 · &#91;Docs&#93; Match the adapter test workflow docs to test_adaptersv2.yaml](https://github.com/meshery/meshery/pull/25149) |
 | meshery-extensions/digitalocean-academy | [#130 · &#91;Learning Path&#93; Fix the doctl Linux install command](https://github.com/meshery-extensions/digitalocean-academy/pull/130) |
-| meshery/meshery | [#25035 · &#91;Docs&#93; Fix dead links in the security self-assessment](https://github.com/meshery/meshery/pull/25035) |
 
 </details>
 <!-- CONTRIBUTIONS:END -->
@@ -194,9 +195,9 @@
 <div align="center"><picture><source media="(max-width: 600px)" srcset="assets/section-competitive-mobile.svg"><img src="assets/section-competitive.svg" alt="05 · Problem solving" width="830"/></picture></div>
 
 <p align="center">
-<a href="https://codeforces.com/profile/adityamukesh111"><img src="assets/versioned/competitive-codeforces.003149dc75.svg" width="274" alt="Codeforces rating, solved problems and contests"/></a>
-<a href="https://leetcode.com/u/aditya_mukesh123/"><img src="assets/versioned/competitive-leetcode.f7d59bf943.svg" width="274" alt="LeetCode solved problems by difficulty"/></a>
-<a href="https://www.codechef.com/users/coder_baby12"><img src="assets/versioned/competitive-codechef.7812f3750c.svg" width="274" alt="CodeChef rating, solved problems and contests"/></a>
+<a href="https://codeforces.com/profile/adityamukesh111"><img src="assets/versioned/competitive-codeforces.69a4da3d51.svg" width="274" alt="Codeforces rating, solved problems and contests"/></a>
+<a href="https://leetcode.com/u/aditya_mukesh123/"><img src="assets/versioned/competitive-leetcode.80207dab3a.svg" width="274" alt="LeetCode solved problems by difficulty"/></a>
+<a href="https://www.codechef.com/users/coder_baby12"><img src="assets/versioned/competitive-codechef.d9b854f471.svg" width="274" alt="CodeChef rating, solved problems and contests"/></a>
 </p>
 
 <p align="center"><sub><a href="https://codeforces.com/profile/adityamukesh111">Codeforces ↗</a> · <a href="https://leetcode.com/u/aditya_mukesh123/">LeetCode ↗</a> · <a href="https://www.codechef.com/users/coder_baby12">CodeChef ↗</a> · scores refresh daily</sub></p>
