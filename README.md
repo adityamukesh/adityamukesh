@@ -24,9 +24,9 @@
 <img src="assets/versioned/stat-merged.83d046ab16.svg" width="204" alt="75 merged PRs"/>
 <img src="assets/versioned/stat-lf.93f35d9035.svg" width="204" alt="59 Linux Foundation/CNCF merges"/>
 <img src="assets/versioned/stat-repos.db6b0ff63b.svg" width="204" alt="47 repositories"/>
-<img src="assets/versioned/stat-open.5c602aef74.svg" width="204" alt="82 open PRs"/>
+<img src="assets/versioned/stat-open.4ca496cd73.svg" width="204" alt="81 open PRs"/>
 </p>
-<p align="center"><sub>Public contributions to other owners’ repositories · refreshed 2026-12-18 · updates daily</sub></p>
+<p align="center"><sub>Public contributions to other owners’ repositories · refreshed 2026-12-19 · updates daily</sub></p>
 <h3 align="center">Linux Foundation &amp; CNCF contributions</h3>
 <p align="center"><b>59 merged PRs</b> across Hiero, KubeVirt, Kubernetes, Meshery, OpenTelemetry and Valkey</p>
 <div align="center">
@@ -130,12 +130,12 @@
 | open-telemetry/opentelemetry-demo | [#4390 · fix(agent): trace the requests vcrpy sends to the real server](https://github.com/open-telemetry/opentelemetry-demo/pull/4390) |
 | meshery/meet | [#35 · &#91;Docs&#93; Remove the dead Gurubase badge from the README](https://github.com/meshery/meet/pull/35) |
 | meshery/meshery | [#24689 · &#91;Docs&#93; Fix typos in contributing guides](https://github.com/meshery/meshery/pull/24689) |
-| kyverno/policies | [#1768 · feat(other-mpol): add add-node-affinity MutatingPolicy](https://github.com/kyverno/policies/pull/1768) |
 | open-telemetry/opentelemetry-rust | [#3837 · test(prometheus): confirm TextEncoder writes _sum when sample_sum is unset](https://github.com/open-telemetry/opentelemetry-rust/pull/3837) |
 | meshery-extensions/integrations-workflow | [#15 · &#91;Docs&#93; Fix the Models Repository link in the Models issue template](https://github.com/meshery-extensions/integrations-workflow/pull/15) |
 | hiero-ledger/hiero-sdk-tck | [#921 · fix: query allowances by owner in spender-side allowance checks](https://github.com/hiero-ledger/hiero-sdk-tck/pull/921) |
 | hiero-ledger/hiero-sdk-tck | [#919 · docs: document the setOperator JSON-RPC method](https://github.com/hiero-ledger/hiero-sdk-tck/pull/919) |
 | meshery/meshery | [#25149 · &#91;Docs&#93; Match the adapter test workflow docs to test_adaptersv2.yaml](https://github.com/meshery/meshery/pull/25149) |
+| meshery-extensions/digitalocean-academy | [#130 · &#91;Learning Path&#93; Fix the doctl Linux install command](https://github.com/meshery-extensions/digitalocean-academy/pull/130) |
 
 </details>
 <!-- CONTRIBUTIONS:END -->
@@ -195,9 +195,9 @@
 <div align="center"><picture><source media="(max-width: 600px)" srcset="assets/section-competitive-mobile.svg"><img src="assets/section-competitive.svg" alt="05 · Problem solving" width="830"/></picture></div>
 
 <p align="center">
-<a href="https://codeforces.com/profile/adityamukesh111"><img src="assets/versioned/competitive-codeforces.78629b58fa.svg" width="274" alt="Codeforces rating, solved problems and contests"/></a>
-<a href="https://leetcode.com/u/aditya_mukesh123/"><img src="assets/versioned/competitive-leetcode.899396588b.svg" width="274" alt="LeetCode solved problems by difficulty"/></a>
-<a href="https://www.codechef.com/users/coder_baby12"><img src="assets/versioned/competitive-codechef.fb1b4310fb.svg" width="274" alt="CodeChef rating, solved problems and contests"/></a>
+<a href="https://codeforces.com/profile/adityamukesh111"><img src="assets/versioned/competitive-codeforces.e67061f7ea.svg" width="274" alt="Codeforces rating, solved problems and contests"/></a>
+<a href="https://leetcode.com/u/aditya_mukesh123/"><img src="assets/versioned/competitive-leetcode.789ee5d4f5.svg" width="274" alt="LeetCode solved problems by difficulty"/></a>
+<a href="https://www.codechef.com/users/coder_baby12"><img src="assets/versioned/competitive-codechef.723be41985.svg" width="274" alt="CodeChef rating, solved problems and contests"/></a>
 </p>
 
 <p align="center"><sub><a href="https://codeforces.com/profile/adityamukesh111">Codeforces ↗</a> · <a href="https://leetcode.com/u/aditya_mukesh123/">LeetCode ↗</a> · <a href="https://www.codechef.com/users/coder_baby12">CodeChef ↗</a> · scores refresh daily</sub></p>
