@@ -26,7 +26,7 @@
 <img src="assets/versioned/stat-repos.db6b0ff63b.svg" width="204" alt="47 repositories"/>
 <img src="assets/versioned/stat-open.4ca496cd73.svg" width="204" alt="81 open PRs"/>
 </p>
-<p align="center"><sub>Public contributions to other owners’ repositories · refreshed 2026-12-21 · updates daily</sub></p>
+<p align="center"><sub>Public contributions to other owners’ repositories · refreshed 2026-12-22 · updates daily</sub></p>
 <h3 align="center">Linux Foundation &amp; CNCF contributions</h3>
 <p align="center"><b>59 merged PRs</b> across Hiero, KubeVirt, Kubernetes, Meshery, OpenTelemetry and Valkey</p>
 <div align="center">
@@ -195,9 +195,9 @@
 <div align="center"><picture><source media="(max-width: 600px)" srcset="assets/section-competitive-mobile.svg"><img src="assets/section-competitive.svg" alt="05 · Problem solving" width="830"/></picture></div>
 
 <p align="center">
-<a href="https://codeforces.com/profile/adityamukesh111"><img src="assets/versioned/competitive-codeforces.6b19985ab3.svg" width="274" alt="Codeforces rating, solved problems and contests"/></a>
-<a href="https://leetcode.com/u/aditya_mukesh123/"><img src="assets/versioned/competitive-leetcode.96a297f649.svg" width="274" alt="LeetCode solved problems by difficulty"/></a>
-<a href="https://www.codechef.com/users/coder_baby12"><img src="assets/versioned/competitive-codechef.5b763244e2.svg" width="274" alt="CodeChef rating, solved problems and contests"/></a>
+<a href="https://codeforces.com/profile/adityamukesh111"><img src="assets/versioned/competitive-codeforces.79ed0194f6.svg" width="274" alt="Codeforces rating, solved problems and contests"/></a>
+<a href="https://leetcode.com/u/aditya_mukesh123/"><img src="assets/versioned/competitive-leetcode.3669d749dd.svg" width="274" alt="LeetCode solved problems by difficulty"/></a>
+<a href="https://www.codechef.com/users/coder_baby12"><img src="assets/versioned/competitive-codechef.9c6ae04b70.svg" width="274" alt="CodeChef rating, solved problems and contests"/></a>
 </p>
 
 <p align="center"><sub><a href="https://codeforces.com/profile/adityamukesh111">Codeforces ↗</a> · <a href="https://leetcode.com/u/aditya_mukesh123/">LeetCode ↗</a> · <a href="https://www.codechef.com/users/coder_baby12">CodeChef ↗</a> · scores refresh daily</sub></p>
