@@ -21,18 +21,18 @@
 
 <!-- CONTRIBUTIONS:START -->
 <p align="center">
-<img src="assets/versioned/stat-merged.83d046ab16.svg" width="204" alt="75 merged PRs"/>
-<img src="assets/versioned/stat-lf.93f35d9035.svg" width="204" alt="59 Linux Foundation/CNCF merges"/>
-<img src="assets/versioned/stat-repos.db6b0ff63b.svg" width="204" alt="47 repositories"/>
-<img src="assets/versioned/stat-open.1fa8d38db3.svg" width="204" alt="79 open PRs"/>
+<img src="assets/versioned/stat-merged.31ff07da76.svg" width="204" alt="89 merged PRs"/>
+<img src="assets/versioned/stat-lf.b2b76b8dff.svg" width="204" alt="73 Linux Foundation/CNCF merges"/>
+<img src="assets/versioned/stat-repos.e9db954a46.svg" width="204" alt="51 repositories"/>
+<img src="assets/versioned/stat-open.8c82078563.svg" width="204" alt="65 open PRs"/>
 </p>
-<p align="center"><sub>Public contributions to other owners’ repositories · refreshed 2026-12-26 · updates daily</sub></p>
+<p align="center"><sub>Public contributions to other owners’ repositories · refreshed 2026-12-27 · updates daily</sub></p>
 <h3 align="center">Linux Foundation &amp; CNCF contributions</h3>
-<p align="center"><b>59 merged PRs</b> across Hiero, KubeVirt, Kubernetes, Meshery, OpenTelemetry and Valkey</p>
+<p align="center"><b>73 merged PRs</b> across Hiero, KubeVirt, Kubernetes, Meshery, OpenTelemetry and Valkey</p>
 <div align="center">
-<a href="https://github.com/hiero-ledger/hiero-json-rpc-relay/pull/6047"><img src="assets/versioned/merge-1.e4283c7f50.svg" alt="hiero-ledger/hiero-json-rpc-relay #6047 — ci: use standard bash syntax in workflows and scripts" width="413"/></a>
-<a href="https://github.com/valkey-io/valkey/pull/5009"><img src="assets/versioned/merge-2.4f8d265013.svg" alt="valkey-io/valkey #5009 — Deflake Backlog cursor stays pinned repl-compression test" width="413"/></a>
-<a href="https://github.com/meshery/meshery-operator/pull/993"><img src="assets/versioned/merge-3.1ca180fda5.svg" alt="meshery/meshery-operator #993 — [Docs] Fix the Build &amp; Release link in the issue templates" width="413"/></a>
+<a href="https://github.com/meshery/meshery/pull/24901"><img src="assets/versioned/merge-1.b5511ae0ec.svg" alt="meshery/meshery #24901 — fix(mesheryctl): reject --file combined with a positional path in model generate" width="413"/></a>
+<a href="https://github.com/hiero-ledger/hiero-json-rpc-relay/pull/6047"><img src="assets/versioned/merge-2.e4283c7f50.svg" alt="hiero-ledger/hiero-json-rpc-relay #6047 — ci: use standard bash syntax in workflows and scripts" width="413"/></a>
+<a href="https://github.com/valkey-io/valkey/pull/5009"><img src="assets/versioned/merge-3.4f8d265013.svg" alt="valkey-io/valkey #5009 — Deflake Backlog cursor stays pinned repl-compression test" width="413"/></a>
 <a href="https://github.com/open-telemetry/opentelemetry-helm-charts/pull/2583"><img src="assets/versioned/merge-4.52ecd12373.svg" alt="open-telemetry/opentelemetry-helm-charts #2583 — docs(opentelemetry-ebpf-instrumentation): fix external ConfigMap key in instructions" width="413"/></a>
 </div>
 
@@ -41,6 +41,20 @@
 
 | Project | Merged contribution |
 | :--- | :--- |
+| **meshery/meshery** | [#24901 · fix(mesheryctl): reject --file combined with a positional path in model generate](https://github.com/meshery/meshery/pull/24901) |
+| **meshery-extensions/shape-builder** | [#245 · &#91;Docs&#93; Fix the dead Models Repository link in the Models issue template](https://github.com/meshery-extensions/shape-builder/pull/245) |
+| **meshery-extensions/kubectl-meshsync-snapshot** | [#106 · &#91;Docs&#93; Fix dead links in CONTRIBUTING.md, README and the Models template](https://github.com/meshery-extensions/kubectl-meshsync-snapshot/pull/106) |
+| **meshery-extensions/digitalocean-academy** | [#126 · &#91;Docs&#93; Fix &quot;Kubenetes&quot;, &quot;NGNIX&quot; and other typos in learning content](https://github.com/meshery-extensions/digitalocean-academy/pull/126) |
+| **meshery-extensions/meshery-academy** | [#182 · &#91;Docs&#93; Fix &quot;Knowledgable&quot; and other typos in certification content](https://github.com/meshery-extensions/meshery-academy/pull/182) |
+| **meshery-extensions/meshery-academy** | [#186 · &#91;Docs&#93; Fix the Sistent contributor guide links in the CMC certification](https://github.com/meshery-extensions/meshery-academy/pull/186) |
+| **meshery-extensions/.github** | [#48 · &#91;Docs&#93; Fix the &quot;plaform&quot; typo in the organization profile heading](https://github.com/meshery-extensions/.github/pull/48) |
+| **meshery-extensions/.github** | [#50 · &#91;Docs&#93; Fix the Helm CLI Plugin link in the organization profile](https://github.com/meshery-extensions/.github/pull/50) |
+| **meshery-extensions/tcslabs-academy** | [#82 · &#91;Docs&#93; Fix the Kanvas documentation link in the Kanvas lesson](https://github.com/meshery-extensions/tcslabs-academy/pull/82) |
+| **meshery-extensions/digitalocean-academy** | [#130 · &#91;Learning Path&#93; Fix the doctl Linux install command](https://github.com/meshery-extensions/digitalocean-academy/pull/130) |
+| **meshery-extensions/meshery-academy** | [#184 · &#91;Docs&#93; Fix dead GitHub learning and E2E test guide links](https://github.com/meshery-extensions/meshery-academy/pull/184) |
+| **meshery-extensions/digitalocean-academy** | [#132 · &#91;CI&#93; Fix invalid YAML and the dead welcome guide link in .github/config.yml](https://github.com/meshery-extensions/digitalocean-academy/pull/132) |
+| **meshery/meshery** | [#24760 · &#91;Tests&#93; Fix typos in connection list e2e titles and meshsync setup output](https://github.com/meshery/meshery/pull/24760) |
+| **meshery/meshery-operator** | [#991 · &#91;Docs&#93; Fix the community member form link in README](https://github.com/meshery/meshery-operator/pull/991) |
 | **hiero-ledger/hiero-json-rpc-relay** | [#6047 · ci: use standard bash syntax in workflows and scripts](https://github.com/hiero-ledger/hiero-json-rpc-relay/pull/6047) |
 | **valkey-io/valkey** | [#5009 · Deflake Backlog cursor stays pinned repl-compression test](https://github.com/valkey-io/valkey/pull/5009) |
 | **meshery/meshery-operator** | [#993 · &#91;Docs&#93; Fix the Build &amp; Release link in the issue templates](https://github.com/meshery/meshery-operator/pull/993) |
@@ -126,16 +140,16 @@
 
 | Project | Contribution |
 | :--- | :--- |
+| meshery/meshery | [#24902 · fix(ui): report size-audit paths with forward slashes on every platform](https://github.com/meshery/meshery/pull/24902) |
+| meshery-extensions/meshery-traefik-mesh | [#365 · &#91;Chore&#93; Fix &quot;registeration&quot;, &quot;prividers&quot; and &quot;intance&quot; typos](https://github.com/meshery-extensions/meshery-traefik-mesh/pull/365) |
+| meshery-extensions/meshery-kuma | [#514 · &#91;Chore&#93; Fix typos in error messages, log line and bug report template](https://github.com/meshery-extensions/meshery-kuma/pull/514) |
+| meshery-extensions/meshery-istio | [#779 · &#91;Chore&#93; Fix &quot;registeration&quot;, &quot;Overidden&quot; and other typos in logs and comments](https://github.com/meshery-extensions/meshery-istio/pull/779) |
 | open-telemetry/opentelemetry-demo | [#4390 · fix(agent): trace the requests vcrpy sends to the real server](https://github.com/open-telemetry/opentelemetry-demo/pull/4390) |
 | meshery/scoop-bucket | [#47 · &#91;Docs&#93; Fix the Scoop docs and Repository Overview links in README](https://github.com/meshery/scoop-bucket/pull/47) |
 | hiero-ledger/hiero-sdk-tck | [#921 · fix: query allowances by owner in spender-side allowance checks](https://github.com/hiero-ledger/hiero-sdk-tck/pull/921) |
 | hiero-ledger/hiero-sdk-tck | [#919 · docs: document the setOperator JSON-RPC method](https://github.com/hiero-ledger/hiero-sdk-tck/pull/919) |
 | meshery/meet | [#35 · &#91;Docs&#93; Remove the dead Gurubase badge from the README](https://github.com/meshery/meet/pull/35) |
 | meshery/meshery | [#24689 · &#91;Docs&#93; Fix typos in contributing guides](https://github.com/meshery/meshery/pull/24689) |
-| meshery-extensions/integrations-workflow | [#15 · &#91;Docs&#93; Fix the Models Repository link in the Models issue template](https://github.com/meshery-extensions/integrations-workflow/pull/15) |
-| meshery/meshery | [#25149 · &#91;Docs&#93; Match the adapter test workflow docs to test_adaptersv2.yaml](https://github.com/meshery/meshery/pull/25149) |
-| meshery-extensions/digitalocean-academy | [#130 · &#91;Learning Path&#93; Fix the doctl Linux install command](https://github.com/meshery-extensions/digitalocean-academy/pull/130) |
-| meshery/meshery | [#25035 · &#91;Docs&#93; Fix dead links in the security self-assessment](https://github.com/meshery/meshery/pull/25035) |
 
 </details>
 <!-- CONTRIBUTIONS:END -->
@@ -195,9 +209,9 @@
 <div align="center"><picture><source media="(max-width: 600px)" srcset="assets/section-competitive-mobile.svg"><img src="assets/section-competitive.svg" alt="05 · Problem solving" width="830"/></picture></div>
 
 <p align="center">
-<a href="https://codeforces.com/profile/adityamukesh111"><img src="assets/versioned/competitive-codeforces.df15013498.svg" width="274" alt="Codeforces rating, solved problems and contests"/></a>
-<a href="https://leetcode.com/u/aditya_mukesh123/"><img src="assets/versioned/competitive-leetcode.4ff339dbd2.svg" width="274" alt="LeetCode solved problems by difficulty"/></a>
-<a href="https://www.codechef.com/users/coder_baby12"><img src="assets/versioned/competitive-codechef.4f36a4c688.svg" width="274" alt="CodeChef rating, solved problems and contests"/></a>
+<a href="https://codeforces.com/profile/adityamukesh111"><img src="assets/versioned/competitive-codeforces.edc6a6e9a9.svg" width="274" alt="Codeforces rating, solved problems and contests"/></a>
+<a href="https://leetcode.com/u/aditya_mukesh123/"><img src="assets/versioned/competitive-leetcode.43aeef8438.svg" width="274" alt="LeetCode solved problems by difficulty"/></a>
+<a href="https://www.codechef.com/users/coder_baby12"><img src="assets/versioned/competitive-codechef.d1dd39b7bf.svg" width="274" alt="CodeChef rating, solved problems and contests"/></a>
 </p>
 
 <p align="center"><sub><a href="https://codeforces.com/profile/adityamukesh111">Codeforces ↗</a> · <a href="https://leetcode.com/u/aditya_mukesh123/">LeetCode ↗</a> · <a href="https://www.codechef.com/users/coder_baby12">CodeChef ↗</a> · scores refresh daily</sub></p>
