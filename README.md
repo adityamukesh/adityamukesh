@@ -21,19 +21,19 @@
 
 <!-- CONTRIBUTIONS:START -->
 <p align="center">
-<img src="assets/versioned/stat-merged.31ff07da76.svg" width="204" alt="89 merged PRs"/>
-<img src="assets/versioned/stat-lf.b2b76b8dff.svg" width="204" alt="73 Linux Foundation/CNCF merges"/>
-<img src="assets/versioned/stat-repos.e9db954a46.svg" width="204" alt="51 repositories"/>
-<img src="assets/versioned/stat-open.8c82078563.svg" width="204" alt="65 open PRs"/>
+<img src="assets/versioned/stat-merged.3227845c41.svg" width="204" alt="93 merged PRs"/>
+<img src="assets/versioned/stat-lf.1f06bf10a4.svg" width="204" alt="77 Linux Foundation/CNCF merges"/>
+<img src="assets/versioned/stat-repos.c191b10d57.svg" width="204" alt="53 repositories"/>
+<img src="assets/versioned/stat-open.46a77360d1.svg" width="204" alt="60 open PRs"/>
 </p>
-<p align="center"><sub>Public contributions to other owners’ repositories · refreshed 2026-12-29 · updates daily</sub></p>
+<p align="center"><sub>Public contributions to other owners’ repositories · refreshed 2026-12-30 · updates daily</sub></p>
 <h3 align="center">Linux Foundation &amp; CNCF contributions</h3>
-<p align="center"><b>73 merged PRs</b> across Hiero, KubeVirt, Kubernetes, Meshery, OpenTelemetry and Valkey</p>
+<p align="center"><b>77 merged PRs</b> across Hiero, KubeVirt, Kubernetes, Meshery, OpenTelemetry and Valkey</p>
 <div align="center">
-<a href="https://github.com/meshery/meshery/pull/24901"><img src="assets/versioned/merge-1.b5511ae0ec.svg" alt="meshery/meshery #24901 — fix(mesheryctl): reject --file combined with a positional path in model generate" width="413"/></a>
-<a href="https://github.com/hiero-ledger/hiero-json-rpc-relay/pull/6047"><img src="assets/versioned/merge-2.e4283c7f50.svg" alt="hiero-ledger/hiero-json-rpc-relay #6047 — ci: use standard bash syntax in workflows and scripts" width="413"/></a>
-<a href="https://github.com/valkey-io/valkey/pull/5009"><img src="assets/versioned/merge-3.4f8d265013.svg" alt="valkey-io/valkey #5009 — Deflake Backlog cursor stays pinned repl-compression test" width="413"/></a>
-<a href="https://github.com/open-telemetry/opentelemetry-helm-charts/pull/2583"><img src="assets/versioned/merge-4.52ecd12373.svg" alt="open-telemetry/opentelemetry-helm-charts #2583 — docs(opentelemetry-ebpf-instrumentation): fix external ConfigMap key in instructions" width="413"/></a>
+<a href="https://github.com/kubernetes-sigs/cluster-api-provider-vsphere/pull/4350"><img src="assets/versioned/merge-1.715d4f9a94.svg" alt="kubernetes-sigs/cluster-api-provider-vsphere #4350 — 🌱 Bump vSphere CSI driver from v3.8.0 to v3.8.1 " width="413"/></a>
+<a href="https://github.com/open-telemetry/opentelemetry-demo/pull/4390"><img src="assets/versioned/merge-2.bf1c55b9ef.svg" alt="open-telemetry/opentelemetry-demo #4390 — fix(agent): trace the requests vcrpy sends to the real server" width="413"/></a>
+<a href="https://github.com/hiero-ledger/hiero-sdk-tck/pull/919"><img src="assets/versioned/merge-3.aca3d490bb.svg" alt="hiero-ledger/hiero-sdk-tck #919 — docs: document the setOperator JSON-RPC method" width="413"/></a>
+<a href="https://github.com/meshery/meshery/pull/24901"><img src="assets/versioned/merge-4.b5511ae0ec.svg" alt="meshery/meshery #24901 — fix(mesheryctl): reject --file combined with a positional path in model generate" width="413"/></a>
 </div>
 
 <details>
@@ -41,6 +41,10 @@
 
 | Project | Merged contribution |
 | :--- | :--- |
+| **kubernetes-sigs/cluster-api-provider-vsphere** | [#4350 · 🌱 Bump vSphere CSI driver from v3.8.0 to v3.8.1 ](https://github.com/kubernetes-sigs/cluster-api-provider-vsphere/pull/4350) |
+| **open-telemetry/opentelemetry-demo** | [#4390 · fix(agent): trace the requests vcrpy sends to the real server](https://github.com/open-telemetry/opentelemetry-demo/pull/4390) |
+| **hiero-ledger/hiero-sdk-tck** | [#919 · docs: document the setOperator JSON-RPC method](https://github.com/hiero-ledger/hiero-sdk-tck/pull/919) |
+| **hiero-ledger/hiero-sdk-tck** | [#921 · fix: query allowances by owner in spender-side allowance checks](https://github.com/hiero-ledger/hiero-sdk-tck/pull/921) |
 | **meshery/meshery** | [#24901 · fix(mesheryctl): reject --file combined with a positional path in model generate](https://github.com/meshery/meshery/pull/24901) |
 | **meshery-extensions/shape-builder** | [#245 · &#91;Docs&#93; Fix the dead Models Repository link in the Models issue template](https://github.com/meshery-extensions/shape-builder/pull/245) |
 | **meshery-extensions/kubectl-meshsync-snapshot** | [#106 · &#91;Docs&#93; Fix dead links in CONTRIBUTING.md, README and the Models template](https://github.com/meshery-extensions/kubectl-meshsync-snapshot/pull/106) |
@@ -148,8 +152,8 @@
 | meshery-extensions/meshery-traefik-mesh | [#365 · &#91;Chore&#93; Fix &quot;registeration&quot;, &quot;prividers&quot; and &quot;intance&quot; typos](https://github.com/meshery-extensions/meshery-traefik-mesh/pull/365) |
 | meshery-extensions/meshery-kuma | [#514 · &#91;Chore&#93; Fix typos in error messages, log line and bug report template](https://github.com/meshery-extensions/meshery-kuma/pull/514) |
 | meshery-extensions/meshery-istio | [#779 · &#91;Chore&#93; Fix &quot;registeration&quot;, &quot;Overidden&quot; and other typos in logs and comments](https://github.com/meshery-extensions/meshery-istio/pull/779) |
-| open-telemetry/opentelemetry-demo | [#4390 · fix(agent): trace the requests vcrpy sends to the real server](https://github.com/open-telemetry/opentelemetry-demo/pull/4390) |
 | meshery/scoop-bucket | [#47 · &#91;Docs&#93; Fix the Scoop docs and Repository Overview links in README](https://github.com/meshery/scoop-bucket/pull/47) |
+| meshery/meet | [#35 · &#91;Docs&#93; Remove the dead Gurubase badge from the README](https://github.com/meshery/meet/pull/35) |
 
 </details>
 <!-- CONTRIBUTIONS:END -->
@@ -209,9 +213,9 @@
 <div align="center"><picture><source media="(max-width: 600px)" srcset="assets/section-competitive-mobile.svg"><img src="assets/section-competitive.svg" alt="05 · Problem solving" width="830"/></picture></div>
 
 <p align="center">
-<a href="https://codeforces.com/profile/adityamukesh111"><img src="assets/versioned/competitive-codeforces.d852d2b3dc.svg" width="274" alt="Codeforces rating, solved problems and contests"/></a>
-<a href="https://leetcode.com/u/aditya_mukesh123/"><img src="assets/versioned/competitive-leetcode.c4eccd0c7c.svg" width="274" alt="LeetCode solved problems by difficulty"/></a>
-<a href="https://www.codechef.com/users/coder_baby12"><img src="assets/versioned/competitive-codechef.566b2c5f5f.svg" width="274" alt="CodeChef rating, solved problems and contests"/></a>
+<a href="https://codeforces.com/profile/adityamukesh111"><img src="assets/versioned/competitive-codeforces.b3bacfd35d.svg" width="274" alt="Codeforces rating, solved problems and contests"/></a>
+<a href="https://leetcode.com/u/aditya_mukesh123/"><img src="assets/versioned/competitive-leetcode.c56f561e0a.svg" width="274" alt="LeetCode solved problems by difficulty"/></a>
+<a href="https://www.codechef.com/users/coder_baby12"><img src="assets/versioned/competitive-codechef.0d626b53bc.svg" width="274" alt="CodeChef rating, solved problems and contests"/></a>
 </p>
 
 <p align="center"><sub><a href="https://codeforces.com/profile/adityamukesh111">Codeforces ↗</a> · <a href="https://leetcode.com/u/aditya_mukesh123/">LeetCode ↗</a> · <a href="https://www.codechef.com/users/coder_baby12">CodeChef ↗</a> · scores refresh daily</sub></p>
