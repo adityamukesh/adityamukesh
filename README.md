@@ -232,7 +232,7 @@
 </p>
 
 <div align="center">
-<a href="https://github.com/adityamukesh"><img src="assets/versioned/profile-night-rainbow.ab5e6ae1d7.svg" alt="3D contribution graph of the last year" width="830"/></a>
+<a href="https://github.com/adityamukesh"><img src="assets/versioned/profile-night-rainbow.ec4d322a29.svg" alt="3D contribution graph of the last year" width="830"/></a>
 </div>
 
 <br/>
