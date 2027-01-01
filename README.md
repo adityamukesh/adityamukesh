@@ -21,19 +21,19 @@
 
 <!-- CONTRIBUTIONS:START -->
 <p align="center">
-<img src="assets/versioned/stat-merged.3227845c41.svg" width="204" alt="93 merged PRs"/>
-<img src="assets/versioned/stat-lf.1f06bf10a4.svg" width="204" alt="77 Linux Foundation/CNCF merges"/>
+<img src="assets/versioned/stat-merged.78933ae6a6.svg" width="204" alt="94 merged PRs"/>
+<img src="assets/versioned/stat-lf.157a816c5d.svg" width="204" alt="78 Linux Foundation/CNCF merges"/>
 <img src="assets/versioned/stat-repos.c191b10d57.svg" width="204" alt="53 repositories"/>
-<img src="assets/versioned/stat-open.46a77360d1.svg" width="204" alt="60 open PRs"/>
+<img src="assets/versioned/stat-open.581f379361.svg" width="204" alt="59 open PRs"/>
 </p>
-<p align="center"><sub>Public contributions to other owners’ repositories · refreshed 2026-12-31 · updates daily</sub></p>
+<p align="center"><sub>Public contributions to other owners’ repositories · refreshed 2027-01-01 · updates daily</sub></p>
 <h3 align="center">Linux Foundation &amp; CNCF contributions</h3>
-<p align="center"><b>77 merged PRs</b> across Hiero, KubeVirt, Kubernetes, Meshery, OpenTelemetry and Valkey</p>
+<p align="center"><b>78 merged PRs</b> across Hiero, KubeVirt, Kubernetes, Meshery, OpenTelemetry and Valkey</p>
 <div align="center">
-<a href="https://github.com/kubernetes-sigs/cluster-api-provider-vsphere/pull/4350"><img src="assets/versioned/merge-1.715d4f9a94.svg" alt="kubernetes-sigs/cluster-api-provider-vsphere #4350 — 🌱 Bump vSphere CSI driver from v3.8.0 to v3.8.1 " width="413"/></a>
-<a href="https://github.com/open-telemetry/opentelemetry-demo/pull/4390"><img src="assets/versioned/merge-2.bf1c55b9ef.svg" alt="open-telemetry/opentelemetry-demo #4390 — fix(agent): trace the requests vcrpy sends to the real server" width="413"/></a>
-<a href="https://github.com/hiero-ledger/hiero-sdk-tck/pull/919"><img src="assets/versioned/merge-3.aca3d490bb.svg" alt="hiero-ledger/hiero-sdk-tck #919 — docs: document the setOperator JSON-RPC method" width="413"/></a>
-<a href="https://github.com/meshery/meshery/pull/24901"><img src="assets/versioned/merge-4.b5511ae0ec.svg" alt="meshery/meshery #24901 — fix(mesheryctl): reject --file combined with a positional path in model generate" width="413"/></a>
+<a href="https://github.com/meshery/meshsync/pull/671"><img src="assets/versioned/merge-1.8e249b1a2a.svg" alt="meshery/meshsync #671 — [Docs] Pin the design spec GQLSubscription links to a meshery/meshery permalink" width="413"/></a>
+<a href="https://github.com/kubernetes-sigs/cluster-api-provider-vsphere/pull/4350"><img src="assets/versioned/merge-2.715d4f9a94.svg" alt="kubernetes-sigs/cluster-api-provider-vsphere #4350 — 🌱 Bump vSphere CSI driver from v3.8.0 to v3.8.1 " width="413"/></a>
+<a href="https://github.com/open-telemetry/opentelemetry-demo/pull/4390"><img src="assets/versioned/merge-3.bf1c55b9ef.svg" alt="open-telemetry/opentelemetry-demo #4390 — fix(agent): trace the requests vcrpy sends to the real server" width="413"/></a>
+<a href="https://github.com/hiero-ledger/hiero-sdk-tck/pull/919"><img src="assets/versioned/merge-4.aca3d490bb.svg" alt="hiero-ledger/hiero-sdk-tck #919 — docs: document the setOperator JSON-RPC method" width="413"/></a>
 </div>
 
 <details>
@@ -41,6 +41,7 @@
 
 | Project | Merged contribution |
 | :--- | :--- |
+| **meshery/meshsync** | [#671 · &#91;Docs&#93; Pin the design spec GQLSubscription links to a meshery/meshery permalink](https://github.com/meshery/meshsync/pull/671) |
 | **kubernetes-sigs/cluster-api-provider-vsphere** | [#4350 · 🌱 Bump vSphere CSI driver from v3.8.0 to v3.8.1 ](https://github.com/kubernetes-sigs/cluster-api-provider-vsphere/pull/4350) |
 | **open-telemetry/opentelemetry-demo** | [#4390 · fix(agent): trace the requests vcrpy sends to the real server](https://github.com/open-telemetry/opentelemetry-demo/pull/4390) |
 | **hiero-ledger/hiero-sdk-tck** | [#919 · docs: document the setOperator JSON-RPC method](https://github.com/hiero-ledger/hiero-sdk-tck/pull/919) |
@@ -213,9 +214,9 @@
 <div align="center"><picture><source media="(max-width: 600px)" srcset="assets/section-competitive-mobile.svg"><img src="assets/section-competitive.svg" alt="05 · Problem solving" width="830"/></picture></div>
 
 <p align="center">
-<a href="https://codeforces.com/profile/adityamukesh111"><img src="assets/versioned/competitive-codeforces.7cf9e32db6.svg" width="274" alt="Codeforces rating, solved problems and contests"/></a>
-<a href="https://leetcode.com/u/aditya_mukesh123/"><img src="assets/versioned/competitive-leetcode.60db3eb35e.svg" width="274" alt="LeetCode solved problems by difficulty"/></a>
-<a href="https://www.codechef.com/users/coder_baby12"><img src="assets/versioned/competitive-codechef.a8052a43a2.svg" width="274" alt="CodeChef rating, solved problems and contests"/></a>
+<a href="https://codeforces.com/profile/adityamukesh111"><img src="assets/versioned/competitive-codeforces.4ee3da8090.svg" width="274" alt="Codeforces rating, solved problems and contests"/></a>
+<a href="https://leetcode.com/u/aditya_mukesh123/"><img src="assets/versioned/competitive-leetcode.20ba3689c0.svg" width="274" alt="LeetCode solved problems by difficulty"/></a>
+<a href="https://www.codechef.com/users/coder_baby12"><img src="assets/versioned/competitive-codechef.75ff3ec0da.svg" width="274" alt="CodeChef rating, solved problems and contests"/></a>
 </p>
 
 <p align="center"><sub><a href="https://codeforces.com/profile/adityamukesh111">Codeforces ↗</a> · <a href="https://leetcode.com/u/aditya_mukesh123/">LeetCode ↗</a> · <a href="https://www.codechef.com/users/coder_baby12">CodeChef ↗</a> · scores refresh daily</sub></p>
